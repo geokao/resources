@@ -2,7 +2,9 @@
 
 ## The custom instructions that make it honest instead — and a way to have your AI write yours
 
-**Version 1.0 · Last updated September 5, 2026**
+**Version 1.1 · Last updated 2026-09-12 09:19 CST**
+
+<!-- v1.1: Generalized the location in the biographical example. -->
 
 *By George Kao. Written with Claude.*
 
