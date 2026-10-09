@@ -2,8 +2,9 @@
 
 ## The custom instructions that make it honest instead — and a way to have your AI write yours
 
-**Version 1.1 · Last updated 2026-09-12 09:19 CST**
+**Version 1.2 · Last updated 2026-10-08 19:03 CST**
 
+<!-- v1.2: Removed family and pet names from the biographical example. -->
 <!-- v1.1: Generalized the location in the biographical example. -->
 
 *By George Kao. Written with Claude.*
