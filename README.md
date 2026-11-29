@@ -4,8 +4,9 @@
 
 *Free, practical resources for getting real work done with AI — written for people who don't think of themselves as technical.*
 
-**Version 2.5 · Last updated 2026-11-24 12:15 PST**
+**Version 2.6 · Last updated 2026-11-28 20:22 PST**
 
+<!-- v2.6 (2026-11-28): Added a new group, 🛡️ Look after your business, with three guides: If Something Happens to Me, A Copy of Your Business That Can Leave the Platform, and The Replies and Promises You Owe. -->
 <!-- v2.5 (2026-11-24): How I Work with Claude v1.16 + self-improving v1.13: skills load from a synced folder, so the tune-up edits them live with a one-line undo. Blurbs and reading times unchanged. -->
 <!-- v2.4 (2026-11-21): out-of-band refresh, 11 guides updated; reading times re-measured (How I Work 28→30, limit 14→16, debriefs 14→16); debriefs blurb no longer counts its buttons. -->
 <!-- v2.3: A dividing line above each group of guides, so each new group is easy to spot. -->
@@ -299,6 +300,46 @@ Claude's Code tab makes a copy of your project for every session, and Drive sync
 I searched Drive for one planning document and found four files with the same name. Claude's Code tab gives each work session its own copy of the project folder, and by default those copies live inside the folder, so Drive syncs every one of them. Mine had piled up past 60 copies and 8 GB. This covers the one setting that sends new copies somewhere else, and a cleanup your AI runs to clear the old ones without losing a copy that still holds unsaved work. For the Claude desktop app with projects in Google Drive, Dropbox, iCloud or OneDrive. About 5 minutes to read, or one minute to hand over.
 
 🔗 Link to this guide: https://github.com/geokao/resources/blob/main/claude-copies-in-your-drive.md
+
+</details>
+
+---
+
+### 🛡️ Look after your business
+
+<a href="if-something-happens-to-me.md"><picture><source media="(min-width: 1012px)" srcset="https://github.com/geokao/resources/raw/main/images/readme-tile-something-happens-desk.png"><img src="images/readme-tile-something-happens.png" alt="If Something Happens to Me: for the people you'd leave." width="100%"></picture></a>
+
+A playbook your AI follows to walk your family through everything, one step at a time.
+
+<details><summary>More about this guide</summary>
+
+A step-by-step playbook your AI follows to help your family if you die or can't work. It covers how to speak to them, what can't wait, what only a person with authority should send, and where everything is kept. You build it with your AI over a few sittings, and a quarterly drill, with a fresh AI playing your family member, shows what has gone stale.
+
+🔗 Link to this guide: https://github.com/geokao/resources/blob/main/if-something-happens-to-me.md
+
+</details>
+
+<a href="a-copy-of-your-business.md"><picture><source media="(min-width: 1012px)" srcset="https://github.com/geokao/resources/raw/main/images/readme-tile-copy-of-business-desk.png"><img src="images/readme-tile-copy-of-business.png" alt="A Copy of Your Business That Can Leave the Platform: if a platform locks you out." width="100%"></picture></a>
+
+Exports on a schedule, each counted against the platform, plus a list of what they miss.
+
+<details><summary>More about this guide</summary>
+
+Your AI exports your customers, payments, courses and emails on a schedule, counts each export against the number the platform shows, and keeps a written list of what the exports miss. It's the copy you'd want the day a platform closes, changes its plans or locks you out, and it comes from what I learned moving my own courses off one.
+
+🔗 Link to this guide: https://github.com/geokao/resources/blob/main/a-copy-of-your-business.md
+
+</details>
+
+<a href="the-replies-and-promises-you-owe.md"><picture><source media="(min-width: 1012px)" srcset="https://github.com/geokao/resources/raw/main/images/readme-tile-promises-desk.png"><img src="images/readme-tile-promises.png" alt="The Replies and Promises You Owe: what you said you'd do." width="100%"></picture></a>
+
+What you said you'd do, from your inbox and your recorded calls, each reply drafted for you.
+
+<details><summary>More about this guide</summary>
+
+One list of the emails waiting on you and the things you said you'd do, including promises made on recorded calls. Your AI reads each transcript in full, because a keyword search found fewer than half of mine, then drafts every reply for you to read and send.
+
+🔗 Link to this guide: https://github.com/geokao/resources/blob/main/the-replies-and-promises-you-owe.md
 
 </details>
 
