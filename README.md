@@ -4,7 +4,9 @@
 
 *Free, practical resources for getting real work done with AI — written for people who don't think of themselves as technical.*
 
-**Version 2.6 · Last updated 2026-11-28 20:22 PST**
+**Version 2.7 · Last updated 2026-11-29 16:30 CST**
+
+<!-- v2.7 (2026-11-29): Added "Not sure which guide to pick?", a paste-in prompt under The one-minute move that has the reader's AI ask three questions and recommend two or three guides (idea from a Cowork guide's onboarding prompt). Laptop-wake guide v1.13: Cowork's scheduled tasks now run in the cloud. -->
 
 <!-- v2.6 (2026-11-28): Added a new group, 🛡️ Look after your business, with three guides: If Something Happens to Me, A Copy of Your Business That Can Leave the Platform, and The Replies and Promises You Owe. -->
 <!-- v2.5 (2026-11-24): How I Work with Claude v1.16 + self-improving v1.13: skills load from a synced folder, so the tune-up edits them live with a one-line undo. Blurbs and reading times unchanged. -->
@@ -52,6 +54,12 @@ Start anywhere. Most people find one guide that fits their week and ignore the r
 3. **That's it.** Your AI does the reading and the technical part. Reading the guide yourself is optional.
 
 If your AI has trouble opening the link, click the file's **Raw** button and share that address instead — or download the file and attach it.
+
+**Not sure which guide to pick?** Paste this into your AI instead. It will ask you three quick questions and point you to the two or three guides that fit you:
+
+```text
+Please read the list of free AI guides at https://raw.githubusercontent.com/geokao/resources/main/README.md and help me choose where to start. Ask me three short questions, one at a time: what kind of work I do, what I'd most like help with right now, and how much time I have this week. Then recommend the two or three guides that fit me best, with one sentence each on why and a link to each. If you can't open that address, tell me and I'll paste the page in. Thank you for helping me find a good place to start.
+```
 
 ---
 
