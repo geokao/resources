@@ -2,7 +2,7 @@
 
 ## A non-technical menu of what there is to hand over
 
-**Version 1.8 · Last updated November 14, 2026**
+**Version 1.9 · Last updated November 28, 2026**
 
 *By George Kao. Written with Claude.*
 
@@ -115,7 +115,7 @@ Not faster. *Possible.* Each of these would have needed a skill I don't have, a 
 10. **The decision you've circled for years without deciding.** Where my wife and I should live became a weighted, scored workbook — fifteen factors — rebuilt whenever my priorities change rather than whenever the options do. It also keeps a permanent ruled-out list, so places we already rejected stop coming back around every few months.
 11. **The receipts for what you stand for.** I drafted my positioning, and for each stand it named the price I'd already paid for holding it, pulled from my own history. You can't see those prices from inside your own life, and having them listed turned an agonizing blank page into a review task.
 12. **A living guide to how heart-centered solo businesses make money now.** A research pass each month finds what's newly working and which older approaches still hold up, backs each one with a current example it has checked on the owner's own site, and adds them to the guide. I read each edition before it goes public.
-13. **Leaving the platform the whole business ran on.** For years my courses, emails and community all lived on one hosted platform. Moving off it became a written exit plan worked through an item at a time: twenty-three courses rebuilt as pages on my own site, free replays of a first session on many of them, and every overnight job re-pointed at the new tools before the old one goes away.
+13. **Leaving the platform the whole business ran on.** For years my courses, emails and community all lived on one hosted platform. Moving off it became a written exit plan worked through an item at a time: twenty-three courses rebuilt as pages on my own site, free replays of a first session on many of them, and every overnight job re-pointed at the new tools before the old one goes away. What the exports taught me: [A Copy of Your Business That Can Leave the Platform](a-copy-of-your-business.md).
 
 ---
 
@@ -143,7 +143,7 @@ The handoff here is: *have it check something I already believe.* This turned ou
 
 The part of my life I never expected to hand over, and the part I'd now argue hardest for. None of this is efficiency. All of it is *getting to something I kept not getting to.*
 
-1. **A plan for the people you'd leave behind.** Mine is a step-by-step playbook my AI follows to walk my wife through everything, one step at a time, if I die or am incapacitated. She never has to read the playbook. She just talks to the AI and it knows what comes next. Every quarter a fresh AI that has never seen the plan plays my wife and walks through it cold. The first drill found eleven places where the plan had fallen out of date.
+1. **A plan for the people you'd leave behind.** Mine is a step-by-step playbook my AI follows to walk my wife through everything, one step at a time, if I die or am incapacitated. She never has to read the playbook. She just talks to the AI and it knows what comes next. Every quarter a fresh AI that has never seen the plan plays my wife and walks through it cold. The first drill found eleven places where the plan had fallen out of date. How to build one: [If Something Happens to Me](if-something-happens-to-me.md).
 2. **Opening it with permission to do nothing.** The first thing in her runbook tells her the household income already covers the bills, so nothing is urgent this week. That's the most human sentence in my whole setup and I didn't write it first — it came out of a conversation about what she'd actually need in that hour.
 3. **A door that isn't your laptop.** The same help, reachable from a browser with no installs, tested from a blank session to prove it works. The accounts become the door, not the machine.
 4. **Access that's hers by right.** She has her own real logins to the money and business platforms, issued to her, in her name. And nothing in my files is a password: where a credential has to be recorded at all, what's written down is a hint that doesn't resolve without something she and I carry in our heads and never wrote anywhere. A stranger reading the whole folder still can't get in.
