@@ -1,6 +1,6 @@
 # How to Make Your Laptop Wake Up for Your AI's Scheduled Tasks
 
-**Version 1.12 · Last updated November 21, 2026**
+**Version 1.13 · Last updated November 29, 2026**
 
 *By George Kao. Written with Claude, from about six months of running overnight AI tasks on a laptop that sleeps.*
 
@@ -11,6 +11,8 @@
 You set up a recurring task in your AI desktop app — "every night at 3am, do X." It looks scheduled. The app shows a next-run time. And then it doesn't run, because your laptop was asleep, and nothing woke it. Worse, it often doesn't fail loudly. It runs whenever you next open the lid, in the middle of your working day, competing for the exact attention and budget the overnight slot existed to protect.
 
 Most AI desktop apps cannot wake your machine. They can sometimes *keep* it awake once a task has started, but getting the machine up from sleep is an operating-system job. So you have to hand the OS that job yourself. It takes about ten minutes and then it's permanent.
+
+**First, check whether you need this at all.** Claude Cowork now runs scheduled tasks remotely, so they keep their schedule even when your computer is asleep or the app is closed ([Anthropic's help page](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)). Those cloud tasks work with your connectors and the files saved to your Claude account. If your scheduled tasks run on your own computer instead (mine do, because they work with files and a browser on my laptop), everything below still applies.
 
 ---
 
