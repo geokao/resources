@@ -1,6 +1,6 @@
 # Give Your AI a Way to Improve Itself
 
-**Version 1.13 · Last updated November 24, 2026**
+**Version 1.14 · Last updated November 29, 2026**
 
 *by George Kao*
 
@@ -215,6 +215,10 @@ Mechanizing means turning a rule the AI has to remember into a step it can't ski
 3. **A checklist where ✅ means done.** For a process with several steps, the AI marks each one ✅ or ⬜, and ✅ means done and checked, never just attempted. A false ✅ is worse than no list.
 
 A forced line only helps if it could come out wrong. "Style guide: applied ✅" is a line the AI can write without applying anything, and it looks exactly like compliance. Ask for something you could check instead: quote the two style rules that mattered most in this draft and point to where each one shows up. When my agents verify something, they have to paste the check they ran and what it printed. "Verified" with nothing after it counts as not checked.
+
+A check that refuses can also stop running without telling you. If one of these scripts fails to start, after an edit, an update or a lost file permission, the action goes through as if the check weren't there. Collin Nerdahl wrote this failure up in [Andon](https://github.com/PrimeFoldTools/andon/blob/main/incidents/001-configured-is-not-running.md), his free quality system for AI-assisted work: a check can be listed in the settings and still not be running. So every night my setup starts each of my checks the way Claude Code starts them, gives each a harmless test action, and stays silent unless one fails. Before I relied on it, my AI planted a check built to crash, and the nightly run caught it. If you use hooks, you can hand your AI this:
+
+> *"Every night, start each hook in my settings exactly the way Claude Code starts it, with a harmless test input that can't trigger anything real (no sending, posting or deleting). Tell me if one crashes, fails to start, or blocks the harmless input. Also tell me if this nightly check itself didn't run. Before you set it up, show me that it catches a deliberately broken copy. Thank you for keeping an eye on these for me."*
 
 The other option is cutting. If a rule isn't worth mechanizing, ask whether it's worth the attention it takes from every other rule.
 
