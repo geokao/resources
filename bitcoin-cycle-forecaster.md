@@ -2,7 +2,8 @@
 
 ## It blends the power-law trend with Bitbo's Cycle Repeat, and it shows its own test record
 
-**Version 1.10 · Last updated December 1, 2026**
+**Version 1.11 · Last updated December 1, 2026**
+<!-- v1.11: rerun on data through December 1, 2026. -->
 <!-- v1.10: rerun on data through November 30, 2026 (both charts, What it said, growth table, cycle position, ₿ear Power reading and backtest counts); new cover, now titled Bitcoin Cycle Forecaster: the price against the forecasts made 12 months ahead (inside the 80% range in 80% of 409 weekly checks; typical 1-year miss ×1.42 vs ×1.51 for the protocol-time power law and ×1.59 for the calendar one), with a table of today, 1 year, the top, 5 and 10 years; credits @TheRealPlanC (my plan starts ₿ear Power on his block-height 1% line; his Power Law of Lows tested as work item 11) and names the published fits behind two of the four floor curves. -->
 <!-- v1.9: Bitcoin ₿ear Power 🧸's backtest now also checks the price path, every daily close from each weekly start, not only the price at the end, and counts how many separate windows fit since 2013 (the standard btcpowerlaw.nl's research applies to a floor); the section and PART 7 carry the results, PART 7 with reference values at the November 17, 2026 cut. Rerun on data through November 23, 2026: both charts, "What it said", the growth table, cycle position, the power-law and realized-price comparisons, the ₿ear Power reading and its backtest table (whose 1- and 10-year typical ratios now round from the unrounded medians: 2.1× and 3.9×). -->
 <!-- v1.8: Bitcoin ₿ear Power 🧸 now has its own walk-forward backtest (floor rebuilt from the prices known at each week since 2013; at 3, 5, 7 and 10 years the price ended above it every time), added to its section, the work list and PART 7 with reference results. The $1 million chart's bars now show growth per year from today's price at 5, 10 and 20 years. Rerun on data through November 17, 2026: both charts, "What it said", the growth table, cycle position, the power-law and realized-price comparisons and the ₿ear Power reading. -->
@@ -75,9 +76,9 @@ So I asked Claude to build a more accurate forecaster that keeps the timing, and
 ## How much to trust it
 
 1. **How much better:** tested weekly since 2016 (about two and a half cycles). At 6–12 months its typical miss was about 30–40% smaller than the power-law trend line's and about half of Cycle Repeat's. At 12 months its typical miss (×1.42) was smaller than every published model tested, including the power-law trend line on calendar time (×1.59) and on block height, @TheRealPlanC's "protocol time" (×1.51), and Cycle Repeat (×1.79). Simply assuming the price stays the same missed by ×1.88. At 2 years, about 20% smaller than the trend line's and 60% smaller than Cycle Repeat's. From 3 years on, the trend line alone did better, so that's what the tool uses there. A model built on those five popular Bitbo charts did worse than this tool at every horizon and added nothing beyond the trend line past a year.
-2. **The power law itself:** [bitcoinpower.law](https://bitcoinpower.law) publishes its formula (Santostasi's fit: 10^-16.493 × days^5.68), and on November 30, 2026 it comes within about 3% of this tool's own refit ($151K vs $147K). Bitbo's Long-Term Power Law chart is live with bands but doesn't publish its formula. (btcoak.com's power-law page says it refits nightly, but on December 1, 2026 its newest data was still from July 22, 2026, so I don't recommend that page.)
+2. **The power law itself:** [bitcoinpower.law](https://bitcoinpower.law) publishes its formula (Santostasi's fit: 10^-16.493 × days^5.68), and on December 1, 2026 it comes within about 3% of this tool's own refit ($151K vs $147K). Bitbo's Long-Term Power Law chart is live with bands but doesn't publish its formula. (btcoak.com's power-law page says it refits nightly, but on December 1, 2026 its newest data was still from July 22, 2026, so I don't recommend that page.)
 3. **Compared with other tools:** none of the published bitcoin forecasters in that search showed a better tested record. Most show one curve or one indicator and rarely report how far off they've been; this one publishes its test record. Some popular indicators have weakened, too: Pi Cycle missed the last two tops, and the Mayer Multiple stayed under its 2.4 sell line at both (it read 1.5 in November 2021 and 1.2 in October 2025).
-4. **"The lowest point of this cycle is already in" is its shakiest call.** The method was this confident in 2014 and wrong. And every past cycle low fell below the average price holders paid for their coins (the "realized price," $53K on November 30, 2026). This cycle's low so far, $58,525, stayed above the realized price.
+4. **"The lowest point of this cycle is already in" is its shakiest call.** The method was this confident in 2014 and wrong. And every past cycle low fell below the average price holders paid for their coins (the "realized price," $53K on December 1, 2026). This cycle's low so far, $58,525, stayed above the realized price.
 5. **Version 1.2 dropped a step that failed this same test.** Version 1.1 shifted each forecast to cancel its typical past error. Tested with only the misses known at each test date, the shifted forecast beat the unshifted one on only 38% of 1-year test dates and 21% of 2-year ones. The past error it was cancelling had also reversed direction over time. The forecast is now the plain average, which is what the test results above always measured.
 
 ---
@@ -92,30 +93,30 @@ In [A Simple Plan for Financial Freedom](https://www.georgekao.com/blog/financia
 | Distance from the power-law trend | today's price compared with the trend line | 40% or more below best · 20–40% below good · within 20% either side neutral · more than 20% above, wise to wait |
 | The 4-year average | today's price divided by the average of the last 1,458 daily closes | at or below best · up to 1.25× good · 1.25–1.5× a premium · above 1.5× overpaying |
 
-On November 30, 2026, the Z-Score was 0.22 (best), and the price sat 59% below the trend (best) at 0.90 times its 4-year average (best).
+On December 1, 2026, the Z-Score was 0.22 (best), and the price sat 59% below the trend (best) at 0.90 times its 4-year average (best).
 
 They show where you are in the cycle, but they don't sharpen the price forecast. Adding the 4-year average to the trend pull barely changed its accuracy, and adding the MVRV Z-Score made the forecast worse. I chose these zones as screening bands; they aren't proven rules.
 
 ---
 
-## What it said on November 30, 2026
+## What it said on December 1, 2026
 
-Bitcoin closed at $59,584, about 41% of the trend line's $147,049.
+Bitcoin closed at $59,597, about 41% of the trend line's $147,119.
 
-- **One year out (November 30, 2027):** midpoint $172,126, with an 80% range of $98,230 to $399,432.
-- **Next 3 months' low:** between $51.1K and $59.9K, sometime between December 1, 2026 and February 17, 2027.
-- **Next 3 months' high:** between $62.6K and $85.6K, sometime between December 10, 2026 and February 19, 2027.
-- **Has this cycle's low ($58,525 on June 30, 2026) already happened?** 10% likely, by this method, down from 82% on November 7 at $75,724. Read item 4 above before leaning on that 10%.
-- **Next cycle top:** $221K to $648K, between April 2029 and December 2029, most likely around August 2029. The forecast's own path peaks near $315K in July 2029, and Cycle Repeat says $440K in September 2029.
+- **One year out (December 1, 2027):** midpoint $172,987, with an 80% range of $98,722 to $401,431.
+- **Next 3 months' low:** between $50.5K and $59.9K, sometime between December 2, 2026 and January 31, 2027.
+- **Next 3 months' high:** between $62.2K and $86.3K, sometime between December 21, 2026 and February 27, 2027.
+- **Has this cycle's low ($58,525 on June 30, 2026) already happened?** 24% likely, by this method, down from 82% on November 7 at $75,724. Read item 4 above before leaning on that 24%.
+- **Next cycle top:** $224K to $638K, between April 2029 and December 2029, most likely around August 2029. The forecast's own path peaks near $316K in July 2029, and Cycle Repeat says $443K in September 2029.
 
-This table puts the forecast beside Bitcoin ₿ear Power 🧸 (next section), started September 19, 2026 with k = 0.75, as yearly growth rates from $59,584:
+This table puts the forecast beside Bitcoin ₿ear Power 🧸 (next section), started September 19, 2026 with k = 0.75, as yearly growth rates from $59,597:
 
 | Horizon | Forecast | Yearly growth | Bitcoin ₿ear Power 🧸 | Yearly growth |
 |---|---|---|---|---|
-| 1 year (Nov 2027) | $172,126 | +189% | $82,902 | +39.1% |
-| 5 years (Nov 2031) | $588,081 | 58.1% | $189,885 | 26.1% |
-| 10 years (Nov 2036) | $1,787,820 | 40.5% | $446,868 | 22.3% |
-| 20 years (Nov 2046) | $10,021,704 | 29.2% | $1,684,445 | 18.2% |
+| 1 year (Dec 2027) | $172,987 | +190% | $82,954 | +39.2% |
+| 5 years (Dec 2031) | $588,205 | 58.1% | $189,983 | 26.1% |
+| 10 years (Dec 2036) | $1,787,875 | 40.5% | $447,058 | 22.3% |
+| 20 years (Dec 2046) | $10,019,617 | 29.2% | $1,684,973 | 18.2% |
 
 The 5- to 20-year forecasts come from the trend line alone, which has run high in testing. Its slope also flattens a little each time new data is added, so treat those figures as optimistic. Bitcoin ₿ear Power 🧸 is the cautious path, and the next section shows how it did in its own backtest.
 
@@ -157,9 +158,9 @@ Your AI should reproduce these two values to the dollar: **$130,339 on January 1
 | 7 | 100% of 361 | 4.3× | 1.63× |
 | 10 | 100% of 205 | 3.9× | 1.61× |
 
-Checked at every weekly horizon from 3 years up, the price was above ₿ear Power in 99.8% of 162,735 checks; the lowest was 0.87×, about 12 years after a September 2014 start. Because the windows overlap, those checks are not independent tests: between January 2013 and November 30, 2026, only four 3-year windows, two 5-year windows and one 10-year window fit without overlapping. [btcpowerlaw.nl's research](https://btcpowerlaw.nl/research/) tests floors along the price path, not only at the end, so Claude also checked every daily close, counting a start as a miss if even one close fell below (stricter than that research's own standard, which allows short visits below): within 1, 3 and 5 years of a start, the price closed below ₿ear Power at least once for 22%, 30% and 24% of the starts whose window had finished. Among more recent starts, still inside their window, 52 of 52, 92 of 156 and 149 of 260 have already closed below it at least once. The deepest close was 0.56× ₿ear Power, on August 24, 2015, and the longest stretch below lasted 453 days, from March 2015 to June 2016. With the four published curves in place of the rebuilt floor, the price ended above ₿ear Power every time at 2 to 10 years, and at 1 year in 673 of 674 starts (the one miss, a November 2025 start, ended at 0.99×). PART 7 of the prompt has your AI rerun both tests.
+Checked at every weekly horizon from 3 years up, the price was above ₿ear Power in 99.8% of 162,735 checks; the lowest was 0.87×, about 12 years after a September 2014 start. Because the windows overlap, those checks are not independent tests: between January 2013 and December 1, 2026, only four 3-year windows, two 5-year windows and one 10-year window fit without overlapping. [btcpowerlaw.nl's research](https://btcpowerlaw.nl/research/) tests floors along the price path, not only at the end, so Claude also checked every daily close, counting a start as a miss if even one close fell below (stricter than that research's own standard, which allows short visits below): within 1, 3 and 5 years of a start, the price closed below ₿ear Power at least once for 22%, 30% and 24% of the starts whose window had finished. Among more recent starts, still inside their window, 52 of 52, 92 of 156 and 149 of 260 have already closed below it at least once. The deepest close was 0.56× ₿ear Power, on August 24, 2015, and the longest stretch below lasted 453 days, from March 2015 to June 2016. With the four published curves in place of the rebuilt floor, the price ended above ₿ear Power every time at 2 to 10 years, and at 1 year in 673 of 674 starts (the one miss, a November 2025 start, ended at 0.99×). PART 7 of the prompt has your AI rerun both tests.
 
-On November 30, 2026, the price closed 10.6% below the floor and 9.1% below Bitcoin ₿ear Power 🧸: its 17th close in a row below the floor (since November 14) and its 15th below ₿ear Power (since November 16). The only earlier closes below the floor, back to 2012, were three in August and September 2015.
+On December 1, 2026, the price closed 10.6% below the floor and 9.2% below Bitcoin ₿ear Power 🧸: its 18th close in a row below the floor (since November 14) and its 16th below ₿ear Power (since November 16). The only earlier closes below the floor, back to 2012, were three in August and September 2015.
 
 Choose your own start date and k. A lower k is more cautious.
 
@@ -169,7 +170,7 @@ Choose your own start date and k. A lower k is more cautious.
 
 ![Bitcoin's price since 2011 on a log scale, with the power-law trend and Bitcoin ₿ear Power 🧸 out to 2043 and the first year each reaches $1 million (the trend around 2034, ₿ear Power around 2042), above bars showing the growth per year from today's price if bitcoin follows ₿ear Power, at 5, 10 and 20 years](images/bitcoin-bear-power-1m.png)
 
-*Data through November 30, 2026.*
+*Data through December 1, 2026.*
 
 The $1 million chart shows where bitcoin sits against its power-law trend, when each line first reaches $1 million, and how fast bitcoin grows each year from today's price if it follows Bitcoin ₿ear Power 🧸. Your AI can rebuild it from the PART 1 data with these steps. If you're pasting only the prompt box, paste this section along with the box, and add something like: *"Please also rebuild the $1 million chart from that section, and check it against its reference values."*
 
@@ -182,7 +183,7 @@ The post that goes with the chart also quotes today's price ÷ trend and where p
 
 Every past day is judged against a trend fitted with prices that came later, so these ratios describe the past and don't test a forecast. Measured against the trend line as it was drawn at the time, from the prices known then, all four past lows looked deeper. A reading for today, like November 14's 0.44×, is that real-time kind, because no later prices exist yet. Real-time, the four past lows were 0.14× (2011), 0.24× (2015), 0.48× (2018) and 0.36× (2022); the first two came from very short price histories. Matching 2022's would put the price near $52,500. On the one fitted line, the ratio also dipped below the range of past lows between cycles: 0.38× in August 2015 and 0.40× in June 2012. Past lows show where prices bottomed, not the lowest the ratio can go.
 
-Reference values with data through November 14, 2026 (price $63,821, trend $145,903, fit n ≈ 5.634 and a ≈ −16.326). To check your build, cut the data off at November 14, 2026, match these, then rerun on today's data. The chart above uses the November 30 close of $59,584, and its bars show 26%, 22% and 18%. The version I posted on X on November 18 used a live price of $63,041; its bars show 25%, 22% and 18%.
+Reference values with data through November 14, 2026 (price $63,821, trend $145,903, fit n ≈ 5.634 and a ≈ −16.326). To check your build, cut the data off at November 14, 2026, match these, then rerun on today's data. The chart above uses the December 1 close of $59,597, and its bars show 26%, 22% and 18%. The version I posted on X on November 18 used a live price of $63,041; its bars show 25%, 22% and 18%.
 
 | Measure | Value |
 |---|---|
