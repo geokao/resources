@@ -4,10 +4,11 @@
 
 *Free, practical resources for getting real work done with AI — written for people who don't think of themselves as technical.*
 
-**Version 2.7 · Last updated 2026-11-29 16:30 CST**
+**Version 2.7 · Last updated 2026-12-03 03:46 CST**
 
 <!-- v2.7 (2026-11-29): Added "Not sure which guide to pick?", a paste-in prompt under The one-minute move that has the reader's AI ask three questions and recommend two or three guides (idea from a Cowork guide's onboarding prompt). Laptop-wake guide v1.13: Cowork's scheduled tasks now run in the cloud. -->
 
+<!-- v2.7 (2026-12-03): monthly refresh — How I Work v1.17, remove-ai-isms v1.13, Weekly AI Scout v1.2 (corrections only; blurbs and reading times unchanged). -->
 <!-- v2.7 (2026-12-02): debriefs v1.6 — measured whether asking for a retro is worth it (half the time it changes the instructions, vs a third for closes that don't ask), and a second hook for the 39% that were answered from memory. Blurb rewritten; reading time unchanged. -->
 <!-- v2.6 (2026-11-28): Added a new group, 🛡️ Look after your business, with three guides: If Something Happens to Me, A Copy of Your Business That Can Leave the Platform, and The Replies and Promises You Owe. -->
 <!-- v2.5 (2026-11-24): How I Work with Claude v1.16 + self-improving v1.13: skills load from a synced folder, so the tune-up edits them live with a one-line undo. Blurbs and reading times unchanged. -->
