@@ -3,7 +3,7 @@
 *A field guide from a non-coder's studio*
 
 **George Kao** · [www.georgekao.com](https://www.georgekao.com)
-**Version 1.16 · Last updated November 24, 2026** · Refreshed monthly (changelog at the bottom) · Reading time: ~30 minutes
+**Version 1.17 · Last updated December 3, 2026** · Refreshed monthly (changelog at the bottom) · Reading time: ~30 minutes
 
 Corrections and suggestions welcome — this doc also lives at [github.com/geokao/resources](https://github.com/geokao/resources/blob/main/README.md), where anyone can file one.
 
@@ -15,7 +15,7 @@ This doc exists because a generous friend shared the field guide to his own Clau
 
 Everything below is generally applicable — patterns any thoughtful Claude user could adopt, with the me-specific details left in only where they make the pattern concrete. I'm not a coder. If I can run this, you can.
 
-One meta-note I enjoy: **Claude drafted this document and maintains it**, working from our written rules. A monthly reminder in our shared ledger prompts a refresh. So the doc is itself an artifact of the system it describes.
+One meta-note I enjoy: **Claude drafted this document and maintains it**, working from our written rules. A scheduled task has Claude refresh it at the start of every month. So the doc is itself an artifact of the system it describes.
 
 ---
 
@@ -227,12 +227,12 @@ So most recurring *reminders* live in **plain-text ledger files with due dates**
 1. **Skill change notes** — one per skill the weekly tune-up edited, each with its own undo.
 2. **Pending process-upgrade proposals** — anything the weekly scan found.
 3. **The doc-bloat clock** — which project folders have grown enough to deserve a cleanup pass (the ledger from §6's origin story).
-4. **Scheduled nudges** — low-frequency jobs where Claude has real work to do when the date arrives ("refresh the portable AI prompt"), each a row with a due date and a pointer to the how. A reminder that only needs *me* to decide or act doesn't go here anymore. It goes in my to-do app when I ask for that. Otherwise Claude finishes every step it can and leaves me a short list of the steps only I can take. I moved fifteen rows out in one afternoon once I noticed Claude was re-reading them every morning for nothing.
+4. **Scheduled nudges** — low-frequency jobs where Claude has real work to do when the date arrives ("refresh the portable AI prompt"), each a row with a due date and a pointer to the how. A reminder that only needs *me* to decide or act doesn't go here anymore. When a reminder might help, Claude adds it to my to-do app without being asked and tells me so. Claude also finishes every step it can and leaves me a short list of the steps only I can take. I moved fifteen rows out in one afternoon once I noticed Claude was re-reading them every morning for nothing.
 
 Three refinements keep this honest:
 
 - **One shared daily gate.** The ledger carries a "last glanced" date stamp. The morning check-in stamps the date before it does anything else; any later run that day, including one I start by hand, sees today's stamp and stands down. The startup tax is paid once per day, not once per session.
-- **A ledger is for remembering. A scheduled task is for doing.** When I first wrote this section I had two scheduled tasks and assumed that was near the ceiling. As I write this about eighty-five are running, and the ledgers are still busy — around thirty nudge rows (most of them one-time dates) and seven morning glances. They grew together, because they answer different questions. If something only has to *reach me*, it goes at the end of Claude's reply, or on my to-do list when I ask, where I already look. If Claude has a small job to do when the date comes, it rides the ledger and costs nothing until I open a session. If it has to *happen* whether or not I show up — draft Saturday's email, pull this week's new comments, post the day's Instagram image — no ledger glance can do it, and it earns a slot. What I had wrong at two tasks was assuming that second category was rare. Almost everything I've automated since has been in that second category.
+- **A ledger is for remembering. A scheduled task is for doing.** When I first wrote this section I had two scheduled tasks and assumed that was near the ceiling. As I write this about eighty-five are running, and the ledgers are still busy — around thirty nudge rows (most of them one-time dates) and seven morning glances. They grew together, because they answer different questions. If something only has to *reach me*, it goes at the end of Claude's reply, or on my to-do list, where I already look. If Claude has a small job to do when the date comes, it rides the ledger and costs nothing until I open a session. If it has to *happen* whether or not I show up — draft Saturday's email, pull this week's new comments, post the day's Instagram image — no ledger glance can do it, and it earns a slot. What I had wrong at two tasks was assuming that second category was rare. Almost everything I've automated since has been in that second category.
 - **The count is not the goal, and none of that number was designed.** Past a dozen or so you stop being able to hold them all in your head, and you need the guardrails in §16 — which is where that section came from. One prerequisite sits under all of it: a task set for 3am does nothing at all if the laptop is asleep, and nothing tells you afterward that it didn't run. That fix turned out to be its own short guide, [making your laptop wake up for your AI's scheduled tasks](https://github.com/geokao/resources/blob/main/laptop-wake-for-ai-scheduled-tasks.md).
 
 Claude and I wrote down a meta-warning after the third ledger appeared: every clever "just check it at session start" idea adds a small startup tax, and the accumulation is itself the midwit trap. Hence the single shared gate — the principle applied to its own output.
@@ -243,7 +243,7 @@ Claude and I wrote down a meta-warning after the third ledger appeared: every cl
 
 I live in Google Drive; Claude lives in plain-text Markdown. The bridge:
 
-1. **Markdown is canonical. Claude edits only that.** A document I've said I read or edit in Drive gets an auto-generated Word (`.docx`) mirror in a subfolder. Claude never makes one for any other document.
+1. **Markdown is canonical. Claude edits only that.** A document I only need to read in Drive is made as a native Google Doc, and a draft I have to approve goes wherever I'll edit it: the platform's own draft, a Gmail draft, or a Google Doc, never a Word file. Only a document I've said I keep editing in Drive gets an auto-generated Word (`.docx`) mirror in a subfolder.
 2. **Mirrors regenerate in place** — same file, overwritten — so a Drive link to a document survives every future edit. Links are promises; republishing must never break them.
 3. **Edits flow both ways, carefully.** When I edit a mirrored doc in Drive, those edits get folded back into the canonical Markdown *before* anything republishes — and Claude verifies against the **cloud** copy, not the local file, because cloud edits don't reliably sync down (a near-miss taught us that a routine republish would have silently overwritten my writing).
 4. **Only human-read docs get mirrors.** Everything only Claude reads stays plain Markdown.
@@ -399,3 +399,4 @@ Thank you for whichever of these you can do. A report back from the assistant th
 - **2026-11-19 · v1.14** — The library link now opens its README page. The housekeeping list in §8 drops the session handoff-brief writer, which I retired.
 - **2026-11-21 · v1.15** — Corrections in §7 and §8. §7 said Claude occasionally *offers* a premium-tier second opinion; it now reviews its own plan that way automatically before big or outward-facing work, tells me it did, and a hook pauses the first outward-facing step of each kind until a review has run or the step is confirmed. §8 said thirty-odd skills and listed a deep-research harness I'd folded into the research team; it's about twenty now. §15's buttons habit gained one line: if I'd otherwise have to type a reply, it's a button.
 - **2026-11-24 · v1.16** — §9 and §10 no longer describe a skill upload. My skills now load from a synced folder on my computer. The weekly tune-up edits the live skill and leaves a one-line undo, and the morning check-in confirms every skill still loads and undoes an edit that broke one. §9's opening line now says which changes still wait for me, and item 2 says how the tune-up picks its two skills.
+- **2026-12-03 · v1.17** — Corrections where my setup moved on. §10: Claude now adds a to-do reminder on its own when one might help, and tells me, instead of waiting for me to ask. §11: a document I only read is a native Google Doc, drafts I approve go where I'll edit them, and Word mirrors are kept for documents I keep editing in Drive. The intro now credits a scheduled task, not a ledger reminder, with this monthly refresh.
