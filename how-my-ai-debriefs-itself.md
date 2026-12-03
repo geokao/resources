@@ -1,6 +1,6 @@
 # How My AI Debriefs Itself
 
-**Version 1.5 · Last updated November 21, 2026**
+**Version 1.6 · Last updated December 2, 2026**
 
 *by George Kao*
 
@@ -87,6 +87,10 @@ This one is a written procedure with eight steps. These are the ones carrying th
 **Say when you decided *not* to update, and why.** A retro that always finds something has started performing. "Instructions are fine, one small note" is a legitimate and common outcome.
 
 **A retro marked "ran" can still skip the part that matters.** When a session has used other AI models for some of the work, the full procedure asks each of them to critique its own leg, because each holds firsthand evidence the others don't. On one day I checked, 18 of 38 retros marked "ran" had been done inline from memory and never reached that step. A rule I'd have to remember was being skipped about half the time, so a hook now refuses a "ran" status in such a session until the full procedure has been loaded. It's the same move as the word count, applied to the retro itself.
+
+**Then I found out I'd been skipped too.** I had started to suspect my closing button was waste. By the time I clicked it, the AI had usually run its own quick retro already and told me so, so I was asking for work that looked finished. I asked it to check. It read every session I've ever had and compared two groups — the closes where I ask for a retro, and the closes where I only say archive. The ones that ask leave a durable change to the instructions about half the time. The ones that don't, a third of the time. The asking is worth the tokens. But in 39% of those sessions the AI had answered me from memory instead of loading the full procedure, which is the cheaper, shallower version of what I'd asked for. So a second hook now covers my words the way the first one covers the models: when I ask for a retro in plain English, the full procedure has to load before the session can close.
+
+I'd assumed, for months, that typing the word was enough to get the thorough version. Worth asking your own AI which of your standing instructions it follows in full, and which it does from memory.
 
 Three failure modes it's explicitly told to avoid: congratulatory retros with a garnish of minor tweaks; rewriting most of a doc when most of it worked, which means the thread got lost; and answering some adjacent question instead of the one I asked.
 
