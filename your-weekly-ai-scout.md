@@ -2,7 +2,7 @@
 
 ## A scheduled task that finds new ways AI could help your business, and learns from what you tell it
 
-**Version 1.1 · Last updated November 8, 2026**
+**Version 1.2 · Last updated December 3, 2026**
 
 *By George Kao. Written with Claude.*
 
@@ -58,7 +58,7 @@ Tell your scout to check X and Reddit first, then the announcements from the AI 
 So, in order:
 
 1. **Ask your AI to prove it can read each source.** Give it the link to a post from today on X and another on Reddit, and ask it to quote each one back with its date. Whichever it can read, let it search.
-2. **For the ones it can't, save as you scroll.** Most of us scroll anyway. When a post makes you think *could I use that?*, save it, or paste the link into a note your scout reads each week. I do this on X. I keep a bookmark folder called *study & report*, and each night a task reads every post in it along with its top replies, groups the posts by what my AI might change because of them, and checks each idea itself before applying the best ones.
+2. **For the ones it can't, save as you scroll.** Most of us scroll anyway. When a post makes you think *could I use that?*, save it, or paste the link into a note your scout reads each week. I do this on X. Every post I bookmark counts, except the ones in a folder I keep for videos to watch later. Each night a task reads them all along with their top replies, groups the posts by what my AI might change because of them, checks each idea itself before applying the best ones, and then removes the bookmarks it has finished with.
 3. **Look for the same story somewhere else.** When my AI couldn't open a Reddit thread I'd shared, searching for news coverage of the same topic worked instead.
 4. **Read the comments.** On Reddit, the first-hand stories are usually in the comments, and some searches only look at the posts. Ask your scout to open the threads it finds.
 5. **When a source can't be read, the report says so.** "Nothing new on X" and "I couldn't read X this week" describe two different weeks. My own tasks carry a rule against reporting nothing new for a source they could not read.
@@ -109,7 +109,7 @@ A task that runs while you sleep and reads posts written by strangers needs a fe
 5. **It shows its work on the empty weeks.** A "nothing this week" report lists the sources it checked and confirms each one returned at least one recent item.
 6. **Keep the scout small.** Once a week, about half an hour of work, is plenty. Research uses up part of your AI allowance, and a scout that runs daily mostly finds the same ideas seven times.
 
-One more, from my own setup. Two of my tasks, a weekly one and the nightly bookmark reader, now make small, easily undone fixes to my AI's own instructions without asking me first, up to three at a time, each backed up and listed in my next morning check-in with the command that undoes it. Neither may act on something it learned from a forum or somebody's post until it has confirmed the claim itself, against the vendor's own documentation or by testing it. Until then the finding stays a suggestion, however reasonable it sounds, because a stranger's post is the easiest way for bad instructions to get into your setup.
+One more, from my own setup. Two of my tasks, a weekly one and the nightly bookmark reader, now change my AI's own instructions without asking me first, up to three changes per run, each backed up and listed in my next morning check-in with the command that undoes it. Neither may act on something it learned from a forum or somebody's post until it has confirmed the claim itself, against the vendor's own documentation or by testing it. Until then the finding stays a suggestion, however reasonable it sounds, because a stranger's post is the easiest way for bad instructions to get into your setup.
 
 ---
 
