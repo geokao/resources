@@ -4,7 +4,9 @@
 
 *Free, practical resources for getting real work done with AI — written for people who don't think of themselves as technical.*
 
-**Version 2.7 · Last updated 2026-12-03 03:46 CST**
+**Version 2.8 · Last updated 2026-12-04 12:46 CST**
+
+<!-- v2.8 (2026-12-04): debriefs guide renamed "How My AI Self-Heals" (George's pick; v1.7, title only, URL unchanged); its card rebuilt; link text updated in self-improving and what-i-hand. -->
 
 <!-- v2.7 (2026-11-29): Added "Not sure which guide to pick?", a paste-in prompt under The one-minute move that has the reader's AI ask three questions and recommend two or three guides (idea from a Cowork guide's onboarding prompt). Laptop-wake guide v1.13: Cowork's scheduled tasks now run in the cloud. -->
 
@@ -173,7 +175,7 @@ Most of us maintain our AI setup by hand: something goes wrong, we sigh, we add 
 
 </details>
 
-<a href="how-my-ai-debriefs-itself.md"><picture><source media="(min-width: 1012px)" srcset="https://github.com/geokao/resources/raw/main/images/readme-tile-debriefs-desk.png"><img src="images/readme-tile-debriefs.png" alt="How My AI Debriefs Itself: where the lessons come from." width="100%"></picture></a>
+<a href="how-my-ai-debriefs-itself.md"><picture><source media="(min-width: 1012px)" srcset="https://github.com/geokao/resources/raw/main/images/readme-tile-debriefs-desk.png"><img src="images/readme-tile-debriefs.png" alt="How My AI Self-Heals: where the lessons come from." width="100%"></picture></a>
 
 My AI reviews each session for the small, repeated time-wasters that add up.
 
