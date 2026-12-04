@@ -1,6 +1,6 @@
-# How My AI Debriefs Itself
+# How My AI Self-Heals
 
-**Version 1.6 · Last updated December 2, 2026**
+**Version 1.7 · Last updated December 4, 2026**
 
 *by George Kao*
 
