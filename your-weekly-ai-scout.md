@@ -2,7 +2,7 @@
 
 ## A scheduled task that finds new ways AI could help your business, and learns from what you tell it
 
-**Version 1.2 · Last updated December 3, 2026**
+**Version 1.3 · Last updated December 5, 2026**
 
 *By George Kao. Written with Claude.*
 
@@ -109,7 +109,7 @@ A task that runs while you sleep and reads posts written by strangers needs a fe
 5. **It shows its work on the empty weeks.** A "nothing this week" report lists the sources it checked and confirms each one returned at least one recent item.
 6. **Keep the scout small.** Once a week, about half an hour of work, is plenty. Research uses up part of your AI allowance, and a scout that runs daily mostly finds the same ideas seven times.
 
-One more, from my own setup. Two of my tasks, a weekly one and the nightly bookmark reader, now change my AI's own instructions without asking me first, up to three changes per run, each backed up and listed in my next morning check-in with the command that undoes it. Neither may act on something it learned from a forum or somebody's post until it has confirmed the claim itself, against the vendor's own documentation or by testing it. Until then the finding stays a suggestion, however reasonable it sounds, because a stranger's post is the easiest way for bad instructions to get into your setup.
+One more, from my own setup. Two of my tasks, a weekly one and the nightly bookmark reader, now change my AI's own instructions without asking me first, up to three changes per run, each backed up and listed in my next morning check-in with the command that undoes it. Neither may act on a factual claim from a forum or somebody's post (a price, a limit, what a tool does) until it has confirmed the claim against the vendor's own documentation or with a test of its own. Until then the finding stays a suggestion, however reasonable it sounds, because a stranger's post is the easiest way for bad instructions to get into your setup. A way of working is different. The nightly reader may adopt one on its own judgment, but only into a process whose files it has just read.
 
 ---
 
