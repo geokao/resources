@@ -2,7 +2,7 @@
 
 ## A non-technical guide to checking AI work that looks finished
 
-**Version 1.7 · Last updated November 21, 2026**
+**Version 1.8 · Last updated December 5, 2026**
 <!-- v1.7: Shape 5's fix gains its own blind spot (a run that ends on "I'll wait" raises no error text) and the check that now covers it. -->
 
 *By George Kao. Written with Claude.*
@@ -120,7 +120,7 @@ These claims also expire, and they don't announce it — vendors ship new capabi
 
 **What to ask.** *"What did you actually look at to decide that?"* Then: *"Is there a control inside the product itself that does this?"*
 
-Then write it down. I keep one file of these, and each row has three columns: the date, the exact attempt that failed, and one check that would prove it had changed. A monthly pass re-runs them. Its first finding was that one of my recorded impossibilities had been a single failed attempt all along.
+Then write it down. I keep one file of these, and each row has three columns: the date, the exact attempt that failed, and one check that would prove it had changed. A monthly pass re-runs the costliest one and up to four more. Its first finding was that one of my recorded impossibilities had been a single failed attempt all along.
 
 I've since widened it past tool refusals to anything I still have to do by hand — a command I paste, a button only I can tap. Same three columns, same monthly re-test, on the theory that some of those will stop being necessary and nobody will send me a notice when they do.
 
@@ -260,7 +260,7 @@ Plenty of AI work sits outside all of this. Drafting, brainstorming, explaining,
 
 I'd also rather not leave you with a lower opinion of your AI than I have of mine. My AI runs most of my business, writes with me every day, and I keep handing it more. Knowing where the floor is soft is what makes handing it more reasonable.
 
-Every incident above was caught by one more question, usually a dull one, and none of them by suspicion. So the whole practice is four questions, asked only on the jobs whose answers I would otherwise never look at again.
+Every incident above was caught by one more question, usually a dull one, and none of them by suspicion. So the whole practice is one question per shape, asked only on the jobs whose answers I would otherwise never look at again.
 
 ---
 
