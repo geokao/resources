@@ -1,6 +1,6 @@
 # Is your Claude 5-hour limit maxing out quickly?
 
-**Version 1.7 · Last updated November 21, 2026**
+**Version 1.8 · Last updated December 5, 2026**
 
 Some days the meter hits 100% and you genuinely can't account for the spike. You weren't running anything unusual. You may even have switched to a cheaper model. And there's no way to argue with a number you can't check.
 
@@ -44,6 +44,7 @@ import glob, json, os, collections
 files = glob.glob(os.path.expanduser("~/.claude/projects/*/*.jsonl"))
 assert files, "No transcripts found — wrong path, or Claude Code has never run here."
 day = collections.defaultdict(lambda: {"total": 0, "fresh": 0, "reqs": 0})
+seen = set()   # each content block repeats its request's usage; count each request once
 for f in files:
     for line in open(f, errors="replace"):
         if '"usage"' not in line:
@@ -56,6 +57,10 @@ for f in files:
         ts = r.get("timestamp")
         if not u or not ts:
             continue
+        mid = (r.get("message") or {}).get("id")
+        if mid in seen:
+            continue
+        seen.add(mid)
         d = day[ts[:10]]
         fresh = (u.get("input_tokens", 0) + u.get("output_tokens", 0)
                  + u.get("cache_creation_input_tokens", 0))
@@ -91,7 +96,7 @@ for ts, _, _ in rows:
 print(f"peak 5h: {best[0]/1e6:.1f}M total, {best[1]/1e6:.2f}M fresh, starting {best[2]}")
 ```
 
-Mine came out at **410M total and 11.3M fresh**. If cache reads are excluded from the subscription meter the way they are from the API meter, 11.3M fresh tokens should not exhaust a Max 5-hour window.
+Mine came out at **267M total and 5.05M fresh**. My first run said 410M and 11.3M, because it counted many requests more than once; the check above fixes that. If cache reads are excluded from the subscription meter the way they are from the API meter, 5 million fresh tokens should not exhaust a Max 5-hour window.
 
 ### 3. Cache health
 
