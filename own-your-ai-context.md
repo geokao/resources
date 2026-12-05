@@ -2,7 +2,7 @@
 
 ## A non-technical guide to switching AI tools freely — without losing everything your AI knows about you
 
-**Version 1.9 · Last updated November 8, 2026**
+**Version 1.10 · Last updated December 5, 2026**
 
 *By George Kao. Written with Claude.*
 
@@ -158,7 +158,7 @@ With the system in place, switching is undramatic:
 So you're never surprised — what doesn't transfer:
 
 1. **Chat history** — mostly stays where it is. Google's importer will pull a ChatGPT or Claude export into Gemini, which genuinely helps on switching day, but it runs one direction and isn't offered everywhere. Plan as though your history stays put; the journal and playbooks are your continuity, so write them accordingly.
-2. **In-app automations, custom GPTs, skills, scheduled tasks** — these are vendor-side machinery. Their *instructions* travel as files (that's your rebuild spec); the machinery gets recreated per platform. That only holds if the instructions are in a file. Part 2's rule — the file is the original, the box is the copy — applies to every settings box, not just your identity file: a project's instructions, a custom GPT's setup, a Gem. In July 2026 I set up a project inside an AI by typing its instructions into the browser and saving them nowhere else; four days later I went to update them, searched my folder history and my old chats, found nothing, and had to rebuild the text out of a different document. Nothing had errored to tell me it was never saved.
+2. **In-app automations, custom GPTs, scheduled tasks** — these are vendor-side machinery. Their *instructions* travel as files (that's your rebuild spec); the machinery gets recreated per platform. That only holds if the instructions are in a file. Part 2's rule — the file is the original, the box is the copy — applies to every settings box, not just your identity file: a project's instructions, a custom GPT's setup, a Gem. In July 2026 I set up a project inside an AI by typing its instructions into the browser and saving them nowhere else; four days later I went to update them, searched my folder history and my old chats, found nothing, and had to rebuild the text out of a different document. Nothing had errored to tell me it was never saved. Skills are the one exception I've found. Kept as plain folders in the open SKILL.md format, they're read by both Claude Code and OpenAI's Codex, so I point both at the same folder and each edit reaches both.
 3. **Connectors and integrations** (email, calendar, other apps) — reconnected per app, usually in minutes.
 
 ## Part 7 — Keep it alive
@@ -240,6 +240,7 @@ Thank you for whichever of these you can do. A report back from the assistant th
 
 **Changelog**
 
+- **v1.10 — December 5, 2026.** Part 6 no longer lists skills as machinery you rebuild on every platform. Mine are plain SKILL.md folders that Claude Code and Codex both read, so one copy serves both.
 - **v1.9 — November 8, 2026.** Two changes from my own setup. Part 7 said my sync runs at the start of the day's first session, but mine runs on a schedule every morning, so the line now says that. Part 4 also says what I did once my AI's memory lived in files: I paused its cloud memory, and the files carry everything.
 - **v1.8 — October 3, 2026.** My own journal caught a bug in this page's wiring prompt. The journal is newest-first, but the prompt told the AI to *append* an entry, and an AI that takes "append" literally writes at the bottom, which is exactly what mine kept doing until I changed my own instruction to say "at the top, just below the template." The prompt now says the same. It also tells an AI with no access to your files to say so and ask you to paste the starting file in, instead of guessing what it says.
 - **v1.7 — August 12, 2026.** Housekeeping the doc's own subject caught it out on. This page carried its version number in two places, and when v1.6 shipped only one of them moved — so a file whose whole point is keeping copies in sync was telling every AI that read it to compare a version line it disagreed with itself about. The sign-off no longer repeats the version; the header and this changelog are the only two, and they move together. The count in Part 5 and the count in the v1.4 note below were also two different numbers for the same day; they now agree.
