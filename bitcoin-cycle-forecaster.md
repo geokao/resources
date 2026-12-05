@@ -2,7 +2,7 @@
 
 ## It blends the power-law trend with Bitbo's Cycle Repeat, and it shows its own test record
 
-**Version 1.12 · Last updated December 2, 2026**
+**Version 1.13 · Last updated December 5, 2026**
 <!-- v1.12: studied @TheRealPlanC's "show me your better model" challenge and 44 of its 48 replies (work item 12): no rival model was offered, the strongest criticisms all asked for walk-forward evidence, and the one named model (CVDD) has no free daily series deep enough to test. His separate claim that the calendar-time OLS power law overinflates 5- and 10-year values is about the exact line this page publishes there, so the 5- and 10-year figures now print the cautious line beside the trend line with their measured record and independent-span counts ("How much to trust it" item 1 and the growth table). A pre-registered test to SWAP that line was written, reviewed and abandoned before it ran: no model change. A read-only diagnostic in its place found that no 5- or 10-year test in the record forecast as short a distance, relative to the history behind it, as today's numbers do, and that the one extrapolation-matched window available (3 years, 2023 origins) is worse for the trend line than its overall record — new item 2. New cover (v3.3): the three accuracy bars now run worst to best so the eye lands on this forecaster's, and the table carries the long-run record. -->
 <!-- v1.11: rerun on data through December 1, 2026. -->
 <!-- v1.10: rerun on data through November 30, 2026 (both charts, What it said, growth table, cycle position, ₿ear Power reading and backtest counts); new cover, now titled Bitcoin Cycle Forecaster: the price against the forecasts made 12 months ahead (inside the 80% range in 80% of 409 weekly checks; typical 1-year miss ×1.42 vs ×1.51 for the protocol-time power law and ×1.59 for the calendar one), with a table of today, 1 year, the top, 5 and 10 years; credits @TheRealPlanC (my plan starts ₿ear Power on his block-height 1% line; his Power Law of Lows tested as work item 11) and names the published fits behind two of the four floor curves. -->
@@ -109,7 +109,7 @@ Bitcoin closed at $59,597, about 41% of the trend line's $147,119.
 - **One year out (December 1, 2027):** midpoint $172,987, with an 80% range of $98,722 to $401,431.
 - **Next 3 months' low:** between $50.5K and $59.9K, sometime between December 2, 2026 and January 31, 2027.
 - **Next 3 months' high:** between $62.2K and $86.3K, sometime between December 21, 2026 and February 27, 2027.
-- **Has this cycle's low ($58,525 on June 30, 2026) already happened?** 24% likely, by this method, down from 82% on November 7 at $75,724. Read item 4 above before leaning on that 24%.
+- **Has this cycle's low ($58,525 on June 30, 2026) already happened?** 24% likely, by this method, down from 82% on November 7 at $75,724. Read item 5 above before leaning on that 24%.
 - **Next cycle top:** $224K to $638K, between April 2029 and December 2029, most likely around August 2029. The forecast's own path peaks near $316K in July 2029, and Cycle Repeat says $443K in September 2029.
 
 This table puts the forecast beside Bitcoin ₿ear Power 🧸 (next section), started September 19, 2026 with k = 0.75, as yearly growth rates from $59,597:
