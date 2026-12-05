@@ -4,7 +4,9 @@
 
 *Free, practical resources for getting real work done with AI — written for people who don't think of themselves as technical.*
 
-**Version 2.8 · Last updated 2026-12-04 12:46 CST**
+**Version 2.9 · Last updated 2026-12-05 11:11 CST**
+
+<!-- v2.9 (2026-12-05): audit pass, 15 guides corrected. Browser guide: Claude now tries browser work itself before handing it on (11.12 rewritten), retired jobs marked. Two-AI guide: the second AI is a specialist now, not overflow; broken anchor fixed. Limit guide: measurement 1 now counts each request once; headline re-measured (267M/5.05M, was 410M/11.3M). Small factual fixes in the scout, self-heals, self-improving, what-i-hand, bitcoin, laptop-wake, when-done, remove-ai-isms, How I Work, seven-AIs, inbox and if-something guides. Browser blurb drops its rule count; morning check-in reading time 11 → 13. -->
 
 <!-- v2.8 (2026-12-04): debriefs guide renamed "How My AI Self-Heals" (George's pick; v1.7, title only, URL unchanged); its card rebuilt; link text updated in self-improving and what-i-hand. -->
 
@@ -221,7 +223,7 @@ Let your AI work in your own browser, and catch the failures that report themsel
 
 <details><summary>More about this guide</summary>
 
-Your AI can work in the browser you're already signed into, which is where the parts of a business with no API live — the admin page with no export button, the platform that will never build you an integration. This is what three months of that taught me, and most of it is about failures that report themselves as successes: a field that displays your text and then reverts it, a tab that swallows keystrokes while confirming it typed them, a page that says an upload didn't happen after it did. Plus what I never let it do, and why the people arguing against this whole practice aren't wrong. Updated September 2026 with a head-to-head: Claude and GPT-6 running the same five tasks in my Chrome, all four combinations scored, and eight rules from what went wrong along the way. Also updated in August for a browser extension that changed under us — including one restriction I'd written down as permanent that had already been fixed without my noticing, which is its own lesson about how these documents go stale. Updated November 2026: the jobs I've since retired are gone, and so is the advice to borrow a tab while your person is at the keyboard. The second half is addressed to your AI rather than to you, so you can hand it straight over. About 53 minutes to read, or one minute to hand over.
+Your AI can work in the browser you're already signed into, which is where the parts of a business with no API live — the admin page with no export button, the platform that will never build you an integration. This is what three months of that taught me, and most of it is about failures that report themselves as successes: a field that displays your text and then reverts it, a tab that swallows keystrokes while confirming it typed them, a page that says an upload didn't happen after it did. Plus what I never let it do, and why the people arguing against this whole practice aren't wrong. Updated September 2026 with a head-to-head: Claude and GPT-6 running the same five tasks in my Chrome, all four combinations scored, and the rules I took from what went wrong along the way. Also updated in August for a browser extension that changed under us — including one restriction I'd written down as permanent that had already been fixed without my noticing, which is its own lesson about how these documents go stale. Updated November 2026: the jobs I'd retired by then are gone, and so is the advice to borrow a tab while your person is at the keyboard. Updated December 2026: Claude now tries every browser step itself before handing a job to the other agent, and two more retired jobs are marked. The second half is addressed to your AI rather than to you, so you can hand it straight over. About 53 minutes to read, or one minute to hand over.
 
 🔗 Link to this guide: https://github.com/geokao/resources/blob/main/your-ai-in-your-browser.md
 
@@ -245,7 +247,7 @@ Overnight tasks can fail without telling you. A short morning check shows which 
 
 <details><summary>More about this guide</summary>
 
-If your AI runs tasks while you sleep, some of them will fail without telling you. A task that found nothing and a task that never started can look exactly alike. This sets up one more scheduled task that runs before you wake, checks that each overnight task left behind what it should have, and leaves you a short note with only what needs you. Includes the one-file ledger that makes a silent failure visible, the rules that keep the note short, and, for the Claude desktop app, a link that hands your reply to a fresh session so the follow-up happens where you normally work. About 11 minutes to read, or one minute to hand over.
+If your AI runs tasks while you sleep, some of them will fail without telling you. A task that found nothing and a task that never started can look exactly alike. This sets up one more scheduled task that runs before you wake, checks that each overnight task left behind what it should have, and leaves you a short note with only what needs you. Includes the one-file ledger that makes a silent failure visible, the rules that keep the note short, and, for the Claude desktop app, a link that hands your reply to a fresh session so the follow-up happens where you normally work. About 13 minutes to read, or one minute to hand over.
 
 🔗 Link to this guide: https://github.com/geokao/resources/blob/main/ai-morning-check-in.md
 
