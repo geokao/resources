@@ -3,7 +3,7 @@
 *A field guide from a non-coder's studio*
 
 **George Kao** · [www.georgekao.com](https://www.georgekao.com)
-**Version 1.17 · Last updated December 3, 2026** · Refreshed monthly (changelog at the bottom) · Reading time: ~30 minutes
+**Version 1.18 · Last updated December 5, 2026** · Refreshed monthly (changelog at the bottom) · Reading time: ~30 minutes
 
 Corrections and suggestions welcome — this doc also lives at [github.com/geokao/resources](https://github.com/geokao/resources/blob/main/README.md), where anyone can file one.
 
@@ -38,7 +38,7 @@ Three commitments sit under that:
 ## 2 · My setup at a glance
 
 1. **The app:** Claude Code, in the Claude desktop app. Don't let the name put you off — I don't write code. Claude Code is Claude with hands: it can read, edit, and organize the files in a folder, run tasks, and use my connected tools. (Anthropic also offers Cowork, a sibling doorway to the same engine built for non-coders; I just happen to live in Claude Code.) I've stopped using the claude.ai website almost entirely; everything happens in folders now.
-2. **The filing cabinet:** one big Google Drive–synced folder tree. Drive keeps it backed up and lets me open any document from any device; Claude works on the same files locally. On day one, also change where Claude Code keeps its working copies: by default each session's copy sits inside the project folder, where Drive syncs it ([the fix, and how I cleared the 8 GB that piled up](https://github.com/geokao/resources/blob/main/claude-copies-in-your-drive.md)).
+2. **The filing cabinet:** one big Google Drive–synced folder tree. Drive keeps it backed up and lets me open any document from any device; Claude works on the same files locally. On day one, also change where Claude Code keeps its working copies: by default each session's copy sits inside the project folder, where Drive syncs it ([the fix, and how I cleared most of the 8 GB that piled up](https://github.com/geokao/resources/blob/main/claude-copies-in-your-drive.md)).
 3. **One folder per domain of life.** Sixty-odd of them: blog posts, course creation, website, branding, research projects, health, home, finances. Each folder is a self-contained workspace — its own instructions, its own accumulated memory, its own chat history.
 4. **Git underneath, invisibly.** Most folders are version-controlled. Claude commits changes automatically as part of finishing work and never bothers me with the mechanics — no hashes, no jargon, just "your changes are saved." I get a full undo-history for free.
 5. **A strong model in the main seat, cheap models doing the lifting.** Explained in §7 — this is the money math that makes heavy daily use affordable.
@@ -227,7 +227,7 @@ So most recurring *reminders* live in **plain-text ledger files with due dates**
 1. **Skill change notes** — one per skill the weekly tune-up edited, each with its own undo.
 2. **Pending process-upgrade proposals** — anything the weekly scan found.
 3. **The doc-bloat clock** — which project folders have grown enough to deserve a cleanup pass (the ledger from §6's origin story).
-4. **Scheduled nudges** — low-frequency jobs where Claude has real work to do when the date arrives ("refresh the portable AI prompt"), each a row with a due date and a pointer to the how. A reminder that only needs *me* to decide or act doesn't go here anymore. When a reminder might help, Claude adds it to my to-do app without being asked and tells me so. Claude also finishes every step it can and leaves me a short list of the steps only I can take. I moved fifteen rows out in one afternoon once I noticed Claude was re-reading them every morning for nothing.
+4. **Scheduled nudges** — low-frequency jobs where Claude has real work to do when the date arrives ("check whether a newer model is out for one of my tools"), each a row with a due date and a pointer to the how. A reminder that only needs *me* to decide or act doesn't go here anymore. When a reminder might help, Claude adds it to my to-do app without being asked and tells me so. Claude also finishes every step it can and leaves me a short list of the steps only I can take. I moved fifteen rows out in one afternoon once I noticed Claude was re-reading them every morning for nothing.
 
 Three refinements keep this honest:
 
@@ -306,7 +306,7 @@ Whatever your metaphysics about AI, the working stance of *colleague* — apprec
 Quick hits, each generalizable:
 
 1. **"Back up Claude."** One phrase triggers a script that mirrors Claude's entire brain — chat history, memory, instructions, settings — into a Drive folder. The script finds its destination by a hidden marker file, so even renaming the backup folder can't break it. Cheap insurance against a dead laptop.
-2. **A portable AI prompt.** One document defining how I like to work — pasted into the settings of every AI I use (ChatGPT, Gemini, Grok…), with a compressed variant maintained for tools with tight character limits. A quarterly ledger nudge reminds me to refresh it. My preferences travel with me.
+2. **A portable AI prompt.** One document defining how I like to work — pasted into the settings of every AI I use (ChatGPT, Gemini, Grok…), with a compressed variant maintained for tools with tight character limits. A quarterly reminder on my to-do list brings it back to me for a refresh. My preferences travel with me.
 3. **Dead-end memos.** Covered in §4 but worth its own line: when you research something and conclude it's impossible or not worth it, *save the conclusion*. The alternative is re-researching it every few months, forever.
 4. **Outputs always land in the project folder** — never the Desktop, never a temp directory — and Claude tells me the path in plain language. (I delete liberally from my Desktop; anything saved there is on borrowed time.)
 5. **One canonical playbook per external tool.** Every SaaS platform I automate against (my course platform, for instance) gets a single living document holding the connection details, the API's gotchas, and the recipes that work. New sessions read it instead of re-deriving it. When a session learns a new trap, it folds the lesson back in.
@@ -400,3 +400,4 @@ Thank you for whichever of these you can do. A report back from the assistant th
 - **2026-11-21 · v1.15** — Corrections in §7 and §8. §7 said Claude occasionally *offers* a premium-tier second opinion; it now reviews its own plan that way automatically before big or outward-facing work, tells me it did, and a hook pauses the first outward-facing step of each kind until a review has run or the step is confirmed. §8 said thirty-odd skills and listed a deep-research harness I'd folded into the research team; it's about twenty now. §15's buttons habit gained one line: if I'd otherwise have to type a reply, it's a button.
 - **2026-11-24 · v1.16** — §9 and §10 no longer describe a skill upload. My skills now load from a synced folder on my computer. The weekly tune-up edits the live skill and leaves a one-line undo, and the morning check-in confirms every skill still loads and undoes an edit that broke one. §9's opening line now says which changes still wait for me, and item 2 says how the tune-up picks its two skills.
 - **2026-12-03 · v1.17** — Corrections where my setup moved on. §10: Claude now adds a to-do reminder on its own when one might help, and tells me, instead of waiting for me to ask. §11: a document I only read is a native Google Doc, drafts I approve go where I'll edit them, and Word mirrors are kept for documents I keep editing in Drive. The intro now credits a scheduled task, not a ledger reminder, with this monthly refresh.
+- **2026-12-05 · v1.18** — Three small corrections. §2's link now says the cleanup cleared most of the 8 GB. §10's example of a ledger row was one I'd moved to my to-do list; it's now a job Claude does itself. §15 now says the portable-prompt reminder lives on my to-do list.
