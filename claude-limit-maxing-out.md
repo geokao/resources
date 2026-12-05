@@ -1,6 +1,6 @@
 # Is your Claude 5-hour limit maxing out quickly?
 
-**Version 1.8 · Last updated December 5, 2026**
+**Version 1.9 · Last updated December 5, 2026**
 
 Some days the meter hits 100% and you genuinely can't account for the spike. You weren't running anything unusual. You may even have switched to a cheaper model. And there's no way to argue with a number you can't check.
 
@@ -112,7 +112,7 @@ Everything above describes one day. On its own that proves nothing, because mayb
 
 So: **rank your peak 5-hour window against the same window on every day of the last two weeks.**
 
-Mine was the **6th largest of 14**. Five recent days had bigger peak windows — one nearly twice as big — and none of them hit the limit. My day *total* was the lowest of the fourteen.
+Counted once per request, mine was the **4th largest of 14**. Three recent days had bigger peak windows, and none of them hit the limit. The fresh tokens show the gap more clearly. Two of those days had about twice as many in their peak window, 10.7M and 9.1M against my 5.05M. My day *total* came 8th of the fourteen. My first run counted many requests more than once, put the window 6th, and had the day total as the lowest of the fourteen. Neither held up.
 
 That's the difference between "I feel like I'm being over-charged" and a claim someone can check. It's also the step most likely to tell you that you were wrong and the day really was heavy. Both outcomes are worth having.
 
