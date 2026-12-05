@@ -2,7 +2,7 @@
 
 ## Keep one in charge of the project. Give the other a job worth checking.
 
-**Version 1.6 · Last updated November 21, 2026**
+**Version 1.7 · Last updated December 5, 2026**
 
 *By George Kao. Directed by Claude, with GPT-6's deep guidance and writing.*
 
@@ -45,7 +45,7 @@ Either AI can be your hub. Start with whichever already knows your work, and sav
 
 2. **Check claims against primary sources.** GPT found that course material Claude had helped write misread research and a vendor's policy. It quoted the passages and linked the original sources. Claude checked the quotations against the source files: 40/40 matched.
 
-3. **Do work the hub's tools can't reach.** GPT changed scheduled posts that Claude couldn't reach with its available browser tools. Claude recorded that it couldn't independently re-read the changes and arranged a later check. The browser mechanics belong in [Two agents, one browser](your-ai-in-your-browser.md#11--two-agents-one-browser-what-a-head-to-head-taught-me).
+3. **Do work the hub's tools can't reach.** GPT changed scheduled posts that Claude couldn't reach with its available browser tools. Claude recorded that it couldn't independently re-read the changes and arranged a later check. The browser mechanics belong in [Two agents, one browser](your-ai-in-your-browser.md#11--two-agents-one-browser).
 
 4. **Ask the other AI about itself.** GPT's audit found ten factual errors in Claude's proposed account of GPT's product. I now treat an AI's description of a rival as especially suspect. Ask the rival to check current official documentation and demonstrate the disputed capability where possible; its unsupported self-description is still a claim.
 
@@ -138,7 +138,7 @@ Record the attempted action and the returned error. In my security audit, GPT ha
 
 Keep recoverable observations marked as partial and unverified. Don't disguise a prohibited request to get around a refusal. A capacity error, missing source, policy refusal and unavailable tool need different responses.
 
-For a tool reporting a permission the human was never shown, follow the [browser guide's permission account](your-ai-in-your-browser.md#11--two-agents-one-browser-what-a-head-to-head-taught-me). Check the permission through the supported interface. Current [OpenAI documentation on automatic approval review](https://learn.chatgpt.com/docs/sandboxing/auto-review) can help distinguish that reviewer from the person using the app.
+For a tool reporting a permission the human was never shown, follow the [browser guide's permission account](your-ai-in-your-browser.md#11--two-agents-one-browser). Check the permission through the supported interface. Current [OpenAI documentation on automatic approval review](https://learn.chatgpt.com/docs/sandboxing/auto-review) can help distinguish that reviewer from the person using the app.
 
 ## 5 · Let long jobs run without making the person watch
 
@@ -162,7 +162,7 @@ Save the useful result in the project the person already uses. Repeat the review
 
 ## 7 · Pace the two allowances by the day
 
-Most AI plans come with a weekly allowance. If you only look at the meter when it runs low, the warning comes too late to change course. Since October 8, my AI has done one small sum every morning, separately for each tool: the percentage left, divided by the days until it resets. That's today's share. Optional work goes to whichever AI has more of today's share unused.
+Most AI plans come with a weekly allowance. If you only look at the meter when it runs low, the warning comes too late to change course. Since October 8, my AI has done one small sum every morning, separately for each tool: the percentage left, divided by the days until it resets. That's today's share. Optional work went to whichever AI had more of today's share unused.
 
 Two adjustments made the sum fit a working week. I keep 10% of Claude's allowance in reserve for the last day before it resets, so a late request always finds something left. And on a day when either AI has used up its share, it does what I ask for and nothing optional.
 
@@ -172,7 +172,7 @@ The readings from October 8 to November 8, 2026 (32 days):
 2. The daily share was overspent on only 2 of the 32 days.
 3. The other AI was the one going to waste. It never used more than 15% of a week's allowance, and most weeks it used between 3% and 10%.
 
-So the check didn't do what I built it for. It rarely caught me overspending. Instead it turned up capacity I was paying for and leaving idle, and it gave my AI a standing reason to send research and reviews to the AI with room to spare.
+So the check didn't do what I built it for. It rarely caught me overspending. Instead it turned up capacity I was paying for and leaving idle, and it gave my AI a standing reason to send research and reviews to the AI with room to spare. In December I moved that other AI to a smaller plan, and its role changed. It's now a specialist I call for particular jobs, and I no longer send it spare work. The morning sum still runs for both.
 
 You don't need any tooling for this. Ask your AI to open both usage pages once each morning and work out the two numbers before it plans the day. Meters can lag, though. One of mine only refreshes when that AI does agent work, so anything done in its chat window never shows up. Treat each reading as a floor on what you've used.
 
