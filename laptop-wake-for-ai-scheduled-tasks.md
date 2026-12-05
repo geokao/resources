@@ -1,6 +1,6 @@
 # How to Make Your Laptop Wake Up for Your AI's Scheduled Tasks
 
-**Version 1.13 · Last updated November 29, 2026**
+**Version 1.14 · Last updated December 5, 2026**
 
 *By George Kao. Written with Claude, from about six months of running overnight AI tasks on a laptop that sleeps.*
 
@@ -242,7 +242,7 @@ These are the ones that cost me something.
 
 11. **Prefer tasks that read state over tasks that consume events.** A task that takes a fresh snapshot and compares it to last time will self-heal after a missed night. A task that processes "everything new since I last ran" loses that night permanently if it doesn't fire. Design for the missed night — it will happen.
 
-12. **Not everything belongs at 3am.** Overnight is for heavy, private grinding. If a task's output *reaches other people* when it runs — publishing a post, sending an email, triggering a notification — put it in a daytime slot. A 3am send lands in real inboxes at 3am, and you're asleep and can't fix it.
+12. **Not everything belongs at 3am.** Overnight is for heavy, private grinding. If a task's output *reaches other people* when it runs — publishing a post, sending an email, triggering a notification — don't let it go out at 3am. A send at that hour arrives in real inboxes while you're asleep and can't fix anything. Most platforms let you schedule, so my overnight jobs prepare the post or email and have the platform hold it until morning. A daytime slot is only for a platform that can't schedule.
 
 13. **Verify at creation, every time.** Whenever you add an overnight task, re-check that the wake window still covers it — the task plus your buffer, not just the task. Mine logs the computed window each night, and has a dry-run mode so I can test any future date without waiting for that night to arrive. Build yourself the same escape hatch. And watch the gap between your last task and your ceiling. I added a nightly job at 5:12am against a 5:30am ceiling, which left almost no room for it to finish, and it died to exactly that (lesson 6). Whenever the latest task changes, re-derive the ceiling and the margin from it, and remember that a queue delay of the size I have actually seen (lesson 14) pushes a start later still.
 
