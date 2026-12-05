@@ -1,6 +1,6 @@
 # Remove AI-isms — an editing workflow for AI-assisted writing
 
-**Version 1.13 · Last updated December 3, 2026**
+**Version 1.14 · Last updated December 5, 2026**
 
 AI-assisted drafts share a recognizable set of tells — overused words, repeated sentence shapes, endings that sound profound and say nothing. Readers have learned them, and when they spot them, they stop reading.
 
@@ -241,7 +241,7 @@ AI reaches for a small set of flourishes to make sentences and paragraphs feel w
 
 Check each before returning.
 
-- **Never return a rewrite without running the 10-family final scan.** It is the #1 failure mode of this workflow, and it is mandatory.
+- **Never return a rewrite without running the full final scan.** It is the #1 failure mode of this workflow, and it is mandatory.
 - **Do not skip Pass 1 or Pass 2 to save effort.** The passes build on each other; the rewrite gets worse without the audit in front of it. Very short draft → make the passes tight, don't eliminate them.
 - **Do not add new information.** A study, number or name not in the source → remove it. This is a voice edit only.
 - **Do not rewrite "It's not X, it's Y" the same way twice in one piece.** Uniform substitution is a new tic.
