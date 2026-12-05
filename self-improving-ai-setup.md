@@ -1,6 +1,6 @@
 # Give Your AI a Way to Improve Itself
 
-**Version 1.14 · Last updated November 29, 2026**
+**Version 1.15 · Last updated December 5, 2026**
 
 *by George Kao*
 
@@ -32,7 +32,7 @@ Its last step may apply up to three small, mechanical fixes on its own, each wri
 
 A daily check-in makes the other four safe: it reads what everything did overnight and puts anything needing me in one short list. It now runs on its own before I'm up, and it also applies queued suggestions that pass the same tests as the Monday door's fixes, up to three a day, so small ones don't wait a week for me.
 
-To answer the question I get most: no, none of the improvement agents are daily. Weekly is enough for finding improvements. Daily is for *surfacing*, and for applying the small ones already found.
+The question I get most is whether any of the improvement agents run daily. Most are weekly, and weekly is enough for finding improvements. One exception runs nightly. It reads the posts I bookmarked and applies what holds up. Otherwise daily is for *surfacing*, and for applying the small ones already found.
 
 ## It used to be six agents, and my AI redesigned it to four
 
@@ -56,7 +56,7 @@ An AI that edits its own instructions is a genuinely bad idea implemented carele
 
 ### 1. Internal and reversible, or it escalates
 
-An agent that has editing rights at all may edit a rule, a playbook, a ledger, a note. It may not send an email, publish a post, spend money, delete my data, or change a permission. Anything outward-facing stops and waits for me, every time, no exceptions and no judgment calls about whether this one seems fine.
+An agent that has editing rights at all may edit a rule, a playbook, a ledger, a note. It may not send an email, publish a post, spend money, delete my data, or loosen a permission. Anything outward-facing stops and waits for me, every time, no exceptions and no judgment calls about whether this one seems fine.
 
 The test is a single question: can I undo it by myself tomorrow? Importance never enters into it.
 
