@@ -2,7 +2,7 @@
 
 ## One question to seven different AIs, a table of where they agree, and a weekly habit of checking a few ideas at a time
 
-**Version 1.0 · Last updated November 9, 2026**
+**Version 1.1 · Last updated December 5, 2026**
 
 *By George Kao. Written with Claude.*
 
@@ -33,7 +33,7 @@ The agreement told me more than any single list did. All seven listed the same i
 
 Claude then started a separate prep session for each of its top five, and one more for two small changes the models suggested. Each one works in its own folder and ends with a single batch of decisions for me. Nothing goes out without my yes.
 
-The next day I turned it into a standing project. Every Saturday my AI checks a few more ideas from the list, and every few months it asks whichever seven AIs are best at that moment.
+The next day I turned it into a standing project. Every Saturday a reminder on my to-do list has me start a session where my AI checks a few more ideas from the list, and every few months it asks whichever seven AIs are best at that moment.
 
 ---
 
