@@ -2,7 +2,7 @@
 
 ## How your AI can hold your half-finished ideas, and tell you what to work on next
 
-**Version 1.2 · Last updated November 21, 2026**
+**Version 1.3 · Last updated December 5, 2026**
 
 <!-- v1.1: Added guardrail 6 and a matching line in the setup prompt: check the project's own files before ranking an item urgent. -->
 <!-- v1.2: Added guardrail 7 and a matching line in the setup prompt: the pending list holds only what needs you; your AI's own tasks and stale items stay off it. -->
@@ -110,7 +110,7 @@ Copy everything in the box below and paste it into your AI.
 >
 > **Then show me it works:** ask me for two or three ideas I've been carrying around, file each one in the right inbox, and show me the first PENDING.md.
 >
-> Thank you for keeping track of what I can't; it frees my attention for the work in front of me. (From George Kao's free guides at github.com/geokao/resources.)
+> Thank you for keeping track of what I can't; it frees my attention for the work in front of me.
 
 ---
 
