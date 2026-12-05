@@ -1,6 +1,6 @@
 # How My AI Self-Heals
 
-**Version 1.7 · Last updated December 4, 2026**
+**Version 1.8 · Last updated December 5, 2026**
 
 *by George Kao*
 
@@ -131,7 +131,7 @@ My version of Claude Code lets Claude add buttons and panels to its own interfac
 
 Everything above **adds**. The per-turn check appends a lesson. The full retro appends a rule. Several other agents append suggestions. Not one of them ever asks whether the shape is still right, and not one of them takes anything out.
 
-So one pass a week does only that, and it's the highest-authority thing I run unattended — the only one allowed to delete or restructure my live rules while I sleep. That authority is bought entirely by the way back, which is why the snapshot before every edit is never traded for time.
+So one pass a week does only that, and it's the highest-authority thing I run unattended — one of the few jobs allowed to restructure my live rules while I sleep, and the only one whose job is to make my setup smaller. That authority is bought entirely by the way back, which is why the snapshot before every edit is never traded for time.
 
 ### It asks four questions, in order
 
@@ -166,11 +166,11 @@ The fix took ten minutes. A script checks the file against a ceiling before anyt
 
 I gave that script a second power at first and took it back the next day. Over the ceiling, it could also seize the week's schedule and force the cutting pass to run ahead of whatever else was queued. That sounded rigorous and wasn't: the ceiling was a number I had picked before measuring what holding it actually bought me, and letting an unvalidated number displace three other real checks was the worse trade. The instrument stayed — it still reports every week, and the number still goes in the log. What it lost was the authority to reorganize the calendar around itself. **A measurement you haven't validated yet should inform a schedule, not command one.**
 
-It works because a script holds the number and I don't. At 3am there's nobody there to be disciplined.
+A script that only reports the number wasn't enough, though. Shown the overage on every edit, my AI still let the file grow about 1,300 characters a day. What held was a hook that refuses any edit that would leave the file over its ceiling, because at 3am there's nobody there to be disciplined. That story is in [Give Your AI a Way to Improve Itself](https://github.com/geokao/resources/blob/main/self-improving-ai-setup.md).
 
 ### The two minutes that find problems before they cost anything
 
-Once per run, it picks the least-recently-tested principle from my instructions and asks a cheap sub-agent one question: *generate five realistic situations that violate the spirit of this rule while slipping past its exact wording.* Anything that lands sharpens the wording that same night.
+On one of its rotating runs, it picks the least-recently-tested principle from my instructions and asks a cheap sub-agent one question: *generate five realistic situations that violate the spirit of this rule while slipping past its exact wording.* Anything that lands sharpens the wording that same night.
 
 This is the only mechanism I have that finds a gap **proactively** rather than after I've paid for it. Everything else in this document is triggered by something having already gone wrong.
 
