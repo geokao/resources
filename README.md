@@ -81,7 +81,7 @@ A menu of real jobs to give your AI, sorted by what each one used to cost you.
 
 <details><summary>More about this guide</summary>
 
-Most of us underuse our AI not because we lack technique, but because it never occurred to us to hand it that particular job. So this is a menu rather than a method: the actual work I've given mine since May 2026, business and personal, sorted by what kind of attention each job used to eat — the chores that come back forever, the things I was carrying in my head, the things nobody could read all of, and the ones I'd never have attempted. It includes the boring handoffs nobody demos, which turned out to be where the return was, and a closing section on what I deliberately don't hand over. About 24 minutes to read, or one minute to hand over so it can pick the four or five that fit your life.
+Most of us underuse our AI not because we lack technique, but because it never occurred to us to hand it that particular job. So this is a menu rather than a method: the actual work I've given mine since May 2026, business and personal, sorted by what kind of attention each job used to eat — the chores that come back forever, the things I was carrying in my head, the things nobody could read all of, and the ones I'd never have attempted. It includes the boring handoffs nobody demos, which turned out to be where the return was, and a closing section on what I deliberately don't hand over. About 27 minutes to read, or one minute to hand over so it can pick the four or five that fit your life.
 
 🔗 Link to this guide: https://github.com/geokao/resources/blob/main/what-i-hand-to-my-ai.md
 
