@@ -4,8 +4,9 @@
 
 *Free, practical resources for getting real work done with AI — written for people who don't think of themselves as technical.*
 
-**Version 2.10 · Last updated 2026-12-12 09:41 CST**
+**Version 2.11 · Last updated 2026-12-14 08:41 CST**
 
+<!-- v2.11 (2026-12-14): Added Bitcoin vs Other Assets: A Free Calculator Your AI Can Rebuild (🧪 Projects to try, after the forecaster; card id btc-vs-assets). Reading time 9 min (2,432 words ÷ 264; the prompt is 52% of that). -->
 <!-- v2.10 (2026-12-12): Bitcoin forecaster → v1.14 (rerun on December 11 data). Its blurb's backtest sentence now says 7 and 10 years every time, 3 and 5 years all but one start each (one miss each in December 2026); reading time 26 → 32 min (8,357 body words ÷ 264, HTML comments excluded), prompt share re-measured (38%). -->
 <!-- v2.9 (2026-12-05): audit pass, 15 guides corrected. Browser guide: Claude now tries browser work itself before handing it on (11.12 rewritten), retired jobs marked. Two-AI guide: the second AI is a specialist now, not overflow; broken anchor fixed. Limit guide: measurement 1 now counts each request once; headline re-measured (267M/5.05M, was 410M/11.3M). Small factual fixes in the scout, self-heals, self-improving, what-i-hand, bitcoin, laptop-wake, when-done, remove-ai-isms, How I Work, seven-AIs, inbox and if-something guides. Browser blurb drops its rule count; morning check-in reading time 11 → 13. -->
 
@@ -371,6 +372,18 @@ Your AI rebuilds a tested forecaster and shows where bitcoin sits in its cycle. 
 Bitbo's Cycle Repeat chart has been good at timing bitcoin's tops and far off on their prices. Set to the day of the 2021 top, it pointed to the right day for the 2025 top, and said $269K for a top that came in at $125K. This forecaster keeps the timing and allows for each cycle being smaller than the last. It blends the power-law trend with a shrunk replay of the last cycle, and in weekly tests since 2016 its typical miss at 6–12 months was about half of Cycle Repeat's. Getting there took more than 40,000 test forecasts across over 20 models. Claude also searched GitHub, TradingView and X and scored the dated price calls of 12 well-known forecasters, and found none with a better tested record. The prompt has your AI rebuild it from free data, rerun the same tests, show where bitcoin sits in its cycle, and set up a cautious path for planning that I call Bitcoin ₿ear Power 🧸. In a backtest from every week since 2013, the price seven and ten years later was above ₿ear Power every time, and three and five years later in all but one start each. A forecasting experiment, not investment advice. About 32 minutes to read (the prompt for your AI is over a third of that), or one minute to hand over.
 
 🔗 Link to this guide: https://github.com/geokao/resources/blob/main/bitcoin-cycle-forecaster.md
+
+</details>
+
+<a href="bitcoin-vs-other-assets.md"><picture><source media="(min-width: 1012px)" srcset="https://github.com/geokao/resources/raw/main/images/readme-tile-btc-vs-assets-desk.png"><img src="images/readme-tile-btc-vs-assets.png" alt="Bitcoin vs Other Assets: A Free Calculator Your AI Can Rebuild: a free calculator." width="100%"></picture></a>
+
+Compare an amount over 1 to 20 years in Bitcoin, stocks, gold, real estate, bonds and cash. Not investment advice.
+
+<details><summary>More about this guide</summary>
+
+Type an amount and pick how many years you'd keep it invested. The calculator shows a low, middle and high result for Bitcoin beside all US stocks, tech stocks, international stocks, gold, US real estate, bonds and cash, each taken from what happened over past stretches of that length, as far back as 1972. Bitcoin's own history covers holds of 1 to 4 years; for 5 years or more, its row comes from a model of its price trend. The calculator is free at [georgekao.com/btc](https://georgekao.com/btc) and runs in your own browser. The prompt has your AI rebuild every number from free public data and check its results against 41 reference values, and an AI given only the prompt matched all 41 on its first try. A learning tool, not investment advice. About 9 minutes to read (the prompt for your AI is about half of that), or one minute to hand over.
+
+🔗 Link to this guide: https://github.com/geokao/resources/blob/main/bitcoin-vs-other-assets.md
 
 </details>
 
