@@ -2,10 +2,11 @@
 
 ## How your AI can hold your half-finished ideas, and tell you what to work on next
 
-**Version 1.3 · Last updated December 5, 2026**
+**Version 1.4 · Last updated December 15, 2026**
 
 <!-- v1.1: Added guardrail 6 and a matching line in the setup prompt: check the project's own files before ranking an item urgent. -->
 <!-- v1.2: Added guardrail 7 and a matching line in the setup prompt: the pending list holds only what needs you; your AI's own tasks and stale items stay off it. -->
+<!-- v1.4: Guardrail 1 and the setup prompt now say an inbox holds only to-dos; background notes go in a separate notes file. -->
 
 *By George Kao. Written with Claude.*
 
@@ -38,7 +39,7 @@ On a coaching call on October 7, 2026, I showed the group the prompt I use every
 
 1. **An inbox in each project.** One short note per project folder, written in plain words. Each entry has the date, the idea, why it's worth doing, and the first step if one is obvious. When an idea is done or no longer interesting, it gets deleted.
 2. **One list of everything that's pending.** A single page, usually called `PENDING.md`, that gathers the open items from every inbox and puts the ones with a date on them first. Your AI rebuilds it from the inboxes whenever you ask, so you never have to edit it, and it can't fall out of date.
-3. **A habit of clearing the decks.** When I finish a piece of work, I tell my AI "done." It writes down anything worth keeping into the right inbox and then closes that conversation. My list of open conversations stays nearly empty, the way some people keep their email inbox.
+3. **A habit of clearing the decks.** When I finish a piece of work, I tell my AI "done." It writes any open to-dos into the right inbox, puts anything else worth keeping in that folder's notes, and then closes that conversation. My list of open conversations stays nearly empty, the way some people keep their email inbox.
 
 **A conversation with your AI is scratch paper. The inboxes are the record that lasts.** An idea that lives only in an old chat is an idea you'll lose. An idea filed in the right folder comes back to you when you're working in that folder.
 
@@ -79,7 +80,7 @@ Ideas that don't belong to any project go into one catch-all inbox. Mine is in a
 
 ## The guardrails
 
-1. **Short entries.** One to three lines each. An inbox is a list of reminders, and the details live in the project's files.
+1. **Only to-dos, in short entries.** One to three lines each, with the details in the project's files. Background reading and research findings go in a separate `notes.md` beside the inbox. When mine piled up in the inbox, the pending list showed them as tasks.
 2. **Every entry carries a date.** Without dates, old ideas can't be told apart from new ones.
 3. **Delete freely.** Letting an idea go is a decision too, and a crowded inbox gets ignored.
 4. **The pending list is generated, never edited by hand.** Change things in the inboxes. The list is a view of them.
@@ -102,8 +103,9 @@ Copy everything in the box below and paste it into your AI.
 > 1. Give each project its own inbox, a plain note called `inbox.md` (or "Inbox" if we don't use files). At the top, write one line saying what the note is for. Add one catch-all inbox for ideas with no clear home.
 > 2. Create one summary page called `PENDING.md` in my main or top-level folder. It lists every open item from every inbox, grouped by project, with dated items first. Say at its top that it is generated from the inboxes and should not be edited directly.
 > 3. Remember these standing rules for all our future work together, in whatever way you keep standing instructions:
+>    - An inbox holds only things to do. Put background reading, research findings and facts worth remembering in a separate `notes.md` in the same folder, never in the inbox, and never on PENDING.md.
 >    - When I mention an idea for later, or say "backlog this," "for future work" or "not now," don't start on the idea yet. File it in the inbox of the project it belongs to, as a dated entry of one to three lines: what it is, why it mattered to me, and the first step if one is obvious. Tell me in one line where it went.
->    - When we finish a piece of work and I say "done," write anything worth keeping into the right inbox first. If you can close or archive this conversation yourself, do that next. If you can't, tell me so, and I'll do it with a couple of clicks.
+>    - When we finish a piece of work and I say "done," write any open to-dos into the right inbox, and anything else worth keeping into that folder's `notes.md`, first. If you can close or archive this conversation yourself, do that next. If you can't, tell me so, and I'll do it with a couple of clicks.
 >    - Whenever you start work in a project, read its inbox first.
 >    - Whenever I ask *"What are the 5 most urgent and important? What are the 5 most fun?"*, read every inbox, rebuild PENDING.md, and give me two short numbered lists, each item one line with the project it belongs to. Before an item goes on the urgent list, check that project's own files to see whether it has already been resolved or corrected. Then let me answer each item with "done," "yes, next," "skip" or "not now." Delete what I mark done or skip. Mark "not now" items so you don't raise them again until I do. Learn from my answers which kinds of items I care about. Keep PENDING.md to what needs me: leave out tasks you can do yourself, and move undated items older than a month into a collapsed section at the bottom.
 >    - If I also ask *"Which deepen my inner life, and which only serve outreach?"*, give me that third list too.
