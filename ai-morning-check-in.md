@@ -2,8 +2,8 @@
 
 ## One scheduled task that checks whether the others did their jobs, and leaves you only what needs you
 
-**Version 1.3 · Last updated November 28, 2026**
-<!-- v1.3: the follow-up session waits for the check-in session to finish. v1.2: a promise to wait counts as an unfinished task; waits get a limit and a failure note. v1.1: the follow-up session now renames itself with the date. -->
+**Version 1.4 · Last updated December 15, 2026**
+<!-- v1.4: the follow-up session notes lessons from the check-in's session and tidies it away before anything else. v1.3: the follow-up session waits for the check-in session to finish. v1.2: a promise to wait counts as an unfinished task; waits get a limit and a failure note. v1.1: the follow-up session now renames itself with the date. -->
 
 *By George Kao. Written with Claude.*
 
@@ -125,7 +125,7 @@ So when I reply now, the check-in does no work in that thread. It does three thi
    Both values are URL-encoded. My prompt is one sentence. It asks the new session to rename itself with the date, such as "Morning Nov 11 Follow-Up", then to read for-claude/handoff.md and do what it says. The new session opens with that sentence already typed in.
 3. **Tells me in one line** to press Enter there.
 
-The new session reads the file, works through the list, acts on my reply, marks the file `consumed: yes`, and saves its work. That session runs like any I'd started myself, so its permission cards appear where I'm already working. It can also tidy away the scheduled session afterward, and from there that goes through without a card.
+The new session reads the file, works through the list, acts on my reply, marks the file `consumed: yes`, and saves its work. That session runs like any I'd started myself, so its permission cards appear where I'm already working. Its first job, before the list, is to have the check-in's session note what it learned from its own run, then tidy that session away. Run from the new session, that step needs no permission card.
 
 The details:
 
