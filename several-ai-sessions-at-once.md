@@ -2,7 +2,8 @@
 
 ## A standing rule, and a small guard your AI can build, so parallel sessions stop undoing each other's work
 
-**Version 1.1 · Last updated November 8, 2026**
+**Version 1.2 · Last updated December 15, 2026**
+<!-- v1.2: a message between sessions is a courtesy, never the lock; the shared-log request was auto-closed for inactivity (2026-12-13), so the guard stays the answer. -->
 <!-- v1.1: guard now blocks only when the other session still looks active (idle writers get a note); a failed edit is not a write. -->
 
 *By George Kao. Written with Claude.*
@@ -103,7 +104,7 @@ The tests aren't optional. A guard that's never been seen firing on a real case 
 2. **Working copies.** If a session works in its own copy of the project, its change is in a different place until it's merged back.
 3. **Changes made by a script.** Unless the script writes in one of the obvious ways above, it looks like any other command.
 
-A built-in version would close all three: a shared log of which session changed which file. Someone has already asked Anthropic for exactly that, and I've added my support. If you'd use it too, [add your 👍 to the request](https://github.com/anthropics/claude-code/issues/104352).
+A built-in version would close all three: a shared log of which session changed which file. [Someone asked Anthropic for exactly that](https://github.com/anthropics/claude-code/issues/104352) and I added my support, but it was closed automatically for inactivity in December without an answer. So for now the guard is the answer. If you still want the built-in version, open a fresh request.
 
 ---
 
@@ -112,7 +113,7 @@ A built-in version would close all three: a shared log of which session changed 
 Sometimes the work needs two sessions on one file. One night I had two sessions make six changes to one live spreadsheet in about 90 minutes, with nothing lost. Four habits made the difference:
 
 1. **Claim before writing.** Each session says which part it will change, and which parts it won't touch. That night every collision showed up in those lists, before anything reached the file.
-2. **Assume your last message hasn't been read.** Messages between sessions cross in flight. Restate your claim, and re-check it right before you write.
+2. **Assume your last message hasn't been read.** Messages between sessions cross in flight. Restate your claim, and re-check it right before you write. A message also waits until the other session's turn ends, and it's dropped if that session closes first. A claim sent by message is only a courtesy. What protects the file is the write itself: re-read the file, refuse to write if it changed since you read it, and, if the file carries a version stamp, check that too, all in the same step. In one four-session night, a "may I write?" reached the other session about 15 minutes after it was sent, ten minutes after the asking session had already written, and nothing was lost only because every write re-read the file first.
 3. **Check more than the time stamp.** A synced folder can replace a file with a new version that keeps the old modification time. Compare the size too, and the content if you can.
 4. **Confirm what the other session tells you.** When one session reports something about the file, the other checks that report before acting.
 
