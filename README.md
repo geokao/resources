@@ -4,8 +4,9 @@
 
 *Free, practical resources for getting real work done with AI — written for people who don't think of themselves as technical.*
 
-**Version 2.11 · Last updated 2026-12-14 08:41 CST**
+**Version 2.12 · Last updated 2026-12-15 22:05 CST**
 
+<!-- v2.12 (2026-12-15): out-of-band refresh, 6 guides updated (several sessions, browser, morning check-in, inbox, two AIs, seven AIs); no reading time moved by 2+ minutes. -->
 <!-- v2.11 (2026-12-14): Added Bitcoin vs Other Assets: A Free Calculator Your AI Can Rebuild (🧪 Projects to try, after the forecaster; card id btc-vs-assets). Reading time 9 min (2,432 words ÷ 264; the prompt is 52% of that). -->
 <!-- v2.10 (2026-12-12): Bitcoin forecaster → v1.14 (rerun on December 11 data). Its blurb's backtest sentence now says 7 and 10 years every time, 3 and 5 years all but one start each (one miss each in December 2026); reading time 26 → 32 min (8,357 body words ÷ 264, HTML comments excluded), prompt share re-measured (38%). -->
 <!-- v2.9 (2026-12-05): audit pass, 15 guides corrected. Browser guide: Claude now tries browser work itself before handing it on (11.12 rewritten), retired jobs marked. Two-AI guide: the second AI is a specialist now, not overflow; broken anchor fixed. Limit guide: measurement 1 now counts each request once; headline re-measured (267M/5.05M, was 410M/11.3M). Small factual fixes in the scout, self-heals, self-improving, what-i-hand, bitcoin, laptop-wake, when-done, remove-ai-isms, How I Work, seven-AIs, inbox and if-something guides. Browser blurb drops its rule count; morning check-in reading time 11 → 13. -->
