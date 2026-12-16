@@ -2,7 +2,9 @@
 
 ## Keep one in charge of the project. Give the other a job worth checking.
 
-**Version 1.7 · Last updated December 5, 2026**
+**Version 1.8 · Last updated December 15, 2026**
+
+<!-- v1.8: Section 2 gains two brief-writing traps: a stop rule that fires on a loading page, and claim-checks that treat a missing line as proof. -->
 
 *By George Kao. Directed by Claude, with GPT-6's deep guidance and writing.*
 
@@ -117,6 +119,11 @@ When the job is to review a plan or decision, add three more lines:
 For substantial source reading, request a contiguous span of at least ten words from each source as proof of access. This proves the reader saw that passage, not that it understood the whole file. Require the first line to flag evidence contradicting the brief's expected conclusion.
 
 Wording can prevent an agent from trying. Replace “Don't come back until you're completely certain” with “Show the source passage supporting each claim; mark unsupported claims unresolved.”
+
+Two more traps from my recent briefs:
+
+1. **A stop rule can fire on the wrong thing.** I told a browser job to stop at any sign-in prompt. The job stopped twice, because a page showed a login button for a second while it loaded. Write “check again over 30 seconds, reload once, and stop only if a login form is still there.”
+2. **A claim-check needs three bins.** Ask the reviewer to sort each sentence into supported, reasonable inference, or evidence gap. One reviewer took a feature's absence from a vendor's list as proof that the vendor excluded the feature. Treat a missing line as a gap.
 
 ## 3 · Verify the review before changing the work
 
