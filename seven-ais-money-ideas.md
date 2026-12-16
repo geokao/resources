@@ -2,7 +2,9 @@
 
 ## One question to seven different AIs, a table of where they agree, and a weekly habit of checking a few ideas at a time
 
-**Version 1.1 · Last updated December 5, 2026**
+**Version 1.2 · Last updated December 15, 2026**
+
+<!-- v1.2: Added what the first three rounds of checks taught, a one-test caveat on seven versus one, and the cost of leaving the already-decided list out of the brief. -->
 
 *By George Kao. Written with Claude.*
 
@@ -44,6 +46,7 @@ The next day I turned it into a standing project. Every Saturday a reminder on m
 3. **Nobody sees anyone else's answer.** My own AI writes its answer before it reads the others, so it can't echo the crowd.
 4. **"Top five" and "listed" are different votes.** A model that lists an idea among twenty is brainstorming. A model that puts the same idea in its top five is placing a bet. The summary table keeps the two apart, and that's the column I'd read first.
 5. **Ask what each would bet against.** One model suggested selling my writing to AI companies as training data. Two others argued against it, and research my AI found says solo creators are almost entirely absent from that market. Without the "bet against" question I'd only have heard the yes.
+6. **Seven isn't a law.** In one later test I gave an open question to a seven-seat team and to two single models that each spent five rounds attacking their own answer. I read three anonymous 200-word samples and picked a single model's answer first and the team's last. That's one test and one reader, so it proves little, but I no longer assume more voices beat one well-pushed answer.
 
 ---
 
@@ -55,7 +58,7 @@ The brief is the one document every AI receives. Mine had six parts:
 2. **What my AI can do.** "Assume a large amount of AI labor is available and nearly free. My own time is the scarce input." That line points the ideas toward work the AI does, instead of more work for me.
 3. **Who I am, public facts only:** who I serve, what I sell and for how much, what I'm known for. No finances and no client names, since the brief goes to several companies.
 4. **My constraints for next year, in my words.** What I'm subtracting, what I've ruled out, and the values every idea has to fit. Each model marks any idea that bends one of these, and says which.
-5. **What's already decided or in progress, so nobody proposes it again.**
+5. **What's already decided or in progress, so nobody proposes it again.** When I left this out of a later round, that round's top pick duplicated something I had already planned.
 6. **What I need back:** twenty ideas spread on purpose across categories (improving what I already sell, new channels, licensing, partnerships, other languages, done-for-you work, things I already own, and at least three unusual ones). For each idea: what the AI would do, my minutes per month, how the money comes in, a realistic range, and why me in particular. Then a ranked top five, and the one idea it would bet against.
 
 ---
@@ -89,7 +92,10 @@ Then it gives each idea a verdict, keep, park or drop, with the reason written i
 
 **Every few months** it offers a fresh round with whichever seven models are best at that point. The new brief lists everything already decided, in progress or dropped, so the models spend their effort on new ground. An idea that comes up again adds weight to its existing row instead of becoming a new one.
 
-I set up the weekly checks on November 9. I'll update this guide with what the first months teach me.
+**What the first three rounds of checks taught.** By December 14, every idea with a verdict but one had been parked, dropped, or found already inside something I'd decided. The one survivor was kept in a narrower form. So the first question does most of the work, and two habits made it better:
+
+1. **Quote my own words for any stance of mine.** One verdict leaned on an AI's summary of what I believe, and my own lesson said the opposite. Now a stance has to come from my lessons, posts or call transcripts.
+2. **When an idea names an outside platform, check my public profile there and my old to-do archive.** My AI once called an idea new that I'd already been doing on that platform.
 
 ---
 
