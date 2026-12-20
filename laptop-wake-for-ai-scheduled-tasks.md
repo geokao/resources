@@ -1,8 +1,8 @@
 # How to Make Your Laptop Wake Up for Your AI's Scheduled Tasks
 
-**Version 1.14 · Last updated December 5, 2026**
+**Version 1.15 · Last updated December 20, 2026**
 
-*By George Kao. Written with Claude, from about six months of running overnight AI tasks on a laptop that sleeps.*
+*By George Kao. Written with my personal AI assistant, from about six months of running overnight AI tasks on a laptop that sleeps.*
 
 ---
 
@@ -12,13 +12,13 @@ You set up a recurring task in your AI desktop app — "every night at 3am, do X
 
 Most AI desktop apps cannot wake your machine. They can sometimes *keep* it awake once a task has started, but getting the machine up from sleep is an operating-system job. So you have to hand the OS that job yourself. It takes about ten minutes and then it's permanent.
 
-**First, check whether you need this at all.** Claude Cowork now runs scheduled tasks remotely, so they keep their schedule even when your computer is asleep or the app is closed ([Anthropic's help page](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)). Those cloud tasks work with your connectors and the files saved to your Claude account. If your scheduled tasks run on your own computer instead (mine do, because they work with files and a browser on my laptop), everything below still applies.
+**First, check whether you need this at all.** Cowork now runs scheduled tasks remotely, so they keep their schedule even when your computer is asleep or the app is closed ([Anthropic's help page](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)). Those cloud tasks work with your connectors and the files saved to your account. If your scheduled tasks run on your own computer instead (mine do, because they work with files and a browser on my laptop), everything below still applies.
 
 ---
 
 ## How to use this document
 
-If your AI assistant can run terminal commands on your computer (Claude Code, Claude's desktop app in agent mode, or any AI with shell access), hand it this whole document and say:
+If your AI assistant can run terminal commands on your computer (a desktop AI app in agent mode, or any AI with shell access), hand it this whole document and say:
 
 > **"Read this and set it up on my machine. Ask me before anything that needs my password."**
 
