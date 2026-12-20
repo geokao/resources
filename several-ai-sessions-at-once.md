@@ -2,8 +2,9 @@
 
 ## A standing rule, and a small guard your AI can build, so parallel sessions stop undoing each other's work
 
-**Version 1.3 · Last updated December 20, 2026**
+**Version 1.4 · Last updated December 20, 2026**
 
+<!-- v1.4 (2026-12-20): plain wording in place of the names of AI models, their maker and its products. -->
 <!-- v1.3 (2026-12-20): this page now says "AI" instead of one product's name, because I've always used multiple LLMs to create these resources. Until December 2026 the majority of the work was done by Claude, but that is now changing. -->
 <!-- v1.2: a message between sessions is a courtesy, never the lock; the shared-log request was auto-closed for inactivity (2026-12-13), so the guard stays the answer. -->
 <!-- v1.1: guard now blocks only when the other session still looks active (idle writers get a note); a failed edit is not a write. -->
@@ -106,7 +107,7 @@ The tests aren't optional. A guard that's never been seen firing on a real case 
 2. **Working copies.** If a session works in its own copy of the project, its change is in a different place until it's merged back.
 3. **Changes made by a script.** Unless the script writes in one of the obvious ways above, it looks like any other command.
 
-A built-in version would close all three: a shared log of which session changed which file. [Someone asked Anthropic for exactly that](https://github.com/anthropics/claude-code/issues/104352) and I added my support, but it was closed automatically for inactivity in December without an answer. So for now the guard is the answer. If you still want the built-in version, open a fresh request.
+A built-in version would close all three: a shared log of which session changed which file. [Someone asked the app's maker for exactly that](https://github.com/anthropics/claude-code/issues/104352) and I added my support, but it was closed automatically for inactivity in December without an answer. So for now the guard is the answer. If you still want the built-in version, open a fresh request.
 
 ---
 
