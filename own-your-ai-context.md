@@ -240,7 +240,7 @@ Thank you for whichever of these you can do. A report back from the assistant th
 
 **Changelog**
 
-- **v1.11 — December 20, 2026.** Wording only: the page now says "my AI" in place of the product I use, and the lists of vendors' settings menus no longer name every app. Nothing about the method changed.
+- **v1.11 — December 20, 2026.** Wording only: the page now says "my AI" in place of the product I use, because I've always used multiple LLMs to create these resources, and the lists of vendors' settings menus no longer name every app. Until December 2026 the majority of the work was done by Claude, but that is now changing. Nothing about the method changed.
 - **v1.10 — December 5, 2026.** Part 6 no longer lists skills as machinery you rebuild on every platform. Mine are plain SKILL.md folders that my main AI and Codex both read, so one copy serves both.
 - **v1.9 — November 8, 2026.** Two changes from my own setup. Part 7 said my sync runs at the start of the day's first session, but mine runs on a schedule every morning, so the line now says that. Part 4 also says what I did once my AI's memory lived in files: I paused its cloud memory, and the files carry everything.
 - **v1.8 — October 3, 2026.** My own journal caught a bug in this page's wiring prompt. The journal is newest-first, but the prompt told the AI to *append* an entry, and an AI that takes "append" literally writes at the bottom, which is exactly what mine kept doing until I changed my own instruction to say "at the top, just below the template." The prompt now says the same. It also tells an AI with no access to your files to say so and ask you to paste the starting file in, instead of guessing what it says.
