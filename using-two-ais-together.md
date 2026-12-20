@@ -4,6 +4,8 @@
 
 **Version 1.9 · Last updated December 20, 2026**
 
+<!-- v1.9 (2026-12-20): this page now says "AI" instead of one product's name, because I've always used multiple LLMs to create these resources. Until December 2026 the majority of the work was done by Claude, but that is now changing. -->
+
 <!-- v1.8: Section 2 gains two brief-writing traps: a stop rule that fires on a loading page, and claim-checks that treat a missing line as proof. -->
 
 *By George Kao. Directed by my main AI, with GPT-6's deep guidance and writing.*
