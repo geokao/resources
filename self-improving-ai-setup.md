@@ -2,6 +2,8 @@
 
 **Version 1.16 · Last updated December 20, 2026**
 
+<!-- v1.16 (2026-12-20): this page now says "AI" instead of one product's name, because I've always used multiple LLMs to create these resources. Until December 2026 the majority of the work was done by Claude, but that is now changing. -->
+
 *by George Kao*
 
 Most people improve their AI setup the same way I did for the first year: something goes wrong, you notice, you sigh, and you add a line to your instructions file. Then you forget. Three weeks later the same thing goes wrong, and you can't remember whether you already wrote a rule for it.
