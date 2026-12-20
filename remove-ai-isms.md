@@ -2,6 +2,8 @@
 
 **Version 1.16 · Last updated December 20, 2026**
 
+<!-- v1.16 (2026-12-20): this page now says "AI" instead of one product's name, because I've always used multiple LLMs to create these resources. Until December 2026 the majority of the work was done by Claude, but that is now changing. -->
+
 AI-assisted drafts share a recognizable set of tells — overused words, repeated sentence shapes, endings that sound profound and say nothing. Readers have learned them, and when they spot them, they stop reading.
 
 This document is the editing workflow I run on my own AI-assisted drafts before anything ships. It's written to be handed to an AI — yours. Give it this file and every draft you work on together can go through the same three-pass edit: an audit that names the tells, a critique that explains them, and a rewrite that removes them while keeping your facts and your voice.
