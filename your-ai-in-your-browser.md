@@ -2,8 +2,9 @@
 
 ## What I learned handing my main AI, and then GPT-6, the keys to my real, logged-in Chrome
 
-**Version 1.13 · Last updated December 20, 2026**
+**Version 1.14 · Last updated December 20, 2026**
 
+<!-- v1.14 (2026-12-20): plain wording in place of the names of AI models, their maker and its products; the Credits keep each organization's name. -->
 <!-- v1.13 (2026-12-20): vendor-neutral wording throughout — "my AI", or "my main AI" beside GPT-6 (intro, 11), because I've always used multiple LLMs to create these resources; credits link text describes each page. Until December 2026 the majority of the work was done by Claude, but that is now changing. -->
 <!-- v1.12 (2026-12-15): the no-borrowing rule became a script check (4.1); close the group's first tab last (4.9). -->
 <!-- v1.10 (2026-11-21): a read-only route through the signed-in tab when a command-line tool gets bot-gated (6.2); a script-reading screener denial that came and went (7.5); a negative visibility line fails like a positive one (11.2). -->
@@ -60,11 +61,11 @@ So two decisions come first, before any of the technical lessons below.
 
 **What it never does.** In my setup the AI, whichever one is driving, doesn't enter passwords or card numbers, doesn't create accounts, doesn't accept terms or grant permissions, doesn't delete anything permanently, and doesn't fire the final publish on anything money-related. Those are mine. Everything else it can do while I'm asleep.
 
-**What it can see.** Whatever is visible in a tab is captured when it takes a screenshot, and it can't filter sensitive things out of what it has already seen. Anthropic says so in their own guidance, and it changed how I work: my AI works in its own tabs, sometimes in its own window, and reads pages as text rather than as pictures wherever it can.
+**What it can see.** Whatever is visible in a tab is captured when it takes a screenshot, and it can't filter sensitive things out of what it has already seen. The extension's vendor says so in its own guidance, and it changed how I work: my AI works in its own tabs, sometimes in its own window, and reads pages as text rather than as pictures wherever it can.
 
 There's also a real security argument against this whole practice, and the people making it aren't wrong. A web page can contain text written to hijack an AI reading it, and a browser agent that is logged into your accounts is what such text is aiming for. [Simon Willison](https://simonwillison.net/tags/browser-agents/) has been the clearest voice here, and his position is roughly "don't." [Brave's security team](https://brave.com/series/security-privacy-in-agentic-browsing/) has published working attacks against several AI browsers, including one where the instructions are hidden in an image the AI screenshots rather than in text it reads.
 
-The vendors are measuring this, and the numbers have moved a long way. Anthropic's first published test of browser use, in 2025, had roughly a quarter of deliberate attacks succeeding; their current figure is a small fraction of one percent, and their newest model scored zero against the same set with the screening layer on. They also publish the number that doesn't flatter them — the screener misses about 17% of genuinely overeager actions — and they state outright that the risk is not zero.
+The vendors are measuring this, and the numbers have moved a long way. My main AI's maker's first published test of browser use, in 2025, had roughly a quarter of deliberate attacks succeeding; its current figure is a small fraction of one percent, and its newest model scored zero against the same set with the screening layer on. It also publishes the number that doesn't flatter it — the screener misses about 17% of genuinely overeager actions — and they state outright that the risk is not zero.
 
 Two cautions if you ever quote figures like these, including mine. They come from different test sets in different years and are **not** a series, so the fall from a quarter to nearly nothing is partly progress and partly a change of ruler. And a much-cited independent result measured the model rather than the browser extension around it, which is not the same claim it looks like.
 
@@ -256,7 +257,7 @@ That's a much better bug report than "we have no recovery," and it's a better th
 
 **5.5 — Being signed in as an account is state, not identity.** One of our profiles was signed into a platform as the *other* account, left over from a student-view check, so admin pages denied access. That looks like a broken app or a wrong device map. Test the session the task needs before concluding anything about your tooling.
 
-**5.6 — Consider splitting profiles by sensitivity, not only by identity.** Anthropic recommends a profile without access to sensitive accounts — banking, healthcare, government. Ours splits by *who is posting*, and both profiles are fully signed into everything, so every run sits one navigation away from a live financial session. That's a genuine gap in our setup, and leaving it out would have made this document less useful.
+**5.6 — Consider splitting profiles by sensitivity, not only by identity.** The extension's vendor recommends a profile without access to sensitive accounts — banking, healthcare, government. Ours splits by *who is posting*, and both profiles are fully signed into everything, so every run sits one navigation away from a live financial session. That's a genuine gap in our setup, and leaving it out would have made this document less useful.
 
 ## 6 · Getting files in and out
 
@@ -286,7 +287,7 @@ On X, every byte-transfer route was walled — the upload tool refused, a localh
 
 Send in small slices, assert the running length after each, and verify the assembled result with a hash against the source before using it.
 
-**6.9 — Never post a screen recording or screenshot from a logged-in profile without reviewing the frames.** The capture includes everything visible, account details included. *Anthropic's own docs say this; we had the recording tool and no rule about it.*
+**6.9 — Never post a screen recording or screenshot from a logged-in profile without reviewing the frames.** The capture includes everything visible, account details included. *The vendor's own docs say this; we had the recording tool and no rule about it.*
 
 **6.10 — A local `file://` page may not open through your navigate tool, and the failure looks like a success.** Ours rewrote the address to `https://file:///...`, reported that it had navigated, and left a tab pointing at nothing. Read the tab's real address back after the call. For anything that doesn't depend on the file origin, serve the folder on localhost instead. For behavior that only exists under `file://`, start a throwaway browser with its own empty profile, point it at the file, and have the page write its result into its title for you to read. That answered in about a second and touched nothing of my human's.
 
@@ -326,7 +327,7 @@ That last one is why this has a section to itself — it reads as a broken sessi
 
 **7.9 — Harvest virtualized feeds inside the scroll loop, not after it.** Scrolled-past items unmount, so scroll-then-collect silently returns a short, plausible list. Collect within each iteration into a set keyed on permalink, cap the scroll count, and stop after two consecutive iterations that yield nothing new.
 
-**7.10 — Give the run a self-check for going off-plan, and make it stop rather than adapt.** Anthropic's three signals: the run starts discussing unrelated topics, accessing unexpected websites, or requesting sensitive information. The middle one is mechanically checkable — *navigated to a host that was not in this run's plan* — and belongs as an abort condition in any job that reads text written by strangers.
+**7.10 — Give the run a self-check for going off-plan, and make it stop rather than adapt.** My main AI's maker names three signals: the run starts discussing unrelated topics, accessing unexpected websites, or requesting sensitive information. The middle one is mechanically checkable — *navigated to a host that was not in this run's plan* — and belongs as an abort condition in any job that reads text written by strangers.
 
 This catches something a data-versus-instructions boundary structurally cannot. That boundary stops you obeying an instruction you *recognize* as one. This catches a run that has already wandered.
 
@@ -352,7 +353,7 @@ Two things to take from it. A same-moment difference between two contexts is a f
 
 **8.6 — Some sign-ins genuinely can't be driven, and that's a boundary, not a bug.** A federated Google sign-in button can't be clicked programmatically: synthetic mouse events don't count as a trusted user gesture for it, and the button sits in a sandboxed cross-origin frame. The click reports success and does nothing.
 
-**8.7 — If a credential really must be entered, use a credential manager built for it.** Anthropic's 1Password integration is the shape to look for: the AI requests the login, the password and any one-time code never enter its context, access is scoped to the task, and each request needs a biometric approval. That turns a dead end into one tap, without a password ever passing through a conversation.
+**8.7 — If a credential really must be entered, use a credential manager built for it.** One vendor's 1Password integration is the shape to look for: the AI requests the login, the password and any one-time code never enter its context, access is scoped to the task, and each request needs a biometric approval. That turns a dead end into one tap, without a password ever passing through a conversation.
 
 ## 9 · Getting faster
 
