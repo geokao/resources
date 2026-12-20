@@ -4,8 +4,9 @@
 
 *Free, practical resources for getting real work done with AI — written for people who don't think of themselves as technical.*
 
-**Version 2.14 · Last updated 2026-12-20 08:22 CST**
+**Version 2.15 · Last updated 2026-12-20 09:58 CST**
 
+<!-- v2.15 (2026-12-20): plain wording in place of the names of AI models, their maker and its products, across the guides and this page's notes. -->
 <!-- v2.14 (2026-12-20): wording pass across every guide: "my AI" or "my main AI" where a product was named. Three guides retitled (How I Work with AI; Is Your AI's 5-Hour Limit Maxing Out Quickly?; Is Your Google Drive Filling Up with Copies of Your AI Projects?), and their cards follow. Blurbs reworded only where they named the product. Why: I've always used multiple LLMs to create these resources. Until December 2026 the majority of the work was done by Claude, but that is now changing. No reading time moved. -->
 
 <!-- v2.13 (2026-12-16): the two Bitcoin guides (cycle forecaster, Bitcoin vs other assets) moved to their own repo, github.com/geokao/bitcoin; their cards left 🧪 Projects to try, replaced by a one-line pointer. The old addresses hold a short moved note. -->
@@ -16,7 +17,7 @@
 
 <!-- v2.8 (2026-12-04): debriefs guide renamed "How My AI Self-Heals" (George's pick; v1.7, title only, URL unchanged); its card rebuilt; link text updated in self-improving and what-i-hand. -->
 
-<!-- v2.7 (2026-11-29): Added "Not sure which guide to pick?", a paste-in prompt under The one-minute move that has the reader's AI ask three questions and recommend two or three guides (idea from a Cowork guide's onboarding prompt). Laptop-wake guide v1.13: Cowork's scheduled tasks now run in the cloud. -->
+<!-- v2.7 (2026-11-29): Added "Not sure which guide to pick?", a paste-in prompt under The one-minute move that has the reader's AI ask three questions and recommend two or three guides (idea from another AI guide's onboarding prompt). Laptop-wake guide v1.13: one app's scheduled tasks now run in the cloud. -->
 
 <!-- v2.7 (2026-12-03): monthly refresh — How I Work v1.17, remove-ai-isms v1.13, Weekly AI Scout v1.2 (corrections only; blurbs and reading times unchanged). -->
 <!-- v2.7 (2026-12-02): debriefs v1.6 — measured whether asking for a retro is worth it (half the time it changes the instructions, vs a third for closes that don't ask), and a second hook for the 39% that were answered from memory. Blurb rewritten; reading time unchanged. -->
