@@ -2,9 +2,9 @@
 
 ## A non-technical guide to switching AI tools freely — without losing everything your AI knows about you
 
-**Version 1.10 · Last updated December 5, 2026**
+**Version 1.11 · Last updated December 20, 2026**
 
-*By George Kao. Written with Claude.*
+*By George Kao. Written with my personal AI assistant.*
 
 Corrections and suggestions welcome — [open an issue](https://github.com/geokao/resources/issues/new) and I'll read it. You don't need to be technical to file one; it's just a comment box.
 
@@ -49,7 +49,7 @@ Pick one folder for your AI working life, in a service that syncs to your comput
 
 Inside, one subfolder per project or area of life: your business, your content, your health notes, your finances, whatever you work on with AI.
 
-Desktop AI tools — Claude's Cowork mode, ChatGPT's desktop app, coding agents like Codex — all work directly with folders of files. Files are the one format with no vendor. A folder of Markdown files (plain text with simple formatting) will outlive every AI subscription you'll ever hold. Keep the originals on your own disk, always.
+Desktop AI tools all work directly with folders of files. Files are the one format with no vendor. A folder of Markdown files (plain text with simple formatting) will outlive every AI subscription you'll ever hold. Keep the originals on your own disk, always.
 
 ## Part 2 — Your identity file (the 5-minute win)
 
@@ -60,7 +60,7 @@ Create one document called something like "My Portable AI Prompt." It holds:
 3. A few standing frames or values you want every AI to keep in view.
 4. A short "don't" list — the habits that annoy you.
 
-Then paste it into every AI's personalization settings: ChatGPT's custom instructions, Claude's personalization, Gemini's saved info, Grok's settings. Same file, everywhere. When you refine it, update the file first — the file is the original; the settings boxes are copies.
+Then paste it into every AI's personalization settings. Same file, everywhere. When you refine it, update the file first — the file is the original; the settings boxes are copies.
 
 (These boxes have size limits, and the limits move. ChatGPT raised its cap from 1,500 to 5,000 characters in July 2026 on paid plans while free plans stayed at 1,500. So keep a compressed version of the "how to respond" section inside the same file, clearly labeled, and paste whichever one fits the box in front of you.)
 
@@ -83,9 +83,9 @@ A naming note from my own setup: my playbook files are named CLAUDE.md because t
 
 The last 10% lives inside your AI's private memory: everything it has learned about you without being told to. Every major AI app keeps one, and some keep a separate memory per project or folder; anything in one of those worth keeping should also live as a plain file on disk. Almost none of them gives you a clean button to download it — but every one of them will hand it over if you ask.
 
-During 2026 both Google and Anthropic built this into their products — official tools for bringing your context over from a competitor. The method inside them is the same one below. They generate a prompt, you paste it into the AI you're leaving, it writes out what it knows about you, and you paste the answer into the new app. Google's came in March, Anthropic's after it. If you're moving to Gemini or to Claude, start with their built-in version; it's in Settings and takes about a minute. Google's runs one direction only and wasn't offered in the UK, Switzerland or the EEA at launch. Anthropic still labels its import experimental, so read what arrives rather than assuming it worked.
+During 2026 both Google and Anthropic built this into their products — official tools for bringing your context over from a competitor. The method inside them is the same one below. They generate a prompt, you paste it into the AI you're leaving, it writes out what it knows about you, and you paste the answer into the new app. Google's came in March, Anthropic's after it. If you're moving to Gemini or to another AI that offers one, start with its built-in version; it's in Settings and takes about a minute. Google's runs one direction only and wasn't offered in the UK, Switzerland or the EEA at launch. Anthropic still labels its import experimental, so read what arrives rather than assuming it worked.
 
-Do the step below as well, whichever route you take. A summary that lives in another vendor's memory is still locked inside someone else's app. Get it into a file you own. I paused my Claude account's cloud memory, and the memory feature in my Codex desktop app is off too. I lose nothing by it, because what my AI needs to know about each project sits in that project's files, where I can read it, correct it and carry it to another AI.
+Do the step below as well, whichever route you take. A summary that lives in another vendor's memory is still locked inside someone else's app. Get it into a file you own. I paused my AI account's cloud memory, and the memory feature in my Codex desktop app is off too. I lose nothing by it, because what my AI needs to know about each project sits in that project's files, where I can read it, correct it and carry it to another AI.
 
 The universal method — just ask. Open your longest-standing AI and paste:
 
@@ -103,10 +103,10 @@ worked together. Thank you; I'm grateful for all of it. 🙏
 The app-specific routes, if you prefer menus (they move around; your AI can find the current path):
 
 1. **ChatGPT**: Settings → Personalization → Manage memories. Review, prune what's stale, copy the rest.
-2. **Claude**: Settings → Memory (older accounts: Settings → Capabilities). Same drill, plus the import tool mentioned above.
+2. **Anthropic's app**: Settings → Memory (older accounts: Settings → Capabilities). Same drill, plus the import tool mentioned above.
 3. **Gemini**: personalization lives in your Google account rather than in a tidy list, under Personal context. Worth knowing while you're in there: Google deletes your Gemini activity after eighteen months by default. You can change that to three months, thirty-six, or off — but the default is a deletion clock you didn't set.
 4. **Grok**: account settings → download your data gives you your conversations. Its memory doesn't come out that way; use the ask method.
-5. **Full account archives**: most vendors offer one (ChatGPT: Settings → Data Controls → Export; Claude: Settings → Privacy → Export data). Treat an archive as a keepsake — it won't rebuild your chats inside another app, though a desktop AI can mine one later for anything you forgot to hand over. And know that it usually does **not** contain the memory. The saved-facts list normally has to be copied by hand off the settings screen, and the fuzzier layer — the patterns an assistant absorbs from your chats without ever writing them down — often can't be exported at all. You are most locked in by that fuzzy layer, which is why the ask method beats the download button.
+5. **Full account archives**: most vendors offer one (ChatGPT: Settings → Data Controls → Export; Anthropic's app: Settings → Privacy → Export data). Treat an archive as a keepsake — it won't rebuild your chats inside another app, though a desktop AI can mine one later for anything you forgot to hand over. And know that it usually does **not** contain the memory. The saved-facts list normally has to be copied by hand off the settings screen, and the fuzzier layer — the patterns an assistant absorbs from your chats without ever writing them down — often can't be exported at all. You are most locked in by that fuzzy layer, which is why the ask method beats the download button.
 6. **Files you uploaded to chats**: exports handle them unreliably. Re-download the few that matter and put them in your folder.
 
 **Deleting a conversation no longer reliably deletes what your AI learned from it.** In mid-2026 ChatGPT moved to a background system that reads across your chats and keeps its own running summary of you, and that summary sits in a separate layer from the chats themselves. Delete the chat, and what was derived from it can stay. OpenAI has also acknowledged that the memory page doesn't show everything the system has kept. So when you want something gone, remove the conversation *and* the memory entry — and don't assume that finished the job. It's one more reason to keep the copy you actually control.
@@ -157,8 +157,8 @@ With the system in place, switching is undramatic:
 
 So you're never surprised — what doesn't transfer:
 
-1. **Chat history** — mostly stays where it is. Google's importer will pull a ChatGPT or Claude export into Gemini, which genuinely helps on switching day, but it runs one direction and isn't offered everywhere. Plan as though your history stays put; the journal and playbooks are your continuity, so write them accordingly.
-2. **In-app automations, custom GPTs, scheduled tasks** — these are vendor-side machinery. Their *instructions* travel as files (that's your rebuild spec); the machinery gets recreated per platform. That only holds if the instructions are in a file. Part 2's rule — the file is the original, the box is the copy — applies to every settings box, not just your identity file: a project's instructions, a custom GPT's setup, a Gem. In July 2026 I set up a project inside an AI by typing its instructions into the browser and saving them nowhere else; four days later I went to update them, searched my folder history and my old chats, found nothing, and had to rebuild the text out of a different document. Nothing had errored to tell me it was never saved. Skills are the one exception I've found. Kept as plain folders in the open SKILL.md format, they're read by both Claude Code and OpenAI's Codex, so I point both at the same folder and each edit reaches both.
+1. **Chat history** — mostly stays where it is. Google's importer will pull a ChatGPT export, or another vendor's, into Gemini, which genuinely helps on switching day, but it runs one direction and isn't offered everywhere. Plan as though your history stays put; the journal and playbooks are your continuity, so write them accordingly.
+2. **In-app automations, custom GPTs, scheduled tasks** — these are vendor-side machinery. Their *instructions* travel as files (that's your rebuild spec); the machinery gets recreated per platform. That only holds if the instructions are in a file. Part 2's rule — the file is the original, the box is the copy — applies to every settings box, not just your identity file: a project's instructions, a custom GPT's setup, a Gem. In July 2026 I set up a project inside an AI by typing its instructions into the browser and saving them nowhere else; four days later I went to update them, searched my folder history and my old chats, found nothing, and had to rebuild the text out of a different document. Nothing had errored to tell me it was never saved. Skills are the one exception I've found. Kept as plain folders in the open SKILL.md format, they're read by both my main AI and OpenAI's Codex, so I point both at the same folder and each edit reaches both.
 3. **Connectors and integrations** (email, calendar, other apps) — reconnected per app, usually in minutes.
 
 ## Part 7 — Keep it alive
@@ -211,7 +211,7 @@ Sovereignty doesn't require a grand gesture. A folder of files with your name on
 
 ---
 
-*Written with Claude · I welcome your feedback: [x.com/georgekao](https://x.com/georgekao), or [open an issue](https://github.com/geokao/resources/issues/new) right here.*
+*Written with my AI · I welcome your feedback: [x.com/georgekao](https://x.com/georgekao), or [open an issue](https://github.com/geokao/resources/issues/new) right here.*
 
 ---
 
@@ -240,7 +240,8 @@ Thank you for whichever of these you can do. A report back from the assistant th
 
 **Changelog**
 
-- **v1.10 — December 5, 2026.** Part 6 no longer lists skills as machinery you rebuild on every platform. Mine are plain SKILL.md folders that Claude Code and Codex both read, so one copy serves both.
+- **v1.11 — December 20, 2026.** Wording only: the page now says "my AI" in place of the product I use, and the lists of vendors' settings menus no longer name every app. Nothing about the method changed.
+- **v1.10 — December 5, 2026.** Part 6 no longer lists skills as machinery you rebuild on every platform. Mine are plain SKILL.md folders that my main AI and Codex both read, so one copy serves both.
 - **v1.9 — November 8, 2026.** Two changes from my own setup. Part 7 said my sync runs at the start of the day's first session, but mine runs on a schedule every morning, so the line now says that. Part 4 also says what I did once my AI's memory lived in files: I paused its cloud memory, and the files carry everything.
 - **v1.8 — October 3, 2026.** My own journal caught a bug in this page's wiring prompt. The journal is newest-first, but the prompt told the AI to *append* an entry, and an AI that takes "append" literally writes at the bottom, which is exactly what mine kept doing until I changed my own instruction to say "at the top, just below the template." The prompt now says the same. It also tells an AI with no access to your files to say so and ask you to paste the starting file in, instead of guessing what it says.
 - **v1.7 — August 12, 2026.** Housekeeping the doc's own subject caught it out on. This page carried its version number in two places, and when v1.6 shipped only one of them moved — so a file whose whole point is keeping copies in sync was telling every AI that read it to compare a version line it disagreed with itself about. The sign-off no longer repeats the version; the header and this changelog are the only two, and they move together. The count in Part 5 and the count in the v1.4 note below were also two different numbers for the same day; they now agree.
