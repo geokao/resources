@@ -2,16 +2,16 @@
 
 ## A non-technical menu of what there is to hand over
 
-**Version 1.11 · Last updated December 14, 2026**
+**Version 1.12 · Last updated December 20, 2026**
 
-*By George Kao. Written with Claude.*
+*By George Kao. Written with my personal AI assistant.*
 
 Corrections and suggestions welcome — [open an issue](https://github.com/geokao/resources/issues/new) and I'll read what you wrote. You don't need to be technical to file one; it's just a comment box.
 
 ## How to use this (one minute, no technical skill needed)
 
 1. Copy this page's web address, or download the file.
-2. Paste it into whatever AI you use — Claude, ChatGPT, Gemini, any of them — with something like:
+2. Paste it into whatever AI you use, with something like:
 
 > *Please read this list and tell me which of these fit my life and my work, especially the ones I'm not doing yet. Don't give me all of them — give me the four or five you think would change my week, and ask me whatever you need to know to start on one. Thank you for reading it against my situation rather than as a general list.*
 
@@ -218,11 +218,11 @@ The thing I got wrong at the start was assuming the returns would scale with how
 
 ## Credits
 
-Written with Claude, from my own dated working records since May 2026 — the folders, the scheduled jobs, the commit history, and a long list of things we got wrong and wrote down. Nothing here is hypothetical; where I couldn't point at a real file or a real date, I cut the item.
+Written with my AI, from my own dated working records since May 2026 — the folders, the scheduled jobs, the commit history, and a long list of things we got wrong and wrote down. Nothing here is hypothetical; where I couldn't point at a real file or a real date, I cut the item.
 
 Several ideas here started as someone else's. The advisory-council structure, the habit of keeping a *why* attached to every rule, and the practice of letting an assistant edit its own instructions all came from generous people who published their own setups first.
 
-If you want the methods rather than the menu: [How I Work with Claude](how-i-work-with-claude.md) is the system this list runs on, [Own Your AI Context](own-your-ai-context.md) is how to keep any of it portable, [When Your AI Says It's Done](when-your-ai-says-its-done.md) is how I check work I can't re-do myself, [Give Your AI a Way to Improve Itself](self-improving-ai-setup.md) covers the self-improvement loops, [How My AI Self-Heals](how-my-ai-debriefs-itself.md) is how those lessons get found in the first place, [Your AI in Your Browser](your-ai-in-your-browser.md) covers the jobs that live on websites with no export button, [Making your laptop wake up](laptop-wake-for-ai-scheduled-tasks.md) is the plumbing behind anything that runs overnight, and [Remove AI-isms](remove-ai-isms.md) is the editing pass I run before anything ships.
+If you want the methods rather than the menu: [How I Work with AI](how-i-work-with-claude.md) is the system this list runs on, [Own Your AI Context](own-your-ai-context.md) is how to keep any of it portable, [When Your AI Says It's Done](when-your-ai-says-its-done.md) is how I check work I can't re-do myself, [Give Your AI a Way to Improve Itself](self-improving-ai-setup.md) covers the self-improvement loops, [How My AI Self-Heals](how-my-ai-debriefs-itself.md) is how those lessons get found in the first place, [Your AI in Your Browser](your-ai-in-your-browser.md) covers the jobs that live on websites with no export button, [Making your laptop wake up](laptop-wake-for-ai-scheduled-tasks.md) is the plumbing behind anything that runs overnight, and [Remove AI-isms](remove-ai-isms.md) is the editing pass I run before anything ships.
 
 Released under [CC0](LICENSE) — effectively public domain. Copy it, change it, republish it, teach from it, build it into your own tools. No permission needed and no credit required.
 
