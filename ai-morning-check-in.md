@@ -3,6 +3,8 @@
 ## One scheduled task that checks whether the others did their jobs, and leaves you only what needs you
 
 **Version 1.5 · Last updated December 20, 2026**
+
+<!-- v1.5 (2026-12-20): this page now says "AI" instead of one product's name, because I've always used multiple LLMs to create these resources. Until December 2026 the majority of the work was done by Claude, but that is now changing. -->
 <!-- v1.4: the follow-up session notes lessons from the check-in's session and tidies it away before anything else. v1.3: the follow-up session waits for the check-in session to finish. v1.2: a promise to wait counts as an unfinished task; waits get a limit and a failure note. v1.1: the follow-up session now renames itself with the date. -->
 
 *By George Kao. Written with my personal AI assistant.*
