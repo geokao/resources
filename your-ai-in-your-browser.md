@@ -4,7 +4,7 @@
 
 **Version 1.13 · Last updated December 20, 2026**
 
-<!-- v1.13 (2026-12-20): vendor-neutral wording throughout — "my AI", or "my main AI" beside GPT-6 (intro, 11); the product named once, near the top; credits link text describes each page. -->
+<!-- v1.13 (2026-12-20): vendor-neutral wording throughout — "my AI", or "my main AI" beside GPT-6 (intro, 11), because I've always used multiple LLMs to create these resources; credits link text describes each page. Until December 2026 the majority of the work was done by Claude, but that is now changing. -->
 <!-- v1.12 (2026-12-15): the no-borrowing rule became a script check (4.1); close the group's first tab last (4.9). -->
 <!-- v1.10 (2026-11-21): a read-only route through the signed-in tab when a command-line tool gets bot-gated (6.2); a script-reading screener denial that came and went (7.5); a negative visibility line fails like a positive one (11.2). -->
 <!-- v1.9 (2026-11-08): retired jobs and a retired surface removed from the intro and section 4; tab groups outlive closed tabs (4.9); no borrowing while the human is at the keyboard (4.1, 4.3, 10); queue for screen-needing work (4.2); the hand-off became an evidence gate (11.12); screening still runs in the top permission mode (7.5); recipes plus a failure log (9.9). -->
