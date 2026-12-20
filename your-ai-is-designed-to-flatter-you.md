@@ -4,6 +4,8 @@
 
 **Version 1.3 · Last updated December 20, 2026**
 
+<!-- v1.3 (2026-12-20): this page now says "AI" instead of one product's name, because I've always used multiple LLMs to create these resources. Until December 2026 the majority of the work was done by Claude, but that is now changing. -->
+
 <!-- v1.2: Removed family and pet names from the biographical example. -->
 <!-- v1.1: Generalized the location in the biographical example. -->
 
