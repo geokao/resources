@@ -2,11 +2,11 @@
 
 ## A standing rule, and a small guard your AI can build, so parallel sessions stop undoing each other's work
 
-**Version 1.2 · Last updated December 15, 2026**
+**Version 1.3 · Last updated December 20, 2026**
 <!-- v1.2: a message between sessions is a courtesy, never the lock; the shared-log request was auto-closed for inactivity (2026-12-13), so the guard stays the answer. -->
 <!-- v1.1: guard now blocks only when the other session still looks active (idle writers get a note); a failed edit is not a write. -->
 
-*By George Kao. Written with Claude.*
+*By George Kao. Written with my personal AI assistant.*
 
 Corrections and suggestions welcome — [open an issue](https://github.com/geokao/resources/issues/new) and I'll read every one. You don't need to be technical to file one; it's just a comment box.
 
@@ -19,7 +19,7 @@ Corrections and suggestions welcome — [open an issue](https://github.com/geoka
 
 3. Approve each change as your AI asks.
 
-If your AI can't open links, scroll down to **The standing rule**, copy that box, and paste it in. The guard needs Claude Code (the Code tab in the Claude desktop app, or the command-line version); the rule works with any AI that keeps an instructions file.
+If your AI can't open links, scroll down to **The standing rule**, copy that box, and paste it in. The guard needs Claude Code (the Code tab in its desktop app, or the command-line version); the rule works with any AI that keeps an instructions file.
 
 ---
 
@@ -37,7 +37,7 @@ Then we counted. In one week my sessions edited 487 files. Two or more sessions 
 
 ## Isn't the AI already careful about this?
 
-Partly. Claude Code already refuses to edit a file that has changed since it last read it, and that guard catches a lot. It still leaves three gaps:
+Partly. The app the guard is built for already refuses to edit a file that has changed since it last read it, and that guard catches a lot. It still leaves three gaps:
 
 1. **It doesn't say who changed the file, or whether that session is still working.** So the AI re-reads and carries on, when the useful move is to check with the other session first.
 2. **It only covers the AI's own editing tool.** When an AI changes a file by running a small script instead, nothing checks.
@@ -49,7 +49,7 @@ The standing rule below fixes the habits. The guard steps in right before your A
 
 ## The standing rule
 
-Paste this into your AI's standing instructions: `CLAUDE.md` for Claude Code, custom instructions or project instructions elsewhere.
+Paste this into your AI's standing instructions: `CLAUDE.md` if your app reads one, custom instructions or project instructions elsewhere.
 
 ```
 Other sessions may be working on the same files as you, at the same time. Assume they are.
@@ -64,11 +64,11 @@ Don't skip the last line. An AI that saves "everything that changed" will save, 
 
 ---
 
-## The guard (Claude Code)
+## The guard
 
 Rules get skipped, even good ones. A guard runs on its own, every time, whether or not your AI remembers the rule.
 
-Claude Code keeps a record of every session on your own computer, one file per session. Before your session edits a file, the guard looks through the records of your *other* sessions from the last few hours for a change to that same file. If that session still looks active, the guard stops the edit once and tells your AI which session made the change and how long ago. Your AI re-reads the file, checks in with the other session, and tries the edit again, which goes through. If the other session has gone quiet, the edit goes straight through with a short note naming it. Mine blocked those too at first, and it backfired: when my AI sent an edit and a command together, the command ran while the edit was stopped, and files ended up half-changed. Every time, the other session had gone quiet and the re-read found nothing new.
+The app keeps a record of every session on your own computer, one file per session. Before your session edits a file, the guard looks through the records of your *other* sessions from the last few hours for a change to that same file. If that session still looks active, the guard stops the edit once and tells your AI which session made the change and how long ago. Your AI re-reads the file, checks in with the other session, and tries the edit again, which goes through. If the other session has gone quiet, the edit goes straight through with a short note naming it. Mine blocked those too at first, and it backfired: when my AI sent an edit and a command together, the command ran while the edit was stopped, and files ended up half-changed. Every time, the other session had gone quiet and the re-read found nothing new.
 
 When nobody else touched the file, the guard stays silent. Mine adds about a third of a second to each edit.
 
@@ -121,7 +121,7 @@ Sometimes the work needs two sessions on one file. One night I had two sessions 
 
 ## What I'd tell a friend
 
-Add the rule today. The rule takes a minute and works with any AI you use. If you use Claude Code with more than one session open, have your AI build the guard too. You'll stop typing the reminder, and you'll know which session to ask when a file changes under you.
+Add the rule today. The rule takes a minute and works with any AI you use. If your app can run the guard and you keep more than one session open, have your AI build the guard too. You'll stop typing the reminder, and you'll know which session to ask when a file changes under you.
 
 ---
 
