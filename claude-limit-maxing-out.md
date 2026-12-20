@@ -1,29 +1,29 @@
-# Is your Claude 5-hour limit maxing out quickly?
+# Is Your AI's 5-Hour Limit Maxing Out Quickly?
 
-**Version 1.9 · Last updated December 5, 2026**
+**Version 1.10 · Last updated December 20, 2026**
 
 Some days the meter hits 100% and you genuinely can't account for the spike. You weren't running anything unusual. You may even have switched to a cheaper model. And there's no way to argue with a number you can't check.
 
-You can check the number yourself. Claude Code keeps a complete record of every request it made on your own disk, and a handful of measurements will tell you whether a heavy day was actually heavy — or whether something else is going on. I ran these on myself on August 24, 2026, after my 5-hour window hit 100% during an ordinary morning, and the answer surprised me: it was the lightest day I'd had in two weeks.
+You can check the number yourself. The app keeps a complete record of every request it made on your own disk, and a handful of measurements will tell you whether a heavy day was actually heavy — or whether something else is going on. I ran these on myself on August 24, 2026, after my 5-hour window hit 100% during an ordinary morning, and the answer surprised me: it was the lightest day I'd had in two weeks.
 
 This guide is the check. Hand it to your AI and it will run the measurements and tell you what they mean.
 
-**This works for Claude Code** — the desktop app or the CLI — because those keep local transcripts. If you only use Claude in a browser or on your phone, there's no local record to measure, and most of this won't apply.
+**This works for Claude Code** — the desktop app or the CLI — because those keep local transcripts. If you only use an AI in a browser or on your phone, there's no local record to measure, and most of this won't apply.
 
 ---
 
 ## The distinction that explains almost everything
 
-Every request Claude Code makes sends your whole conversation again. Your instructions, your project files, the tool definitions, every previous turn. A single reply can carry 200,000 tokens of context even when you typed one sentence.
+Every request the app makes sends your whole conversation again. Your instructions, your project files, the tool definitions, every previous turn. A single reply can carry 200,000 tokens of context even when you typed one sentence.
 
-Most of that is **cached**. Claude stores the unchanged front portion of your conversation and re-reads it cheaply instead of reprocessing it. So your tokens split into two very different kinds:
+Most of that is **cached**. The AI stores the unchanged front portion of your conversation and re-reads it cheaply instead of reprocessing it. So your tokens split into two very different kinds:
 
-- **Fresh tokens** — what's genuinely new this turn: your message, Claude's reply, and whatever got written into the cache for the first time.
+- **Fresh tokens** — what's genuinely new this turn: your message, the AI's reply, and whatever got written into the cache for the first time.
 - **Cache reads** — the same context, read back again, at a fraction of the cost. A tenth on most models, and less on the newest ones.
 
 On a normal day of mine, cache reads are **96–97%** of the total volume. That ratio is worth writing down, because it means the raw token number tells you almost nothing on its own. A 400-million-token day and a 40-million-token day can be the same amount of actual work.
 
-**That tenth is not universal, and it keeps moving.** Anthropic's [pricing page](https://platform.claude.com/docs/en/about-claude/pricing) now lists three multipliers on the base input price: 0.1x for most models, 0.05x for Claude Opus 5.5 and Claude Sonnet 5.5, and 0.025x for Claude Fable 5.2, Claude Fable 5.1, and the Mythos versions of each.
+**That tenth is not universal, and it keeps moving.** Anthropic's [pricing page](https://platform.claude.com/docs/en/about-claude/pricing) now lists three multipliers on the base input price: 0.1x for most models, 0.05x for Opus 5.5 and Sonnet 5.5, and 0.025x for Fable 5.2, Fable 5.1, and the Mythos versions of each.
 
 In money, Fable 5.1 reads cached context at $0.25 per million tokens against a $10 base. Opus 5.5 reads it at $0.20 against a $4 base, and Opus 5 at $0.50 against a $5 base. So on a long conversation that's already in cache — which is most of a working session — a model with a higher headline price can be the cheaper one per request. When I first measured this, Fable 5.1 beat Opus 5 until output passed roughly 2,500 tokens. Opus 5.5 has since undercut Fable 5.1 on the cache read and on output ($20 per million against $50), so that comparison no longer favors Fable. Fable 5.2 priced its cache read at the same $0.20 as Opus 5.5, but its base input ($8 against $4) and output ($40 against $20) still cost double, so on a long cached conversation Opus 5.5 comes out equal or cheaper on every line. Fable 5 charged $1 per million for the same read, 5.1 cut it fourfold, and 5.2 cut it again, so these numbers have changed repeatedly in a few months. If you're carrying an old number in your head, it will point you the wrong way.
 
@@ -210,7 +210,7 @@ How I use the table now:
 4. **Coming back to a long session after a break longer than the cache lifetime, open a new session instead of typing into the old one.** Your first message would rewrite the whole old conversation anyway, so the smaller new session is cheaper from its first request. The paragraph on switching models above found the same cheap moment.
 5. **Treat the payback as a minimum.** A new session usually re-reads some files to get back up to speed, and none of that is counted here.
 
-**If your AI keeps an eye on this for you, have it give you a yes or a no.** Mine first reported the payback as a count, "pays back in ~1 message," which left me wondering whether to switch now or later. Now it runs the check itself, and when a fresh session is cheaper, it offers a one-click button to start one (the Claude Code desktop app supports this kind of button). When staying is cheaper, it says nothing at all.
+**If your AI keeps an eye on this for you, have it give you a yes or a no.** Mine first reported the payback as a count, "pays back in ~1 message," which left me wondering whether to switch now or later. Now it runs the check itself, and when a fresh session is cheaper, it offers a one-click button to start one (the desktop app supports this kind of button). When staying is cheaper, it says nothing at all.
 
 Like everything else here, these numbers are priced at API rates. Whether the subscription meter weighs cache reads the same way is still the open question from the top of this guide.
 
@@ -292,13 +292,13 @@ Two instances isn't a pattern. It's enough to be worth writing down.
 
 **On support, so you don't spend your afternoon the way I spent mine:** they were helpful on the technical questions and clear that they had no documentation on subscription-level cache metering. Then they told me that support cannot manually reset or work around usage limits, and closed the conversation. Ask your questions — the metering one is worth asking, and if enough people ask it the documentation may follow — but don't plan your week around a reset.
 
-**Check your two version numbers, which cost me a wasted step.** The Claude desktop app bundles its own copy of Claude Code, and the two version numbers are independent. Mine reported it was fully up to date while the Claude Code inside it was four releases behind — including the release that fixed the exact bugs I was chasing. You can see what you actually have:
+**Check your two version numbers, which cost me a wasted step.** The desktop app bundles its own copy of the CLI, and the two version numbers are independent. Mine reported it was fully up to date while the CLI inside it was four releases behind — including the release that fixed the exact bugs I was chasing. You can see what you actually have:
 
 ```bash
 ls ~/Library/Application\ Support/Claude/claude-code/
 ```
 
-If that folder holds a version older than the [current release](https://github.com/anthropics/claude-code/releases), "check for updates" is answering a question about the app shell, not about Claude Code, and there may be nothing you can do but wait for the next build.
+If that folder holds a version older than the [current release](https://github.com/anthropics/claude-code/releases), "check for updates" is answering a question about the app shell, not about the CLI inside it, and there may be nothing you can do but wait for the next build.
 
 ---
 
@@ -314,7 +314,7 @@ Three things that helped, in order of how much they returned for me:
 2. **Move the detail out and leave the trigger in.** Most of what lives in an instructions file is reference material needed during one kind of task. That can live in a separate file the AI reads when the task comes up, with a one-line pointer where the detail used to be. The behavior survives; the per-session cost doesn't.
 3. **Make every addition pay for itself.** Adding a rule should mean merging or removing another one. Otherwise the file only moves in one direction, which is what mine did.
 
-On a subscription, Claude Code writes a one-hour cache for your main conversation. Once you go over your plan's usage and start drawing on usage credits, it drops that to five minutes, according to the [prompt caching documentation](https://code.claude.com/docs/en/prompt-caching). Five minutes is shorter than most pauses in an ordinary working day, so once you're on credits, the full re-processing described above stops being an occasional event and starts happening after nearly every break you take. The same page says you can keep the one-hour cache on credits by setting it yourself (the `promptCacheTtl` setting); the longer cache costs more per write, so it pays only if you take breaks.
+On a subscription, the app writes a one-hour cache for your main conversation. Once you go over your plan's usage and start drawing on usage credits, it drops that to five minutes, according to the [prompt caching documentation](https://code.claude.com/docs/en/prompt-caching). Five minutes is shorter than most pauses in an ordinary working day, so once you're on credits, the full re-processing described above stops being an occasional event and starts happening after nearly every break you take. The same page says you can keep the one-hour cache on credits by setting it yourself (the `promptCacheTtl` setting); the longer cache costs more per write, so it pays only if you take breaks.
 
 I'd rather have the setup than a smaller number, so I'm not arguing for a spare instructions file. I'm arguing for knowing what yours costs, which I didn't, for about a month.
 
@@ -324,7 +324,7 @@ To pace your weekly allowance by the day, [Pace Your AI's Weekly Allowance by th
 
 ## Credits and license
 
-Written with Claude, from measurements on my own account across three days — August 24, September 3 and September 16, 2026 — and the dated incident records behind them. The mistake in the middle — proving a narrower thing than I claimed — is in here because catching it is the reason the rest of the numbers are trustworthy.
+Written with my personal AI assistant, from measurements on my own account across three days — August 24, September 3 and September 16, 2026 — and the dated incident records behind them. The mistake in the middle — proving a narrower thing than I claimed — is in here because catching it is the reason the rest of the numbers are trustworthy.
 
 Released under [CC0](LICENSE) — effectively public domain. Copy it, change it, republish it, teach from it, build it into your own tools. No permission needed and no credit required.
 
