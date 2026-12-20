@@ -2,11 +2,11 @@
 
 ## One question to seven different AIs, a table of where they agree, and a weekly habit of checking a few ideas at a time
 
-**Version 1.2 · Last updated December 15, 2026**
+**Version 1.3 · Last updated December 20, 2026**
 
 <!-- v1.2: Added what the first three rounds of checks taught, a one-test caveat on seven versus one, and the cost of leaving the already-decided list out of the brief. -->
 
-*By George Kao. Written with Claude.*
+*By George Kao. Written with my personal AI assistant.*
 
 Corrections and suggestions welcome — [open an issue](https://github.com/geokao/resources/issues/new) and I'll read every one. You don't need to be technical to file one; it's just a comment box.
 
@@ -19,13 +19,13 @@ Corrections and suggestions welcome — [open an issue](https://github.com/geoka
 
 3. Answer its questions and approve each step.
 
-This works with any AI. It goes fastest with one that can call other AIs itself, such as Claude in the desktop app with an OpenRouter key. If yours can't, it writes the question once and you paste it into the other chat apps yourself. If your AI can't open links, scroll down to **The setup prompt**, copy that box, and paste it in.
+This works with any AI. It goes fastest with one that can call other AIs itself, such as a desktop AI app with an OpenRouter key. If yours can't, it writes the question once and you paste it into the other chat apps yourself. If your AI can't open links, scroll down to **The setup prompt**, copy that box, and paste it in.
 
 ---
 
 ## What happened to me
 
-On November 8 I asked my AI, Claude, this:
+On November 8 I asked my AI this:
 
 > *"What large amount of useful work could you do for me, given what you know about me, my audience, my skills, and the current market (do research as needed), that would make money for me/us? Come up with 20 diverse ideas. Take your time. Be as creative as long as it's effective. Then narrow down to your top 5 recommended ideas and why."*
 
@@ -33,7 +33,7 @@ Then I asked it to put the same question to GPT, Grok and Gemini, and then to th
 
 The agreement told me more than any single list did. All seven listed the same idea, and four of them put it in their top five.
 
-Claude then started a separate prep session for each of its top five, and one more for two small changes the models suggested. Each one works in its own folder and ends with a single batch of decisions for me. Nothing goes out without my yes.
+My AI then started a separate prep session for each of its top five, and one more for two small changes the models suggested. Each one works in its own folder and ends with a single batch of decisions for me. Nothing goes out without my yes.
 
 The next day I turned it into a standing project. Every Saturday a reminder on my to-do list has me start a session where my AI checks a few more ideas from the list, and every few months it asks whichever seven AIs are best at that moment.
 
@@ -139,10 +139,10 @@ Ask more than one AI, and ask them all the same question in the same words. Pay 
 
 ## The work behind it
 
-1. **Seven AIs, one brief.** Claude, GPT, Gemini, Grok, Kimi, DeepSeek and Mistral each answered the same brief without seeing the others' answers. Claude wrote its own before reading any of them.
+1. **Seven AIs, one brief.** My main AI, GPT, Gemini, Grok, Kimi, DeepSeek and Mistral each answered the same brief without seeing the others' answers. My main AI wrote its own before reading any of them.
 2. **140 numbered ideas** merged into a ledger of 80 distinct ones.
 3. **A market check from X.** Grok also read three months of posts on X about which AI products for coaches were making money, which the other models can't read directly.
-4. **Figures checked.** Claude re-opened the source of every market figure it relied on and confirmed each one, and ran the same check on a phrase that shouldn't have been there to make sure the check could fail.
+4. **Figures checked.** My main AI re-opened the source of every market figure it relied on and confirmed each one, and ran the same check on a phrase that shouldn't have been there to make sure the check could fail.
 5. **Six prep sessions** started from the results, each ending in one batch of decisions for me.
 
 ---
