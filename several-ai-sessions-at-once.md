@@ -3,6 +3,8 @@
 ## A standing rule, and a small guard your AI can build, so parallel sessions stop undoing each other's work
 
 **Version 1.3 · Last updated December 20, 2026**
+
+<!-- v1.3 (2026-12-20): this page now says "AI" instead of one product's name, because I've always used multiple LLMs to create these resources. Until December 2026 the majority of the work was done by Claude, but that is now changing. -->
 <!-- v1.2: a message between sessions is a courtesy, never the lock; the shared-log request was auto-closed for inactivity (2026-12-13), so the guard stays the answer. -->
 <!-- v1.1: guard now blocks only when the other session still looks active (idle writers get a note); a failed edit is not a write. -->
 
