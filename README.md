@@ -6,7 +6,7 @@
 
 **Version 2.14 · Last updated 2026-12-20 08:22 CST**
 
-<!-- v2.14 (2026-12-20): wording pass across every guide: "my AI" or "my main AI" where a product was named. Three guides retitled (How I Work with AI; Is Your AI's 5-Hour Limit Maxing Out Quickly?; Is Your Google Drive Filling Up with Copies of Your AI Projects?), and their cards follow. Blurbs reworded only where they named the product. No reading time moved. -->
+<!-- v2.14 (2026-12-20): wording pass across every guide: "my AI" or "my main AI" where a product was named. Three guides retitled (How I Work with AI; Is Your AI's 5-Hour Limit Maxing Out Quickly?; Is Your Google Drive Filling Up with Copies of Your AI Projects?), and their cards follow. Blurbs reworded only where they named the product. Why: I've always used multiple LLMs to create these resources. Until December 2026 the majority of the work was done by Claude, but that is now changing. No reading time moved. -->
 
 <!-- v2.13 (2026-12-16): the two Bitcoin guides (cycle forecaster, Bitcoin vs other assets) moved to their own repo, github.com/geokao/bitcoin; their cards left 🧪 Projects to try, replaced by a one-line pointer. The old addresses hold a short moved note. -->
 <!-- v2.12 (2026-12-15): out-of-band refresh, 6 guides updated (several sessions, browser, morning check-in, inbox, two AIs, seven AIs); no reading time moved by 2+ minutes. -->
