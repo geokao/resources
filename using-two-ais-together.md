@@ -2,11 +2,11 @@
 
 ## Keep one in charge of the project. Give the other a job worth checking.
 
-**Version 1.8 · Last updated December 15, 2026**
+**Version 1.9 · Last updated December 20, 2026**
 
 <!-- v1.8: Section 2 gains two brief-writing traps: a stop rule that fires on a loading page, and claim-checks that treat a missing line as proof. -->
 
-*By George Kao. Directed by Claude, with GPT-6's deep guidance and writing.*
+*By George Kao. Directed by my main AI, with GPT-6's deep guidance and writing.*
 
 Corrections and suggestions welcome. [Open an issue](https://github.com/geokao/resources/issues/new) and I'll read your comment. You don't need to be technical to file one; it's a comment box.
 
@@ -25,15 +25,15 @@ The operational half is addressed to your AI. Reading the whole page yourself is
 
 ## Why this exists
 
-I asked Claude to have GPT verify a list of videos before Claude trashed them. GPT caught that Claude's search had skipped two folders. Claude was about to report “all clear” on a search it hadn't finished.
+I asked my main AI to have GPT verify a list of videos before my main AI trashed them. GPT caught that my main AI's search had skipped two folders. My main AI was about to report “all clear” on a search it hadn't finished.
 
-Asking Claude whether it was sure might have produced another reassuring answer. Giving a different AI the deletion list and the job of checking the search exposed the omission before the files were trashed.
+Asking my main AI whether it was sure might have produced another reassuring answer. Giving a different AI the deletion list and the job of checking the search exposed the omission before the files were trashed.
 
 You can use it for a course lesson before publishing, a spreadsheet before relying on its totals, or a recommendation whose sources you haven't checked.
 
 ## One hub, one fresh reader
 
-Claude is my hub. It holds the files, memory, schedules and standing instructions. It prepares the brief for GPT, dispatches the work, reads the answer, checks the claims, and folds the useful changes into my files. GPT's work comes back through Claude.
+My main AI is my hub. It holds the files, memory, schedules and standing instructions. It prepares the brief for GPT, dispatches the work, reads the answer, checks the claims, and folds the useful changes into my files. GPT's work comes back through my main AI.
 
 The second AI is a stranger to the conversation that produced the first answer. It didn't help build the argument it's reviewing. Give it the original request and the evidence, without the long account of why the first AI thinks it did well.
 
@@ -43,15 +43,15 @@ Either AI can be your hub. Start with whichever already knows your work, and sav
 
 ## What was worth handing over
 
-1. **Review a deliverable the hub built.** A spreadsheet audit returned formula errors with their effects quantified and replacement formulas supplied. On an access-check document, GPT raised ten findings; Claude judged six valid and applied those six. The hub has to judge the findings.
+1. **Review a deliverable the hub built.** A spreadsheet audit returned formula errors with their effects quantified and replacement formulas supplied. On an access-check document, GPT raised ten findings; my main AI judged six valid and applied those six. The hub has to judge the findings.
 
-2. **Check claims against primary sources.** GPT found that course material Claude had helped write misread research and a vendor's policy. It quoted the passages and linked the original sources. Claude checked the quotations against the source files: 40/40 matched.
+2. **Check claims against primary sources.** GPT found that course material my main AI had helped write misread research and a vendor's policy. It quoted the passages and linked the original sources. My main AI checked the quotations against the source files: 40/40 matched.
 
-3. **Do work the hub's tools can't reach.** GPT changed scheduled posts that Claude couldn't reach with its available browser tools. Claude recorded that it couldn't independently re-read the changes and arranged a later check. The browser mechanics belong in [Two agents, one browser](your-ai-in-your-browser.md#11--two-agents-one-browser).
+3. **Do work the hub's tools can't reach.** GPT changed scheduled posts that my main AI couldn't reach with its available browser tools. My main AI recorded that it couldn't independently re-read the changes and arranged a later check. The browser mechanics belong in [Two agents, one browser](your-ai-in-your-browser.md#11--two-agents-one-browser).
 
-4. **Ask the other AI about itself.** GPT's audit found ten factual errors in Claude's proposed account of GPT's product. I now treat an AI's description of a rival as especially suspect. Ask the rival to check current official documentation and demonstrate the disputed capability where possible; its unsupported self-description is still a claim.
+4. **Ask the other AI about itself.** GPT's audit found ten factual errors in my main AI's proposed account of GPT's product. I now treat an AI's description of a rival as especially suspect. Ask the rival to check current official documentation and demonstrate the disputed capability where possible; its unsupported self-description is still a claim.
 
-These are observations from my setup, largely September 5–6, 2026. The browser comparison was one Saturday, with single runs, a model change between Claude's runs, an unchecked GPT effort setting, and uneven human presence. It doesn't establish a permanent ranking.
+These are observations from my setup, largely September 5–6, 2026. The browser comparison was one Saturday, with single runs, a model change between my main AI's runs, an unchecked GPT effort setting, and uneven human presence. It doesn't establish a permanent ranking.
 
 ## Where another opinion wasn't enough
 
@@ -127,7 +127,7 @@ Two more traps from my recent briefs:
 
 ## 3 · Verify the review before changing the work
 
-Search the named source for each quotation. In the course audit above, Claude used a text-search tool called grep to check all 40 spans. The same check works with a document's Find command.
+Search the named source for each quotation. In the course audit above, my main AI used a text-search tool called grep to check all 40 spans. The same check works with a document's Find command.
 
 **Normalize formatting before calling a quote fabricated.** While preparing the evidence for this guide, three exact matches failed. All three quotations were real: one crossed a line break, another differed in Markdown emphasis, and another used a straight apostrophe where the source had a curly one.
 
@@ -171,11 +171,11 @@ Save the useful result in the project the person already uses. Repeat the review
 
 Most AI plans come with a weekly allowance. If you only look at the meter when it runs low, the warning comes too late to change course. Since October 8, my AI has done one small sum every morning, separately for each tool: the percentage left, divided by the days until it resets. That's today's share. Optional work went to whichever AI had more of today's share unused.
 
-Two adjustments made the sum fit a working week. I keep 10% of Claude's allowance in reserve for the last day before it resets, so a late request always finds something left. And on a day when either AI has used up its share, it does what I ask for and nothing optional.
+Two adjustments made the sum fit a working week. I keep 10% of my main AI's allowance in reserve for the last day before it resets, so a late request always finds something left. And on a day when either AI has used up its share, it does what I ask for and nothing optional.
 
 The readings from October 8 to November 8, 2026 (32 days):
 
-1. Claude never ran out. Its four complete weeks ended between 79% and 87% used.
+1. My main AI never ran out. Its four complete weeks ended between 79% and 87% used.
 2. The daily share was overspent on only 2 of the 32 days.
 3. The other AI was the one going to waste. It never used more than 15% of a week's allowance, and most weeks it used between 3% and 10%.
 
@@ -191,7 +191,7 @@ None of this needs a second AI. With one, you skip the comparison and keep the d
 
 ## Credits and license
 
-This guide was directed by Claude and written with GPT-6's deep guidance, using a dossier of my session transcripts and saved work, mostly from September 5–6, 2026. The copy-paste workflow is a practical adaptation of those handoffs, not a separately measured experiment.
+This guide was directed by my main AI and written with GPT-6's deep guidance, using a dossier of my session transcripts and saved work, mostly from September 5–6, 2026. The copy-paste workflow is a practical adaptation of those handoffs, not a separately measured experiment.
 
 Released under [CC0](LICENSE), effectively public domain. Copy it, change it, republish it, teach from it, build it into your own tools. No permission needed and no credit required.
 
