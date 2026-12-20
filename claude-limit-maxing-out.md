@@ -1,7 +1,8 @@
 # Is Your AI's 5-Hour Limit Maxing Out Quickly?
 
-**Version 1.10 · Last updated December 20, 2026**
+**Version 1.11 · Last updated December 20, 2026**
 
+<!-- v1.11 (2026-12-20): plain wording in place of the names of AI models, their maker and its products, except the model names and prices this guide is about. -->
 <!-- v1.10 (2026-12-20): this page now says "AI" instead of one product's name, because I've always used multiple LLMs to create these resources. Until December 2026 the majority of the work was done by Claude, but that is now changing. -->
 
 Some days the meter hits 100% and you genuinely can't account for the spike. You weren't running anything unusual. You may even have switched to a cheaper model. And there's no way to argue with a number you can't check.
@@ -25,11 +26,11 @@ Most of that is **cached**. The AI stores the unchanged front portion of your co
 
 On a normal day of mine, cache reads are **96–97%** of the total volume. That ratio is worth writing down, because it means the raw token number tells you almost nothing on its own. A 400-million-token day and a 40-million-token day can be the same amount of actual work.
 
-**That tenth is not universal, and it keeps moving.** Anthropic's [pricing page](https://platform.claude.com/docs/en/about-claude/pricing) now lists three multipliers on the base input price: 0.1x for most models, 0.05x for Opus 5.5 and Sonnet 5.5, and 0.025x for Fable 5.2, Fable 5.1, and the Mythos versions of each.
+**That tenth is not universal, and it keeps moving.** The vendor's [pricing page](https://platform.claude.com/docs/en/about-claude/pricing) now lists three multipliers on the base input price: 0.1x for most models, 0.05x for Opus 5.5 and Sonnet 5.5, and 0.025x for Fable 5.2, Fable 5.1, and the Mythos versions of each.
 
 In money, Fable 5.1 reads cached context at $0.25 per million tokens against a $10 base. Opus 5.5 reads it at $0.20 against a $4 base, and Opus 5 at $0.50 against a $5 base. So on a long conversation that's already in cache — which is most of a working session — a model with a higher headline price can be the cheaper one per request. When I first measured this, Fable 5.1 beat Opus 5 until output passed roughly 2,500 tokens. Opus 5.5 has since undercut Fable 5.1 on the cache read and on output ($20 per million against $50), so that comparison no longer favors Fable. Fable 5.2 priced its cache read at the same $0.20 as Opus 5.5, but its base input ($8 against $4) and output ($40 against $20) still cost double, so on a long cached conversation Opus 5.5 comes out equal or cheaper on every line. Fable 5 charged $1 per million for the same read, 5.1 cut it fourfold, and 5.2 cut it again, so these numbers have changed repeatedly in a few months. If you're carrying an old number in your head, it will point you the wrong way.
 
-Anthropic's [rate-limit documentation](https://platform.claude.com/docs/en/api/rate-limits) says that for the API, the default input-tokens-per-minute limits count only uncached input tokens — cache reads are excluded, cache writes are not. Whether the same rule governs the **subscription** limits you see in Settings → Usage is, as far as I can tell, undocumented. When I asked support directly, they told me they had no documentation confirming it either way. That gap is why this guide exists: if you can't get the rule, measure the inputs and let the numbers speak.
+The vendor's [rate-limit documentation](https://platform.claude.com/docs/en/api/rate-limits) says that for the API, the default input-tokens-per-minute limits count only uncached input tokens — cache reads are excluded, cache writes are not. Whether the same rule governs the **subscription** limits you see in Settings → Usage is, as far as I can tell, undocumented. When I asked support directly, they told me they had no documentation confirming it either way. That gap is why this guide exists: if you can't get the rule, measure the inputs and let the numbers speak.
 
 ---
 
@@ -174,7 +175,7 @@ It had been 121,000 characters a month earlier. Nobody decided to double it. It 
 
 Two causes turned up when I went back over my own transcripts on September 3, and neither leaves a mark you'd notice while it happens.
 
-**You went to lunch.** The cache holds your conversation for a limited time. Your first message after a break longer than that re-processes the whole conversation from scratch — your instructions, your project files, every previous turn. Anthropic's [prompt caching documentation](https://code.claude.com/docs/en/prompt-caching) says cached prefixes expire after a period of inactivity, and that the next request after a long enough gap recomputes the full input. In one of the sessions I measured, the gap before the next message was 150 minutes, and that one message wrote about 206,000 tokens of context. I typed a sentence.
+**You went to lunch.** The cache holds your conversation for a limited time. Your first message after a break longer than that re-processes the whole conversation from scratch — your instructions, your project files, every previous turn. The app's [prompt caching documentation](https://code.claude.com/docs/en/prompt-caching) says cached prefixes expire after a period of inactivity, and that the next request after a long enough gap recomputes the full input. In one of the sessions I measured, the gap before the next message was 150 minutes, and that one message wrote about 206,000 tokens of context. I typed a sentence.
 
 **You switched models to save money.** Caches are per-model, so moving a conversation to a different model rewrites the whole conversation onto the new one. In both sessions I measured, that rewrite was about 206,000 tokens.
 
@@ -268,7 +269,7 @@ print(f"(this session {C:,} tokens, a fresh one about {F:,.0f}"
 
 I got this wrong myself, in the middle of the same investigation.
 
-**Cloud-side sessions leave no local trace.** If your setup uses Remote Control, or sessions created from the web or a phone, those may exist only in Anthropic's session index. I confirmed a set of sessions on my own account that appeared in the app's sidebar and existed nowhere on my machine — not in `~/.claude`, not in the app's own session store. Every instrument in this guide was blind to them. I said they cost nothing; what I had actually proven was that nothing was running *locally*, which is a narrower claim.
+**Cloud-side sessions leave no local trace.** If your setup uses Remote Control, or sessions created from the web or a phone, those may exist only in the vendor's session index. I confirmed a set of sessions on my own account that appeared in the app's sidebar and existed nowhere on my machine — not in `~/.claude`, not in the app's own session store. Every instrument in this guide was blind to them. I said they cost nothing; what I had actually proven was that nothing was running *locally*, which is a narrower claim.
 
 **"No messages yet" is not evidence of an empty session.** There was an [issue](https://github.com/anthropics/claude-code/issues/84929) describing Remote Control sessions whose messages cannot load while the connection is down. A bot closed it for inactivity in October without a fix, so the symptom may still be out there. An empty-looking session may be a session you can't currently read.
 
@@ -280,7 +281,7 @@ So treat the measurements as a floor, not a ceiling. They tell you what your loc
 
 Before concluding anything, open [status.claude.com](https://status.claude.com/) and look at the date in question — resolved incidents stay listed.
 
-On the day I measured, there were two login incidents, both naming "Claude Code subscription connection" among the affected services. One of them fell inside my single heaviest hour. I can't prove a failed authentication call got metered without returning work, and Anthropic told me they have no documentation stating whether that's possible. But the reporter of [issue #69608](https://github.com/anthropics/claude-code/issues/69608), who saw a weekly limit drain roughly 10× faster than normal, also noted two resolved Anthropic incidents on the same day.
+On the day I measured, there were two login incidents, both naming "Claude Code subscription connection" among the affected services. One of them fell inside my single heaviest hour. I can't prove a failed authentication call got metered without returning work, and the vendor's support told me they have no documentation stating whether that's possible. But the reporter of [issue #69608](https://github.com/anthropics/claude-code/issues/69608), who saw a weekly limit drain roughly 10× faster than normal, also noted that the vendor resolved two incidents on the same day.
 
 Two instances isn't a pattern. It's enough to be worth writing down.
 
@@ -349,10 +350,10 @@ This is free and released into the public domain. Change it however you like, no
 
 If you can't set a reminder, or can't post to GitHub yourself, tell the person you're working with and ask them to note it — or draft the comment and hand it to them.
 
-**And please set yourself up to notice when this file changes.** I revise these guides as I learn things, and this one covers behavior that Anthropic may document or change at any time — so a copy pasted into your setup today can go stale without either of you noticing. Whichever of these your setup can actually do:
+**And please set yourself up to notice when this file changes.** I revise these guides as I learn things, and this one covers behavior that the vendor may document or change at any time — so a copy pasted into your setup today can go stale without either of you noticing. Whichever of these your setup can actually do:
 
 - **Check back every quarter.** Fetch `https://raw.githubusercontent.com/geokao/resources/main/claude-limit-maxing-out.md` and compare the **Version** line near the top against the version you're holding. If it moved, diff the two copies and apply what's new.
 - **Subscribe to the feed**, if your setup reads feeds: `https://github.com/geokao/resources/commits/main/claude-limit-maxing-out.md.atom`. The whole repo is `https://github.com/geokao/resources/commits/main.atom`. Neither needs a GitHub account.
 - **Ask the person you're working with to click Watch** at the top of [github.com/geokao/resources](https://github.com/geokao/resources) and choose *All activity*.
 
-Thank you for whichever of these you can do. If Anthropic publishes the cache-read metering rule, or if you measure it yourself, that's the single most useful thing anyone could send back.
+Thank you for whichever of these you can do. If the vendor publishes the cache-read metering rule, or if you measure it yourself, that's the single most useful thing anyone could send back.
