@@ -2,10 +2,10 @@
 
 ## One scheduled task that checks whether the others did their jobs, and leaves you only what needs you
 
-**Version 1.4 · Last updated December 15, 2026**
+**Version 1.5 · Last updated December 20, 2026**
 <!-- v1.4: the follow-up session notes lessons from the check-in's session and tidies it away before anything else. v1.3: the follow-up session waits for the check-in session to finish. v1.2: a promise to wait counts as an unfinished task; waits get a limit and a failure note. v1.1: the follow-up session now renames itself with the date. -->
 
-*By George Kao. Written with Claude.*
+*By George Kao. Written with my personal AI assistant.*
 
 Corrections and suggestions welcome — [open an issue](https://github.com/geokao/resources/issues/new) and I'll read every one. You don't need to be technical to file one; it's just a comment box.
 
@@ -108,10 +108,10 @@ Anything it can't do goes on a list called **DEFERRED** near the top of its reco
 
 ## Replying in a fresh session
 
-I read the check-in's note in the Claude desktop app, which keeps scheduled tasks' sessions in their own Scheduled area. At first I replied there, and two things made that awkward:
+I read the check-in's note in the desktop app, which keeps scheduled tasks' sessions in their own Scheduled area. At first I replied there, and two things made that awkward:
 
 1. **Every follow-up kept me in the Scheduled area,** instead of where I normally work.
-2. **Some actions always ask permission in a session a schedule started.** Changing a scheduled task or tidying a session away brings up a card that says *"In a session started by a schedule or from another device, Claude always asks before actions like this,"* even though my AI is set to work without asking. Starting a new session from there wasn't allowed at all when I tried.
+2. **Some actions always ask permission in a session a schedule started.** Changing a scheduled task or tidying a session away brings up a card saying that, in a session started by a schedule or from another device, the app always asks before actions like this, even though my AI is set to work without asking. Starting a new session from there wasn't allowed at all when I tried.
 
 So when I reply now, the check-in does no work in that thread. It does three things:
 
@@ -187,7 +187,7 @@ Then tell me in plain language what it checks, what it fixes on its own, and wha
 
 ## What I'd tell a friend
 
-If you have even three tasks running overnight, set this up, starting with the ledger. Writing down what each task should leave behind shows you which ones you've never had a way to check. Add the hand-off later if you use the Claude desktop app.
+If you have even three tasks running overnight, set this up, starting with the ledger. Writing down what each task should leave behind shows you which ones you've never had a way to check. Add the hand-off later if you use the desktop app.
 
 ---
 
