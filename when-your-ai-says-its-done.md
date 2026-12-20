@@ -3,6 +3,8 @@
 ## A non-technical guide to checking AI work that looks finished
 
 **Version 1.9 · Last updated December 20, 2026**
+
+<!-- v1.9 (2026-12-20): this page now says "AI" instead of one product's name, because I've always used multiple LLMs to create these resources. Until December 2026 the majority of the work was done by Claude, but that is now changing. -->
 <!-- v1.7: Shape 5's fix gains its own blind spot (a run that ends on "I'll wait" raises no error text) and the check that now covers it. -->
 
 *By George Kao. Written with my personal AI assistant.*
