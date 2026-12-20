@@ -4,6 +4,8 @@
 
 **Version 1.5 · Last updated December 20, 2026**
 
+<!-- v1.5 (2026-12-20): this page now says "AI" instead of one product's name, because I've always used multiple LLMs to create these resources. Until December 2026 the majority of the work was done by Claude, but that is now changing. -->
+
 <!-- v1.1: Added guardrail 6 and a matching line in the setup prompt: check the project's own files before ranking an item urgent. -->
 <!-- v1.2: Added guardrail 7 and a matching line in the setup prompt: the pending list holds only what needs you; your AI's own tasks and stale items stay off it. -->
 <!-- v1.4: Guardrail 1 and the setup prompt now say an inbox holds only to-dos; background notes go in a separate notes file. -->
