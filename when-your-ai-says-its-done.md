@@ -2,17 +2,17 @@
 
 ## A non-technical guide to checking AI work that looks finished
 
-**Version 1.8 · Last updated December 5, 2026**
+**Version 1.9 · Last updated December 20, 2026**
 <!-- v1.7: Shape 5's fix gains its own blind spot (a run that ends on "I'll wait" raises no error text) and the check that now covers it. -->
 
-*By George Kao. Written with Claude.*
+*By George Kao. Written with my personal AI assistant.*
 
 Corrections and suggestions welcome — [open an issue](https://github.com/geokao/resources/issues/new) and I'll read it. You don't need to be technical to file one; it's just a comment box.
 
 ## How to use this (one minute, no technical skill needed)
 
 1. Copy this page's web address, or download the file.
-2. Paste it into whatever AI you use — Claude, ChatGPT, Gemini, any of them — with something like:
+2. Paste it into whatever AI you use, with something like:
 
 > *Please read this and keep it as our standing agreement about how you report finished work. When a job matches one of the five shapes described here, run the check before you tell me it's done, and show me what the check returned. Thank you for the care you bring to this — a good habit here protects both of us.*
 
@@ -26,7 +26,7 @@ Everything below is one person's record. Every incident is real, dated, and mine
 
 A refusal is easy. My AI tells me it can't do something, or it stops and asks, and I go do it myself. What costs me is the job that comes back finished — a count, a list, a clean report — where the answer is wrong and nothing about it looks wrong. I've collected eleven of those from my own work, and they sort into five shapes. Once you can name the shape, one question catches it, which is far cheaper than redoing the job yourself to find out.
 
-The one-paragraph version of this idea already sits in [How I Work with Claude](how-i-work-with-claude.md): a delegated "done" is a claim, not evidence. I wrote that down on July 20. Every incident below happened after I wrote it. That is why this document exists at all — knowing the principle didn't catch a single one of them. What caught them was recognizing the shape of the answer sitting in front of me.
+The one-paragraph version of this idea already sits in [How I Work with AI](how-i-work-with-claude.md): a delegated "done" is a claim, not evidence. I wrote that down on July 20. Every incident below happened after I wrote it. That is why this document exists at all — knowing the principle didn't catch a single one of them. What caught them was recognizing the shape of the answer sitting in front of me.
 
 ---
 
@@ -266,7 +266,7 @@ Every incident above was caught by one more question, usually a dull one, and no
 
 ## Credits and license
 
-Written with Claude, from my own dated incident records. Every failure described here is one my AI and I produced together and then wrote down. Without the writing-down there would have been nothing to publish.
+Written with my AI, from my own dated incident records. Every failure described here is one my AI and I produced together and then wrote down. Without the writing-down there would have been nothing to publish.
 
 Released under [CC0](LICENSE) — effectively public domain. Copy it, change it, republish it, teach from it, build it into your own tools. No permission needed and no credit required.
 
