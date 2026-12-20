@@ -1,17 +1,17 @@
-# Is Your Google Drive Filling Up with Copies of Your Claude Projects?
+# Is Your Google Drive Filling Up with Copies of Your AI Projects?
 
-## One setting that moves Claude's working copies out of your synced folder, and a safe way to clear the ones already there
+## One setting that moves your AI app's working copies out of your synced folder, and a safe way to clear the ones already there
 
-**Version 1.0 · Last updated October 24, 2026**
+**Version 1.1 · Last updated December 20, 2026**
 
-*By George Kao. Written with Claude.*
+*By George Kao. Written with my personal AI assistant.*
 
 Corrections and suggestions welcome — [open an issue](https://github.com/geokao/resources/issues/new) and I'll read every one. You don't need to be technical to file one; it's just a comment box.
 
 ## How to use this (one minute, no technical skill needed)
 
 1. Copy this page's web address, or download the file.
-2. Paste it into the Claude app on your computer, in the Code tab, with something like:
+2. Paste it into your AI app on your computer, in its Code tab, with something like:
 
 > *Please read this and check whether it applies to my setup. If it does, walk me through the one setting I need to change, then follow the section called "The cleanup prompt." Thank you for being careful with my files.*
 
@@ -25,7 +25,7 @@ If your AI can't open links, scroll down to **The cleanup prompt**, copy the who
 
 I searched my Google Drive for a planning document and got four files with the same name. Three of them were copies I had never made.
 
-My AI explained where they came from. Each time I start a work session in the Claude app's Code tab, the app gives that session its own working copy of the project folder, so two sessions can work on the same project at once without tripping over each other. By default those copies live inside the project folder itself. My project folders live in Google Drive, so Drive had been syncing every copy along with my own files: documents, drafts, even gigabytes of video renders.
+My AI explained where they came from. Each time I start a work session in my AI app's Code tab, the app gives that session its own working copy of the project folder, so two sessions can work on the same project at once without tripping over each other. By default those copies live inside the project folder itself. My project folders live in Google Drive, so Drive had been syncing every copy along with my own files: documents, drafts, even gigabytes of video renders.
 
 When we counted, there were more than 60 copies, taking up about 8 GB. Most were spares the app keeps ready and cleans up on its own. But 21 had been left behind by sessions I'd already closed, and nobody had looked at them since.
 
@@ -37,7 +37,7 @@ My AI checked each of those 21 against the main project folder, file by file. Tw
 
 This applies if all three are true:
 
-1. **You use the Claude desktop app's Code tab** (not only the chat).
+1. **You use the desktop app's Code tab** (not only the chat).
 2. **Your project folders sit inside a synced folder** — Google Drive, Dropbox, iCloud Drive, or OneDrive.
 3. **Those folders use version control (git).** If your AI ever set up "saving changes" or an undo history for a folder, it probably does. Ask your AI if you're not sure.
 
@@ -47,9 +47,9 @@ You might notice the same file name showing up several times in Drive search, yo
 
 ## The fix: one setting
 
-The Claude app lets you choose where these working copies go. Pick a folder outside Google Drive, Dropbox, iCloud, and OneDrive.
+The app lets you choose where these working copies go. Pick a folder outside Google Drive, Dropbox, iCloud, and OneDrive.
 
-1. Open the Claude app on your computer. On a Mac, press **⌘ ,** (Command and comma) to open Settings.
+1. Open the app on your computer. On a Mac, press **⌘ ,** (Command and comma) to open Settings.
 2. Click **Claude Code** in the list on the left.
 3. Find **Worktree location** and change it from "Inside the project" to a folder of your own choosing.
 4. Pick or create a folder outside your synced folder. I made one called `Claude Worktrees` in my home folder.
