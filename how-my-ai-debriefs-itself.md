@@ -2,6 +2,8 @@
 
 **Version 1.9 · Last updated December 20, 2026**
 
+<!-- v1.9 (2026-12-20): this page now says "AI" instead of one product's name, because I've always used multiple LLMs to create these resources. Until December 2026 the majority of the work was done by Claude, but that is now changing. -->
+
 *by George Kao*
 
 For about a year, the way I got better at working with AI was to notice something going wrong and say so. That works. It also rate-limits every improvement to whatever attention I have left over, which on most days is not much, because it's going into the work.
