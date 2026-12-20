@@ -2,20 +2,20 @@
 
 ## How your AI can hold your half-finished ideas, and tell you what to work on next
 
-**Version 1.4 · Last updated December 15, 2026**
+**Version 1.5 · Last updated December 20, 2026**
 
 <!-- v1.1: Added guardrail 6 and a matching line in the setup prompt: check the project's own files before ranking an item urgent. -->
 <!-- v1.2: Added guardrail 7 and a matching line in the setup prompt: the pending list holds only what needs you; your AI's own tasks and stale items stay off it. -->
 <!-- v1.4: Guardrail 1 and the setup prompt now say an inbox holds only to-dos; background notes go in a separate notes file. -->
 
-*By George Kao. Written with Claude.*
+*By George Kao. Written with my personal AI assistant.*
 
 Corrections and suggestions welcome — [open an issue](https://github.com/geokao/resources/issues/new) and I'll read it. You don't need to be technical to file one; it's just a comment box.
 
 ## How to use this (one minute, no technical skill needed)
 
 1. Copy this page's web address, or download the file.
-2. Paste it into whatever AI you use — Claude, ChatGPT, Gemini, any of them — with something like:
+2. Paste it into whatever AI you use, with something like:
 
 > *Please read this and set up the inbox system it describes for me, following the section called "The setup prompt." Ask me a few questions first. Thank you for keeping track of what I can't.*
 
@@ -70,7 +70,7 @@ I ask for the *fun* list on purpose. On a low-energy day the urgent list feels h
 
 It depends on how you work with your AI:
 
-1. **If your AI works in folders on your computer** (Claude Cowork, Claude Code, ChatGPT's desktop agent, and others), each project folder gets a plain text file named `inbox.md`. Your AI reads and writes it directly.
+1. **If your AI works in folders on your computer**, each project folder gets a plain text file named `inbox.md`. Your AI reads and writes it directly.
 2. **If you use Projects or Spaces** inside an AI app, each project gets a note or file called "Inbox" that the AI can update. Some apps only let you upload files by hand. If yours is one of them, ask your AI to tell you each time what to paste into the inbox, and paste it in yourself.
 3. **If you have no folders or projects at all,** one document with a heading per project does the job. Start there and split it up later if it grows.
 
@@ -118,7 +118,7 @@ Copy everything in the box below and paste it into your AI.
 
 ## Credits and license
 
-Written with Claude, from a coaching call on October 7, 2026, and from the setup my own AI runs on. The third-list idea came from a member's AI on that call.
+Written with my AI, from a coaching call on October 7, 2026, and from the setup my own AI runs on. The third-list idea came from a member's AI on that call.
 
 Released under [CC0](LICENSE) — effectively public domain. Copy it, change it, republish it, teach from it, build it into your own tools. No permission needed and no credit required.
 
