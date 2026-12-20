@@ -1,7 +1,8 @@
 # Give Your AI a Way to Improve Itself
 
-**Version 1.16 · Last updated December 20, 2026**
+**Version 1.17 · Last updated December 20, 2026**
 
+<!-- v1.17 (2026-12-20): plain wording in place of the names of AI models, their maker and its products. -->
 <!-- v1.16 (2026-12-20): this page now says "AI" instead of one product's name, because I've always used multiple LLMs to create these resources. Until December 2026 the majority of the work was done by Claude, but that is now changing. -->
 
 *by George Kao*
@@ -112,7 +113,7 @@ The ceiling didn't hold. A script that only reports a number is asking nicely. W
 
 What finally held was a check that refuses. At 3am there's nobody there to be disciplined, so the check has to be able to say no on its own. An edit that would leave the file bigger than its ceiling is now blocked before it lands, and the ceiling only ever moves down, so every cut that sticks is banked. The first version watched one way of editing the file and missed another, and the file got 3,000-some characters past its ceiling through that gap. A check covers only the routes you remembered to include. It happened again in November: a write that used a relative path after a change of directory slipped past the second version.
 
-With growth stopped, the cut itself became possible. In mid-September, the step-by-step recipes moved out of the always-loaded file into reference files my AI opens only when a task needs one. Each left a short pointer behind, and every safety gate stayed where it was. The file went from about 251,000 characters to about 131,000 in less than a day, and it hasn't grown back. The weekly cuts have since taken it to about 115,000. That size is still well past the length Anthropic recommends, so the Sunday-night pass now has a quota: every run makes its target at least 3% smaller, or writes down why it couldn't.
+With growth stopped, the cut itself became possible. In mid-September, the step-by-step recipes moved out of the always-loaded file into reference files my AI opens only when a task needs one. Each left a short pointer behind, and every safety gate stayed where it was. The file went from about 251,000 characters to about 131,000 in less than a day, and it hasn't grown back. The weekly cuts have since taken it to about 115,000. That size is still well past the length the vendor recommends, so the Sunday-night pass now has a quota: every run makes its target at least 3% smaller, or writes down why it couldn't.
 
 Cutting that much is only safe because nothing is destroyed. Every cut goes on a list: what stopped loading, the one command that restores it, and the failure that would tell me it was needed. Nobody complaining doesn't count as proof a cut was right. Most of what gets cut protects against a rare failure, which is exactly why it looked unnecessary.
 
@@ -190,7 +191,7 @@ So my instructions file now opens with nine of these, before any of the specific
 
 Two caveats, both from checking.
 
-The first is that "give your AI a constitution" is a more popular idea than it is a proven one. Anthropic's Constitutional AI is a way of *training* a model, not a format for prompting one, and when I looked for evidence that a principles preamble improves adherence at the prompt, there is very little. What *is* measured is the other half. One study gave twenty models up to 500 instructions at once; even the best followed only 68% of them at that density, and the models leaned toward instructions that came earlier. That's enough to justify nine short lines at the top. It isn't enough to justify deleting the rules underneath them.
+The first is that "give your AI a constitution" is a more popular idea than it is a proven one. Constitutional AI is a way of *training* a model, not a format for prompting one, and when I looked for evidence that a principles preamble improves adherence at the prompt, there is very little. What *is* measured is the other half. One study gave twenty models up to 500 instructions at once; even the best followed only 68% of them at that density, and the models leaned toward instructions that came earlier. That's enough to justify nine short lines at the top. It isn't enough to justify deleting the rules underneath them.
 
 The second is that generalizing is how coverage gets lost. A broader rule that covers four old ones might not cover the fifth, and the failure looks like nothing at all. So before anything of mine is allowed to merge rules together, it has to open the record of *why* each original exists, read the incidents, and check the proposed new wording against every one of them. If the new version wouldn't have caught a case the old version caught, it doesn't ship. Every rule I keep has a note attached saying what went wrong to cause it, which I'd been treating as sentiment. It turns out to be the test suite.
 
@@ -206,13 +207,13 @@ An apology from an AI is a promise the next conversation won't remember. Unless 
 
 My own worst case was reply length. My rule about short replies was the most emphasized rule in my file, starred twice and labeled the first priority. When I measured two weeks of my sessions in August, 65% of replies ran over the limit.
 
-Stronger wording didn't help. Anthropic's own documentation says the model treats an instructions file "as context, not enforced configuration," so it tries to follow the file and sometimes doesn't. And every line you add to make one rule stronger is another line competing with all the others.
+Stronger wording didn't help. The app's own documentation says the model treats an instructions file "as context, not enforced configuration," so it tries to follow the file and sometimes doesn't. And every line you add to make one rule stronger is another line competing with all the others.
 
 So my setup now has a standing rule about rules: **once a rule has been corrected three times, it isn't allowed to be reworded more strongly. It gets mechanized or cut.** By then more emphasis won't help, because the rule is already outnumbered by everything else in the file. And when a mistake shows up for the first time, I start by asking which rule I already have should have caught the mistake, and why that rule missed.
 
 Mechanizing means turning a rule the AI has to remember into a step it can't skip silently. Three forms have worked for me:
 
-1. **A check that refuses.** A small script that runs outside the AI and blocks the action. My AI kept giving me links to files that wouldn't open with a click. After enough corrections, a check now reads each reply before it reaches me and sends it back if a link is the wrong kind. In Claude Code these are called hooks, and Anthropic's documentation recommends them for anything that has to happen every time.
+1. **A check that refuses.** A small script that runs outside the AI and blocks the action. My AI kept giving me links to files that wouldn't open with a click. After enough corrections, a check now reads each reply before it reaches me and sends it back if a link is the wrong kind. In Claude Code these are called hooks, and the app's documentation recommends them for anything that has to happen every time.
 2. **A line the AI has to write every time.** For reply length, the last line of every reply now carries the actual word count, counted rather than estimated. The same measuring script, run again at the end of September on the latest two weeks, found 47% of replies over the limit, down from 65%, and by late November it was 36%. That's an improvement and still far from fixed, and newer models arrived in between, so I can't credit the counter with the whole drop. What changed for certain is that I see the number on every reply instead of once a month. You can do this one in an ordinary chat window.
 3. **A checklist where ✅ means done.** For a process with several steps, the AI marks each one ✅ or ⬜, and ✅ means done and checked, never just attempted. A false ✅ is worse than no list.
 
