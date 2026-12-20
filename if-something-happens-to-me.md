@@ -2,9 +2,9 @@
 
 ## A playbook your AI follows to walk your family through everything, one step at a time
 
-**Version 1.1 · Last updated December 5, 2026**
+**Version 1.2 · Last updated December 20, 2026**
 
-*By George Kao. Written with Claude.*
+*By George Kao. Written with my personal AI assistant.*
 
 Corrections and suggestions welcome — [open an issue](https://github.com/geokao/resources/issues/new) and I'll read every one. You don't need to be technical to file one; it's just a comment box.
 
@@ -198,7 +198,7 @@ Start with the first hour. Write down what your family member would need to hear
 1. **The model.** My own family playbook runs to 20 sections, and this guide follows most of its method.
 2. **Quarterly drills.** A fresh AI playing my wife walks through it every quarter. The first drill found eleven places that had fallen out of date.
 3. **What others found.** Two outside AIs researched current legacy and emergency-access features and what real families went through: GPT, with 75 sources across three topics, and Grok, reading posts on X.
-4. **Writing.** Claude drafted the guide from that research and from my playbook's method.
+4. **Writing.** My AI drafted the guide from that research and from my playbook's method.
 5. **A cold run.** An outside AI then ran this guide cold for an imaginary business before it was published.
 
 ---
