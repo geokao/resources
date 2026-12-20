@@ -4,13 +4,15 @@
 
 *Free, practical resources for getting real work done with AI — written for people who don't think of themselves as technical.*
 
-**Version 2.13 · Last updated 2026-12-16 17:22 CST**
+**Version 2.14 · Last updated 2026-12-20 08:22 CST**
+
+<!-- v2.14 (2026-12-20): wording pass across every guide: "my AI" or "my main AI" where a product was named. Three guides retitled (How I Work with AI; Is Your AI's 5-Hour Limit Maxing Out Quickly?; Is Your Google Drive Filling Up with Copies of Your AI Projects?), and their cards follow. Blurbs reworded only where they named the product. No reading time moved. -->
 
 <!-- v2.13 (2026-12-16): the two Bitcoin guides (cycle forecaster, Bitcoin vs other assets) moved to their own repo, github.com/geokao/bitcoin; their cards left 🧪 Projects to try, replaced by a one-line pointer. The old addresses hold a short moved note. -->
 <!-- v2.12 (2026-12-15): out-of-band refresh, 6 guides updated (several sessions, browser, morning check-in, inbox, two AIs, seven AIs); no reading time moved by 2+ minutes. -->
 <!-- v2.11 (2026-12-14): Added Bitcoin vs Other Assets: A Free Calculator Your AI Can Rebuild (🧪 Projects to try, after the forecaster; card id btc-vs-assets). Reading time 9 min (2,432 words ÷ 264; the prompt is 52% of that). -->
 <!-- v2.10 (2026-12-12): Bitcoin forecaster → v1.14 (rerun on December 11 data). Its blurb's backtest sentence now says 7 and 10 years every time, 3 and 5 years all but one start each (one miss each in December 2026); reading time 26 → 32 min (8,357 body words ÷ 264, HTML comments excluded), prompt share re-measured (38%). -->
-<!-- v2.9 (2026-12-05): audit pass, 15 guides corrected. Browser guide: Claude now tries browser work itself before handing it on (11.12 rewritten), retired jobs marked. Two-AI guide: the second AI is a specialist now, not overflow; broken anchor fixed. Limit guide: measurement 1 now counts each request once; headline re-measured (267M/5.05M, was 410M/11.3M). Small factual fixes in the scout, self-heals, self-improving, what-i-hand, bitcoin, laptop-wake, when-done, remove-ai-isms, How I Work, seven-AIs, inbox and if-something guides. Browser blurb drops its rule count; morning check-in reading time 11 → 13. -->
+<!-- v2.9 (2026-12-05): audit pass, 15 guides corrected. Browser guide: my AI now tries browser work itself before handing it on (11.12 rewritten), retired jobs marked. Two-AI guide: the second AI is a specialist now, not overflow; broken anchor fixed. Limit guide: measurement 1 now counts each request once; headline re-measured (267M/5.05M, was 410M/11.3M). Small factual fixes in the scout, self-heals, self-improving, what-i-hand, bitcoin, laptop-wake, when-done, remove-ai-isms, How I Work, seven-AIs, inbox and if-something guides. Browser blurb drops its rule count; morning check-in reading time 11 → 13. -->
 
 <!-- v2.8 (2026-12-04): debriefs guide renamed "How My AI Self-Heals" (George's pick; v1.7, title only, URL unchanged); its card rebuilt; link text updated in self-improving and what-i-hand. -->
 
@@ -19,7 +21,7 @@
 <!-- v2.7 (2026-12-03): monthly refresh — How I Work v1.17, remove-ai-isms v1.13, Weekly AI Scout v1.2 (corrections only; blurbs and reading times unchanged). -->
 <!-- v2.7 (2026-12-02): debriefs v1.6 — measured whether asking for a retro is worth it (half the time it changes the instructions, vs a third for closes that don't ask), and a second hook for the 39% that were answered from memory. Blurb rewritten; reading time unchanged. -->
 <!-- v2.6 (2026-11-28): Added a new group, 🛡️ Look after your business, with three guides: If Something Happens to Me, A Copy of Your Business That Can Leave the Platform, and The Replies and Promises You Owe. -->
-<!-- v2.5 (2026-11-24): How I Work with Claude v1.16 + self-improving v1.13: skills load from a synced folder, so the tune-up edits them live with a one-line undo. Blurbs and reading times unchanged. -->
+<!-- v2.5 (2026-11-24): How I Work with AI v1.16 + self-improving v1.13: skills load from a synced folder, so the tune-up edits them live with a one-line undo. Blurbs and reading times unchanged. -->
 <!-- v2.4 (2026-11-21): out-of-band refresh, 11 guides updated; reading times re-measured (How I Work 28→30, limit 14→16, debriefs 14→16); debriefs blurb no longer counts its buttons. -->
 <!-- v2.3: A dividing line above each group of guides, so each new group is easy to spot. -->
 <!-- v2.2: The how-to picture and every guide card now come in two sizes: smaller text on desktop (wide screens), the larger version on phones (<picture> with a min-width: 1012px source; images/readme-*-desk.png). -->
@@ -36,7 +38,7 @@
 <!-- v1.25: Added A Bitcoin Cycle Forecaster Your AI Can Build and Check (first resource with a cover image, images/). -->
 <!-- v1.23: Added A Morning Check-in for Your AI's Overnight Work; laptop-wake and self-improving guides → v1.10 (cross-links). -->
 <!-- v1.21: Added Running Several AI Sessions at Once Without Them Overwriting Each Other. -->
-<!-- v1.20: Added Is Your Google Drive Filling Up with Copies of Your Claude Projects?; How I Work with Claude → v1.11. -->
+<!-- v1.20: Added Is Your Google Drive Filling Up with Copies of Your AI Projects?; How I Work with AI → v1.11. -->
 <!-- v1.19: Council guide v1.1 adds the ChatGPT Dot route. -->
 <!-- v1.18: Added Take Your AI Council to Your Phone. -->
 <!-- v1.16: Added An Inbox in Every Folder. -->
@@ -57,7 +59,7 @@ Start anywhere. Most people find one guide that fits their week and ignore the r
 <a href="#the-one-minute-move"><picture><source media="(min-width: 1012px)" srcset="https://github.com/geokao/resources/raw/main/images/readme-steps-desk.png"><img src="images/readme-steps.png" alt="How to use these, in about one minute: 1, pick a guide below. 2, copy its web address. 3, paste it into your AI. Your AI does the reading and the setup." width="100%"></picture></a>
 
 1. **Pick a guide below** and open it. Copy the web address from your browser's address bar.
-2. **Paste it into your AI** — Claude, ChatGPT, Gemini, any of them — along with this:
+2. **Paste it into your AI** — whichever one you use — along with this:
 
 > *Please read this document and take from it whatever applies to how you and I work together. Set up anything worth setting up, explain anything I need to decide, and tell me what changed. Thank you for taking care of the details.*
 
@@ -113,13 +115,13 @@ You've spent months teaching your AI how you think and what you're working on. T
 
 </details>
 
-<a href="how-i-work-with-claude.md"><picture><source media="(min-width: 1012px)" srcset="https://github.com/geokao/resources/raw/main/images/readme-tile-how-i-work-desk.png"><img src="images/readme-tile-how-i-work.png" alt="How I Work with Claude: the fullest one." width="100%"></picture></a>
+<a href="how-i-work-with-claude.md"><picture><source media="(min-width: 1012px)" srcset="https://github.com/geokao/resources/raw/main/images/readme-tile-how-i-work-desk.png"><img src="images/readme-tile-how-i-work.png" alt="How I Work with AI: the fullest one." width="100%"></picture></a>
 
-How I run a one-person business through Claude. If you hand over only one guide, make it this one.
+How I run a one-person business through AI. If you hand over only one guide, make it this one.
 
 <details><summary>More about this guide</summary>
 
-A field guide to running a whole solo business — and a good chunk of a life — through Claude, written from a non-coder's studio. The leverage turned out to sit in the system around the conversation: folders as the operating system, rules that carry their own *why*, self-improvement loops with a human gate, guardrails for the tasks that run while you're asleep, and the money math that makes heavy daily use affordable. About 30 minutes to read — or one minute to hand to your AI.
+A field guide to running a whole solo business — and a good chunk of a life — through AI, written from a non-coder's studio. The leverage turned out to sit in the system around the conversation: folders as the operating system, rules that carry their own *why*, self-improvement loops with a human gate, guardrails for the tasks that run while you're asleep, and the money math that makes heavy daily use affordable. About 30 minutes to read — or one minute to hand to your AI.
 
 🔗 Link to this guide: https://github.com/geokao/resources/blob/main/how-i-work-with-claude.md
 
@@ -159,7 +161,7 @@ One AI runs the project, and a second AI checks its work before it reports back.
 
 <details><summary>More about this guide</summary>
 
-I asked Claude to have GPT check a list of videos before deleting them, and GPT found that Claude's search had skipped two folders — Claude was one step from reporting "all clear" on a search it hadn't finished. That's the arrangement this describes: one AI stays in charge of the project and holds your files, the other gets a specific job and a brief it can finish without knowing your history, and the first one checks the answer before anything changes. Includes the four jobs that turned out to be worth handing over — among them asking the second AI about the first one's product, where it found ten errors — the six parts of a brief a stranger can actually finish, how to check a quotation without mistaking a curly apostrophe for a fabrication, and the case that keeps the whole idea honest: a confident recommendation from a frontier model that put unreadable text on its own button, which no second model caught and a ten-second contrast checker did. Needs two browser tabs and no setup; the copy-paste version is written out in full. About 11 minutes to read, or one minute to hand over.
+I asked my main AI to have GPT check a list of videos before deleting them, and GPT found that my main AI's search had skipped two folders — it was one step from reporting "all clear" on a search it hadn't finished. That's the arrangement this describes: one AI stays in charge of the project and holds your files, the other gets a specific job and a brief it can finish without knowing your history, and the first one checks the answer before anything changes. Includes the four jobs that turned out to be worth handing over — among them asking the second AI about the first one's product, where it found ten errors — the six parts of a brief a stranger can actually finish, how to check a quotation without mistaking a curly apostrophe for a fabrication, and the case that keeps the whole idea honest: a confident recommendation from a frontier model that put unreadable text on its own button, which no second model caught and a ten-second contrast checker did. Needs two browser tabs and no setup; the copy-paste version is written out in full. About 11 minutes to read, or one minute to hand over.
 
 🔗 Link to this guide: https://github.com/geokao/resources/blob/main/using-two-ais-together.md
 
@@ -227,7 +229,7 @@ Let your AI work in your own browser, and catch the failures that report themsel
 
 <details><summary>More about this guide</summary>
 
-Your AI can work in the browser you're already signed into, which is where the parts of a business with no API live — the admin page with no export button, the platform that will never build you an integration. This is what three months of that taught me, and most of it is about failures that report themselves as successes: a field that displays your text and then reverts it, a tab that swallows keystrokes while confirming it typed them, a page that says an upload didn't happen after it did. Plus what I never let it do, and why the people arguing against this whole practice aren't wrong. Updated September 2026 with a head-to-head: Claude and GPT-6 running the same five tasks in my Chrome, all four combinations scored, and the rules I took from what went wrong along the way. Also updated in August for a browser extension that changed under us — including one restriction I'd written down as permanent that had already been fixed without my noticing, which is its own lesson about how these documents go stale. Updated November 2026: the jobs I'd retired by then are gone, and so is the advice to borrow a tab while your person is at the keyboard. Updated December 2026: Claude now tries every browser step itself before handing a job to the other agent, and two more retired jobs are marked. The second half is addressed to your AI rather than to you, so you can hand it straight over. About 53 minutes to read, or one minute to hand over.
+Your AI can work in the browser you're already signed into, which is where the parts of a business with no API live — the admin page with no export button, the platform that will never build you an integration. This is what three months of that taught me, and most of it is about failures that report themselves as successes: a field that displays your text and then reverts it, a tab that swallows keystrokes while confirming it typed them, a page that says an upload didn't happen after it did. Plus what I never let it do, and why the people arguing against this whole practice aren't wrong. Updated September 2026 with a head-to-head: my main AI and GPT-6 running the same five tasks in my Chrome, all four combinations scored, and the rules I took from what went wrong along the way. Also updated in August for a browser extension that changed under us — including one restriction I'd written down as permanent that had already been fixed without my noticing, which is its own lesson about how these documents go stale. Updated November 2026: the jobs I'd retired by then are gone, and so is the advice to borrow a tab while your person is at the keyboard. Updated December 2026: my main AI now tries every browser step itself before handing a job to the other agent, and two more retired jobs are marked. The second half is addressed to your AI rather than to you, so you can hand it straight over. About 53 minutes to read, or one minute to hand over.
 
 🔗 Link to this guide: https://github.com/geokao/resources/blob/main/your-ai-in-your-browser.md
 
@@ -251,7 +253,7 @@ Overnight tasks can fail without telling you. A short morning check shows which 
 
 <details><summary>More about this guide</summary>
 
-If your AI runs tasks while you sleep, some of them will fail without telling you. A task that found nothing and a task that never started can look exactly alike. This sets up one more scheduled task that runs before you wake, checks that each overnight task left behind what it should have, and leaves you a short note with only what needs you. Includes the one-file ledger that makes a silent failure visible, the rules that keep the note short, and, for the Claude desktop app, a link that hands your reply to a fresh session so the follow-up happens where you normally work. About 13 minutes to read, or one minute to hand over.
+If your AI runs tasks while you sleep, some of them will fail without telling you. A task that found nothing and a task that never started can look exactly alike. This sets up one more scheduled task that runs before you wake, checks that each overnight task left behind what it should have, and leaves you a short note with only what needs you. Includes the one-file ledger that makes a silent failure visible, the rules that keep the note short, and, where your app supports it, a link that hands your reply to a fresh session so the follow-up happens where you normally work. About 13 minutes to read, or one minute to hand over.
 
 🔗 Link to this guide: https://github.com/geokao/resources/blob/main/ai-morning-check-in.md
 
@@ -263,7 +265,7 @@ Stop parallel sessions from overwriting each other, without typing the same remi
 
 <details><summary>More about this guide</summary>
 
-I usually have several AI sessions open, and I kept typing the same reminder into each one: another session may be working on this, so don't overwrite its work. Then we counted. In one week, 81 of my files were edited by more than one session. This gives you a standing rule any AI can follow, plus a small guard for Claude Code that stops an edit once when another session recently changed the same file, and tells your AI which session it was and whether it's still working. It also covers what the guard can't see, and four habits for the times two sessions need one file on purpose. About 6 minutes to read, or one minute to hand over.
+I usually have several AI sessions open, and I kept typing the same reminder into each one: another session may be working on this, so don't overwrite its work. Then we counted. In one week, 81 of my files were edited by more than one session. This gives you a standing rule any AI can follow, plus a small guard, for apps that allow one, that stops an edit once when another session recently changed the same file, and tells your AI which session it was and whether it's still working. It also covers what the guard can't see, and four habits for the times two sessions need one file on purpose. About 6 minutes to read, or one minute to hand over.
 
 🔗 Link to this guide: https://github.com/geokao/resources/blob/main/several-ai-sessions-at-once.md
 
@@ -275,7 +277,7 @@ Use the AI advisors on your laptop from the ChatGPT app on your phone, with both
 
 <details><summary>More about this guide</summary>
 
-I keep councils of AI advisors in files that Claude looks after on my laptop, and I wanted to use them from the ChatGPT app on my phone without the two apps losing track of each other. This is the bridge Claude built for me: one file per council that ChatGPT reads, a `save` command that writes a one-line record of each session to a shared Google Doc, and Claude folding those records back into the permanent notes. Includes what four weeks of use taught me (getting started was the friction, and I typed far more than I talked), the simpler route I moved to the same day (a ChatGPT Dot that reads the council files and writes the records itself, with the rules inside each file), two traps that fail without telling you, three setup checks that can each fail visibly, and the builder script for your AI to adapt. About 14 minutes to read, or one minute to hand over.
+I keep councils of AI advisors in files that my main AI looks after on my laptop, and I wanted to use them from the ChatGPT app on my phone without the two apps losing track of each other. This is the bridge my main AI built for me: one file per council that ChatGPT reads, a `save` command that writes a one-line record of each session to a shared Google Doc, and my main AI folding those records back into the permanent notes. Includes what four weeks of use taught me (getting started was the friction, and I typed far more than I talked), the simpler route I moved to the same day (a ChatGPT Dot that reads the council files and writes the records itself, with the rules inside each file), two traps that fail without telling you, three setup checks that can each fail visibly, and the builder script for your AI to adapt. About 14 minutes to read, or one minute to hand over.
 
 🔗 Link to this guide: https://github.com/geokao/resources/blob/main/take-your-ai-council-to-your-phone.md
 
@@ -285,13 +287,13 @@ I keep councils of AI advisors in files that Claude looks after on my laptop, an
 
 ### 🧰 Keep it running smoothly
 
-<a href="claude-limit-maxing-out.md"><picture><source media="(min-width: 1012px)" srcset="https://github.com/geokao/resources/raw/main/images/readme-tile-limit-desk.png"><img src="images/readme-tile-limit.png" alt="Is your Claude 5-hour limit maxing out quickly?: when the meter hits 100%." width="100%"></picture></a>
+<a href="claude-limit-maxing-out.md"><picture><source media="(min-width: 1012px)" srcset="https://github.com/geokao/resources/raw/main/images/readme-tile-limit-desk.png"><img src="images/readme-tile-limit.png" alt="Is your AI's 5-hour limit maxing out quickly?: when the meter hits 100%." width="100%"></picture></a>
 
-Claude Code keeps a record of every request on your own disk, so you can see what used up your limit.
+Your AI app keeps a record of every request on your own disk, so you can see what used up your limit.
 
 <details><summary>More about this guide</summary>
 
-Some days the usage meter hits 100% and you can't account for it — you weren't doing anything unusual, and there's no arguing with a number you can't check. But Claude Code keeps a record of every request on your own disk, so you can check it. Five measurements: whether a heavy day was genuinely heavy, whether your prompt cache has stopped working, and how much of your allowance goes on re-reading your own instructions file before you've typed a word. Includes the control step that turns a complaint into evidence, the two causes of a spike you can't account for — an idle gap, and a model switch made to save money that doesn't — how to tell whether starting a fresh session saves anything (on a warm cache it usually doesn't), the two things your local numbers can't see, and what support can and can't do. Claude Code only, desktop app or CLI. About 16 minutes to read, or one minute to hand over.
+Some days the usage meter hits 100% and you can't account for it — you weren't doing anything unusual, and there's no arguing with a number you can't check. But your AI app keeps a record of every request on your own disk, so you can check it. Five measurements: whether a heavy day was genuinely heavy, whether your prompt cache has stopped working, and how much of your allowance goes on re-reading your own instructions file before you've typed a word. Includes the control step that turns a complaint into evidence, the two causes of a spike you can't account for — an idle gap, and a model switch made to save money that doesn't — how to tell whether starting a fresh session saves anything (on a warm cache it usually doesn't), the two things your local numbers can't see, and what support can and can't do. Works with one app only, desktop or command line; the guide names it. About 16 minutes to read, or one minute to hand over.
 
 🔗 Link to this guide: https://github.com/geokao/resources/blob/main/claude-limit-maxing-out.md
 
@@ -309,13 +311,13 @@ Most AI plans give you a weekly allowance, and the meter only gets your attentio
 
 </details>
 
-<a href="claude-copies-in-your-drive.md"><picture><source media="(min-width: 1012px)" srcset="https://github.com/geokao/resources/raw/main/images/readme-tile-drive-copies-desk.png"><img src="images/readme-tile-drive-copies.png" alt="Is your Google Drive filling up with copies of your Claude projects?: if you use the code tab." width="100%"></picture></a>
+<a href="claude-copies-in-your-drive.md"><picture><source media="(min-width: 1012px)" srcset="https://github.com/geokao/resources/raw/main/images/readme-tile-drive-copies-desk.png"><img src="images/readme-tile-drive-copies.png" alt="Is your Google Drive filling up with copies of your AI projects?: if you use the code tab." width="100%"></picture></a>
 
-Claude's Code tab makes a copy of your project for every session, and Drive syncs every copy. The fix moves them out of Drive.
+Some AI apps make a copy of your project for every session, and Drive syncs every copy. The fix moves them out of Drive.
 
 <details><summary>More about this guide</summary>
 
-I searched Drive for one planning document and found four files with the same name. Claude's Code tab gives each work session its own copy of the project folder, and by default those copies live inside the folder, so Drive syncs every one of them. Mine had piled up past 60 copies and 8 GB. This covers the one setting that sends new copies somewhere else, and a cleanup your AI runs to clear the old ones without losing a copy that still holds unsaved work. For the Claude desktop app with projects in Google Drive, Dropbox, iCloud or OneDrive. About 5 minutes to read, or one minute to hand over.
+I searched Drive for one planning document and found four files with the same name. My AI app gives each work session its own copy of the project folder, and by default those copies live inside the folder, so Drive syncs every one of them. Mine had piled up past 60 copies and 8 GB. This covers the one setting that sends new copies somewhere else, and a cleanup your AI runs to clear the old ones without losing a copy that still holds unsaved work. For a desktop AI app with projects in Google Drive, Dropbox, iCloud or OneDrive. About 5 minutes to read, or one minute to hand over.
 
 🔗 Link to this guide: https://github.com/geokao/resources/blob/main/claude-copies-in-your-drive.md
 
