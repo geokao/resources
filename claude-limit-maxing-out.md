@@ -2,6 +2,8 @@
 
 **Version 1.10 · Last updated December 20, 2026**
 
+<!-- v1.10 (2026-12-20): this page now says "AI" instead of one product's name, because I've always used multiple LLMs to create these resources. Until December 2026 the majority of the work was done by Claude, but that is now changing. -->
+
 Some days the meter hits 100% and you genuinely can't account for the spike. You weren't running anything unusual. You may even have switched to a cheaper model. And there's no way to argue with a number you can't check.
 
 You can check the number yourself. The app keeps a complete record of every request it made on your own disk, and a handful of measurements will tell you whether a heavy day was actually heavy — or whether something else is going on. I ran these on myself on August 24, 2026, after my 5-hour window hit 100% during an ordinary morning, and the answer surprised me: it was the lightest day I'd had in two weeks.
