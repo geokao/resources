@@ -1,7 +1,8 @@
 # How to Make Your Laptop Wake Up for Your AI's Scheduled Tasks
 
-**Version 1.15 · Last updated December 20, 2026**
+**Version 1.16 · Last updated December 20, 2026**
 
+<!-- v1.16 (2026-12-20): plain wording in place of the names of AI models, their maker and its products. -->
 <!-- v1.15 (2026-12-20): this page now says "AI" instead of one product's name, because I've always used multiple LLMs to create these resources. Until December 2026 the majority of the work was done by Claude, but that is now changing. -->
 
 *By George Kao. Written with my personal AI assistant, from about six months of running overnight AI tasks on a laptop that sleeps.*
@@ -14,7 +15,7 @@ You set up a recurring task in your AI desktop app — "every night at 3am, do X
 
 Most AI desktop apps cannot wake your machine. They can sometimes *keep* it awake once a task has started, but getting the machine up from sleep is an operating-system job. So you have to hand the OS that job yourself. It takes about ten minutes and then it's permanent.
 
-**First, check whether you need this at all.** Cowork now runs scheduled tasks remotely, so they keep their schedule even when your computer is asleep or the app is closed ([Anthropic's help page](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)). Those cloud tasks work with your connectors and the files saved to your account. If your scheduled tasks run on your own computer instead (mine do, because they work with files and a browser on my laptop), everything below still applies.
+**First, check whether you need this at all.** If you use Cowork, it now runs scheduled tasks remotely, so they keep their schedule even when your computer is asleep or the app is closed ([the vendor's help page](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)). Those cloud tasks work with your connectors and the files saved to your account. If your scheduled tasks run on your own computer instead (mine do, because they work with files and a browser on my laptop), everything below still applies.
 
 ---
 
