@@ -1,17 +1,17 @@
 # Take Your AI Council to Your Phone
 
-## Claude keeps the records. ChatGPT holds the session. A shared Google Doc carries what happened back.
+## My main AI keeps the records. ChatGPT holds the session. A shared Google Doc carries what happened back.
 
-**Version 1.3 · Last updated November 21, 2026**
+**Version 1.4 · Last updated December 20, 2026**
 
-*By George Kao. Written with Claude.*
+*By George Kao. Written with my personal AI assistant.*
 
 Corrections and suggestions welcome. [Open an issue](https://github.com/geokao/resources/issues/new) and I'll read your comment. You don't need to be technical to file one; it's a comment box.
 
 ## How to use this (one minute, no technical skill needed)
 
 1. Copy this page's web address, or download the file.
-2. Paste it into the AI that keeps your files (for me that's Claude, working in a folder on my laptop), along with this:
+2. Paste it into the AI that keeps your files (for me that's my main AI, working in a folder on my laptop), along with this:
 
 > *Please read this and set up the phone half of my AI council. Use the advisors and session notes we already keep, or help me start a small set if we don't have one. Build the file the phone app will read, write the instructions I'll paste into it, and walk me through the setup checks one at a time. Tell me what information would go to which company before you include any. Thank you for handling the technical parts.*
 
@@ -23,18 +23,18 @@ The second half of this page is addressed to your AI. Reading it yourself is opt
 
 ## Why this exists
 
-I keep a few councils of AI advisors: one for business decisions, one for my inner life, one for politics and philosophy. Each advisor is a written prompt with its own way of thinking, such as a skeptic, a long-view strategist, or a friend who asks what I'd tell someone I love. When I bring a question I'm facing, three of them speak and disagree, and I come away with a clearer choice. Claude keeps the system in plain text files on my laptop: the library of advisor prompts, and a short record of every session, who was seated, and what helped.
+I keep a few councils of AI advisors: one for business decisions, one for my inner life, one for politics and philosophy. Each advisor is a written prompt with its own way of thinking, such as a skeptic, a long-view strategist, or a friend who asks what I'd tell someone I love. When I bring a question I'm facing, three of them speak and disagree, and I come away with a clearer choice. My main AI keeps the system in plain text files on my laptop: the library of advisor prompts, and a short record of every session, who was seated, and what helped.
 
-That works when I'm at the laptop. Many of my questions show up when I'm away from my desk, and the ChatGPT app is already on my phone. But ChatGPT can't see my laptop files, and Claude can't see my ChatGPT chats. Without a bridge, a session on my phone teaches the council nothing, and the next session on the laptop starts as if it never happened.
+That works when I'm at the laptop. Many of my questions show up when I'm away from my desk, and the ChatGPT app is already on my phone. But ChatGPT can't see my laptop files, and my main AI can't see my ChatGPT chats. Without a bridge, a session on my phone teaches the council nothing, and the next session on the laptop starts as if it never happened.
 
-So I had Claude build a bridge between the two apps. I've used it for four weeks. Keeping the records in sync, which I expected to be the hard work, has been easy. What slowed me down was getting started.
+So I had my main AI build a bridge between the two apps. I've used it for four weeks. Keeping the records in sync, which I expected to be the hard work, has been easy. What slowed me down was getting started.
 
 ## How it works
 
-1. **Claude builds one file per council.** It holds the council's current state, a little about me, and every advisor's full prompt. Claude rebuilds it after every change, writing over the same file in Google Drive so its link never changes.
+1. **My main AI builds one file per council.** It holds the council's current state, a little about me, and every advisor's full prompt. My main AI rebuilds it after every change, writing over the same file in Google Drive so its link never changes.
 2. **ChatGPT reads that file.** The rules for running the council sit at the top of the file, so there's nothing else to paste. I started with one ChatGPT Project per council and now use a ChatGPT Dot; more on both below.
 3. **When I say `save`, ChatGPT writes a short record of the session at the bottom of a Google Doc.** The record is one line: the date, what I was facing, who was seated, who helped, and what I took away, plus the full text of any new advisor it created.
-4. **The next time I open my council folder on the laptop, Claude reads that Doc and folds each new record into the permanent files.** Then it rebuilds the phone file, so the next phone session knows what happened in the last one.
+4. **The next time I open my council folder on the laptop, my main AI reads that Doc and folds each new record into the permanent files.** Then it rebuilds the phone file, so the next phone session knows what happened in the last one.
 
 Nothing has to stay in sync except one Google Doc and one file per council, and the records in both directions are short enough to check by eye.
 
@@ -48,7 +48,7 @@ I set this up on September 20, 2026, with three ChatGPT Projects and 57 advisors
 
 **The summary helped more than any one advisor.** My council notes track which advisors helped, so over time I can see who earns a permanent seat. The two most recent phone sessions came back with "helped: none," and the notes say why: what helped was the council's combined summary, and nobody credited a single voice. That's fair, and useful to know. But if you want to learn which advisors to keep, decide which voice helped before you type `save`, and say so.
 
-**The cleanup step never happened, and nothing broke.** I gave ChatGPT permission to delete old records from the Doc once Claude had folded them in. It never did; all four records are still there. That caused no problems, because each phone file carries a date that says how far Claude has already folded, and both AIs ignore anything older. If the Doc gets long, clearing it by hand is safe.
+**The cleanup step never happened, and nothing broke.** I gave ChatGPT permission to delete old records from the Doc once my main AI had folded them in. It never did; all four records are still there. That caused no problems, because each phone file carries a date that says how far my main AI has already folded, and both AIs ignore anything older. If the Doc gets long, clearing it by hand is safe.
 
 **A late fold is fine, on paper.** Two sessions sat in the Doc for a day or two before I next opened the council folder on my laptop. ChatGPT is told to read any unfolded records at the start of each chat, so a late fold shouldn't leave the next phone session in the dark. I haven't checked whether the next session used them.
 
@@ -58,15 +58,15 @@ I set this up on September 20, 2026, with three ChatGPT Projects and 57 advisors
 
 By the day I published this, I was no longer opening the ChatGPT Projects. I bring council questions to my Dot instead, ChatGPT's standing assistant. It keeps its own memory, can run on a schedule, and through ChatGPT's Google Drive connection it can read and edit files in my Drive. So it opens the council files and writes to the Inbox Doc itself, with no Project in between.
 
-The pasted instructions were now the problem: they lived inside the Projects, and the Dot never saw them. So Claude moved the rules for running a council to the top of each council file. Whatever opens the file gets the rules and the data together, and there's nothing separate to paste or keep in sync.
+The pasted instructions were now the problem: they lived inside the Projects, and the Dot never saw them. So my main AI moved the rules for running a council to the top of each council file. Whatever opens the file gets the rules and the data together, and there's nothing separate to paste or keep in sync.
 
-I tested it that afternoon on voice calls with the Dot. Claude put a fresh code word at the top of one council file, and the Dot read it back correctly. Then I opened my business council: the Dot read the current file and the Inbox, named the latest session correctly, saw nothing newer waiting, and asked one opening question. Earlier that day it had also written a test note into the Inbox during a voice call, and Claude read it back. That covers the opening and the way back. A full round ran through the Dot later that day, with three advisors and a synthesis. It never saved to the Inbox, though. The record reached Claude through a separate note the Dot leaves for it, and Claude folded it from there. So `save` on the Dot is the one step I haven't seen work. If you build this, test it in your first week, before you count on it.
+I tested it that afternoon on voice calls with the Dot. My main AI put a fresh code word at the top of one council file, and the Dot read it back correctly. Then I opened my business council: the Dot read the current file and the Inbox, named the latest session correctly, saw nothing newer waiting, and asked one opening question. Earlier that day it had also written a test note into the Inbox during a voice call, and my main AI read it back. That covers the opening and the way back. A full round ran through the Dot later that day, with three advisors and a synthesis. It never saved to the Inbox, though. The record reached my main AI through a separate note the Dot leaves for it, and my main AI folded it from there. So `save` on the Dot is the one step I haven't seen work. If you build this, test it in your first week, before you count on it.
 
 If your ChatGPT has Dots, start there. If it doesn't, a Project per council still works, and its instructions only need one line: follow the rules at the top of the source file.
 
 ## Two traps I hit while building
 
-**Your laptop can't read a Google Doc's text.** Google Drive syncs a Google Doc to your computer as a small shortcut file that holds a link, not the words. So Claude reads the Doc through its Google Drive connection instead. That connection can only read the Doc. A separate Google Docs connection can edit in place, but I've never needed it here, because Claude keeps a date in its own files marking how far it has folded, and the date does the job that deleting records would.
+**Your laptop can't read a Google Doc's text.** Google Drive syncs a Google Doc to your computer as a small shortcut file that holds a link, not the words. So my main AI reads the Doc through its Google Drive connection instead. That connection can only read the Doc. A separate Google Docs connection can edit in place, but I've never needed it here, because my main AI keeps a date in its own files marking how far it has folded, and the date does the job that deleting records would.
 
 **Never delete and recreate the phone file.** ChatGPT finds the file by its Drive link, whether a Project holds the link as a source or your Dot remembers the link. If the file is deleted and a new one is made, Drive gives the new file a new link, and ChatGPT keeps reading a file that no longer updates, without telling you. Your AI should always overwrite the same file.
 
@@ -272,13 +272,13 @@ WHEN I SAY `save`: append this to the end of the Inbox doc, changing nothing els
 ```
 ## PENDING — {name} — <date and time>
 Bootstrap generated_at: <generated_at from this file>
-STATE FOR CLAUDE
+STATE FOR MY MAIN AI
 <one line: date | what I was facing, in a few words | seated advisor ids | ids that helped | what landed>
 <full text of any new advisor you created>
-END STATE FOR CLAUDE
+END STATE FOR MY MAIN AI
 ```
 
-Confirm in one line. If the write fails, show me the same block so I can pass it to Claude myself.
+Confirm in one line. If the write fails, show me the same block so I can pass it to my main AI myself.
 """
 
 
@@ -293,7 +293,7 @@ for name, (h1, sf) in COUNCILS.items():
 
 ## Credits and license
 
-Written with Claude from my own council files and four weeks of session records, September 20 to October 18, 2026. The builder is a simplified version of the one Claude wrote for me. My own setup now matches it: the rules live inside each file and there's no `start` step.
+Written with my personal AI assistant from my own council files and four weeks of session records, September 20 to October 18, 2026. The builder is a simplified version of the one my main AI wrote for me. My own setup now matches it: the rules live inside each file and there's no `start` step.
 
 Released under [CC0](LICENSE), effectively public domain. Copy it, change it, republish it, teach from it, build it into your own tools. No permission needed and no credit required.
 
