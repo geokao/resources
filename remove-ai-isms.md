@@ -1,6 +1,6 @@
 # Remove AI-isms — an editing workflow for AI-assisted writing
 
-**Version 1.14 · Last updated December 5, 2026**
+**Version 1.16 · Last updated December 20, 2026**
 
 AI-assisted drafts share a recognizable set of tells — overused words, repeated sentence shapes, endings that sound profound and say nothing. Readers have learned them, and when they spot them, they stop reading.
 
@@ -9,11 +9,11 @@ This document is the editing workflow I run on my own AI-assisted drafts before 
 ## How to use it (one minute, no technical skill needed)
 
 1. Copy this page's web address (or download the file).
-2. Paste it into whatever AI you use — Claude, ChatGPT, Gemini, any of them — with something like:
+2. Paste it into whatever AI you use, with something like:
 
 > *Please read this document and keep it as our standing editing workflow. Whenever I ask you to "remove the AI-isms" from a draft, follow it. Thank you for the care you bring to this.*
 
-3. From then on, hand it any draft and say "remove the AI-isms." If you use Claude, you can also ask it to save this as a reusable skill so it's always available.
+3. From then on, hand it any draft and say "remove the AI-isms." If your AI supports saved skills, you can also ask it to save this as a reusable skill so it's always available.
 
 **Make it yours.** Two customizations are worth the minute they take:
 
@@ -155,7 +155,7 @@ Never use these words, phrases, or patterns in a rewrite:
 - **The atmospheric metonym standing in for the subject's real name.** "The room" for the retreat, "the page" for the blog post, "the table" for the meeting, "the work" for one specific project. One use can be fine — the tell is repetition, and it compounds fast: three "the room"s in a 230-word email whose subject is a program the reader is being asked to recognize. It reads as literary evasion, and in invitation or offer copy it costs comprehension — a skimming reader loses track of what is being described, and the real name never lands. Name the subject every time and accept the repetition of the true noun. Kin to the vague "thing" / "part" family, but distinct — those stand in for an idea that was never pinned down, this one displaces a proper noun that already exists. Literal use is fine ("the room was cold," "a room of forty people").
 - **Narrating the writer's own restraint.** "Not a countdown — just the natural line: …", "this isn't hype, it's …". The draft defends an offer, a deadline or a claim against a charge nobody made, and the defence is what makes it read as a pitch. A stated date or offer stands alone: "Doors close Friday." Delete the sentence explaining that it isn't manipulative rather than rewording it. It often wears the "It's not X" shape below, but the tell is the self-acquittal, so it can survive a rewrite that drops the "not."
 - **The writer naming themselves in the third person inside their own first-person voice.** "Maria's pricing course," "Maria recommends," dropped into a lesson, post or email that otherwise says "I." It happens when the AI pulls from a bio or catalogue written about the writer. In their voice it is "my course," "I recommend." Search the draft for the writer's name and read every hit; URLs, bylines, sign-offs and quotes of someone else naming them stay.
-- **Mannered prose: an idiom where a literal phrase exists.** A figure of speech standing in for a plain claim mid-sentence: "a dial worth turning" for "a parameter worth varying," "earns its keep" for "still matters." The phrase shows off the writer, brings connotations nobody chose, and makes the reader translate. When a literal phrase is available, use it. This differs from the scene-setter above: that one is an image built for mood; this one is a stock figure doing a plain word's job, and it turns up in otherwise sober prose. (Both example pairs come from the "Writing density" section of Anthropic's prompting guide for Claude.)
+- **Mannered prose: an idiom where a literal phrase exists.** A figure of speech standing in for a plain claim mid-sentence: "a dial worth turning" for "a parameter worth varying," "earns its keep" for "still matters." The phrase shows off the writer, brings connotations nobody chose, and makes the reader translate. When a literal phrase is available, use it. This differs from the scene-setter above: that one is an image built for mood; this one is a stock figure doing a plain word's job, and it turns up in otherwise sober prose. (Both example pairs come from the "Writing density" section of Anthropic's prompting guide.)
 - **"It's not X. It's Y." framing** — and every softer cousin. See the next section.
 
 ### The "It's not X, it's Y" problem
