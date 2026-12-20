@@ -2,19 +2,19 @@
 
 ## The custom instructions that make it honest instead — and a way to have your AI write yours
 
-**Version 1.2 · Last updated 2026-10-08 19:03 CST**
+**Version 1.3 · Last updated December 20, 2026**
 
 <!-- v1.2: Removed family and pet names from the biographical example. -->
 <!-- v1.1: Generalized the location in the biographical example. -->
 
-*By George Kao. Written with Claude.*
+*By George Kao. Written with my personal AI assistant.*
 
 Corrections and suggestions welcome — [open an issue](https://github.com/geokao/resources/issues/new) and I'll read it. You don't need to be technical to file one; it's a comment box.
 
 ## How to use this (one minute, no technical skill needed)
 
 1. Copy this page's web address, or download the file.
-2. Paste it into whatever AI you work with — Claude, ChatGPT, Gemini, Grok — along with something like:
+2. Paste it into whatever AI you work with, along with something like:
 
 > *Please read this. Then interview me, a few questions at a time, for the five parts it describes, draft my custom instructions from my answers, and tell me exactly where to paste them in each AI app I use. Thank you for taking the care to make these mine rather than a copy of the author's.*
 
@@ -71,7 +71,7 @@ Add one line at the end of both: *"If anything I say suggests these instructions
 As of September 2026:
 
 - **ChatGPT** — Settings → Personalization → Custom Instructions
-- **Claude** — Settings → General → Instructions for Claude
+- **Anthropic's app** — Settings → General → Instructions
 - **Gemini** — Saved info
 - **Grok** — Settings → Customize
 
@@ -135,7 +135,7 @@ For reference, so your human can see what a finished set looks like. Different p
 
 ## Credits and license
 
-Written with Claude, from the article above and from watching a dozen clients fight their AI's flattery one conversation at a time before they found the settings box.
+Written with my AI, from the article above and from watching a dozen clients fight their AI's flattery one conversation at a time before they found the settings box.
 
 Released under [CC0](LICENSE) — effectively public domain. Copy it, change it, republish it, teach from it, build it into your own tools. No permission needed and no credit required.
 
