@@ -1,6 +1,6 @@
 # Give Your AI a Way to Improve Itself
 
-**Version 1.15 · Last updated December 5, 2026**
+**Version 1.16 · Last updated December 20, 2026**
 
 *by George Kao*
 
@@ -22,7 +22,7 @@ Everyone's AI keeps some kind of instructions file. Mine is large, because I've 
 
 Four of my scheduled agents exist to improve the setup itself. They run on their own schedules, and the architecture is two doors plus two specialists.
 
-**The Monday door mostly proposes.** Overnight into Monday it reads my last week of session transcripts, Claude's release notes, and outside research on working-with-AI patterns, then writes findings to a folder. It tags each finding by what kind of decision it is: a fact that's checkably false (a dead file path, a stale time), a judgment call, or anything outward-facing.
+**The Monday door mostly proposes.** Overnight into Monday it reads my last week of session transcripts, the AI vendor's release notes, and outside research on working-with-AI patterns, then writes findings to a folder. It tags each finding by what kind of decision it is: a fact that's checkably false (a dead file path, a stale time), a judgment call, or anything outward-facing.
 
 Its last step may apply up to three small, mechanical fixes on its own, each written up with the exact command that undoes the change. I added that in late August, when I realized I'd rather it make as many improvements as it could without asking me. It can't add a new rule that way. And it can't act on anything it learned from a web page unless the vendor's own documentation says the same thing, because a web page is the easiest place for a stranger to plant an instruction.
 
@@ -118,7 +118,7 @@ Go count the characters in your instructions file. Then count how many of your h
 
 But notice that none of the first four rules is what protected me there. A deletion is reversible, it gets snapshotted, it lands in the review file. All of that would have been just as true if I'd said yes. What did the work was a separate bar written into the subtracting agent's own instructions: before cutting anything, read why that rule exists, quote the incident back, and say whether the condition that caused it has changed. Not being able to see the reason for a rule doesn't count, because these rules exist precisely when the reason isn't visible from the text.
 
-A few sections are also fenced off by name, permanently — the emergency instructions for my family, and the ones about how Claude and I treat each other. An efficiency pass proposes cutting those every time it looks at them, because their value isn't functional and an optimizer can't see it. They're listed by name rather than protected by a principle, because a principle is something an optimizer can argue with.
+A few sections are also fenced off by name, permanently — the emergency instructions for my family, and the ones about how my AI and I treat each other. An efficiency pass proposes cutting those every time it looks at them, because their value isn't functional and an optimizer can't see it. They're listed by name rather than protected by a principle, because a principle is something an optimizer can argue with.
 
 ### 5. Most of my agents can only propose
 
@@ -174,7 +174,7 @@ The phrase to be suspicious of, in your own setup, is "all of my agents do X." I
 
 **And a rule your AI did read still doesn't fire.** This one sits underneath the other three, and I only saw it after I went looking for what my mistakes had in common.
 
-Almost none of them were a missing rule. The rule was there, it was in context, Claude had read it — and it didn't fire, because the situation in front of it wasn't the situation the rule described.
+Almost none of them were a missing rule. The rule was there, it was in context, my AI had read it — and it didn't fire, because the situation in front of it wasn't the situation the rule described.
 
 Two of mine. I have a rule about keeping paragraphs short, and I'd scoped it to replies that diagnose a problem, because that's where I'd noticed the problem. It didn't fire on a reply that was relaying what several overnight agents had found — different kind of turn, same underlying shape, long paragraphs came back. And I had a gate scoped to one folder that didn't cover the same kind of edit made somewhere else, because I'd written down where I'd seen the problem instead of what the problem was.
 
@@ -204,7 +204,7 @@ An apology from an AI is a promise the next conversation won't remember. Unless 
 
 My own worst case was reply length. My rule about short replies was the most emphasized rule in my file, starred twice and labeled the first priority. When I measured two weeks of my sessions in August, 65% of replies ran over the limit.
 
-Stronger wording didn't help. Anthropic's own documentation says Claude treats an instructions file "as context, not enforced configuration," so it tries to follow the file and sometimes doesn't. And every line you add to make one rule stronger is another line competing with all the others.
+Stronger wording didn't help. Anthropic's own documentation says the model treats an instructions file "as context, not enforced configuration," so it tries to follow the file and sometimes doesn't. And every line you add to make one rule stronger is another line competing with all the others.
 
 So my setup now has a standing rule about rules: **once a rule has been corrected three times, it isn't allowed to be reworded more strongly. It gets mechanized or cut.** By then more emphasis won't help, because the rule is already outnumbered by everything else in the file. And when a mistake shows up for the first time, I start by asking which rule I already have should have caught the mistake, and why that rule missed.
 
@@ -216,9 +216,9 @@ Mechanizing means turning a rule the AI has to remember into a step it can't ski
 
 A forced line only helps if it could come out wrong. "Style guide: applied ✅" is a line the AI can write without applying anything, and it looks exactly like compliance. Ask for something you could check instead: quote the two style rules that mattered most in this draft and point to where each one shows up. When my agents verify something, they have to paste the check they ran and what it printed. "Verified" with nothing after it counts as not checked.
 
-A check that refuses can also stop running without telling you. If one of these scripts fails to start, after an edit, an update or a lost file permission, the action goes through as if the check weren't there. Collin Nerdahl wrote this failure up in [Andon](https://github.com/PrimeFoldTools/andon/blob/main/incidents/001-configured-is-not-running.md), his free quality system for AI-assisted work: a check can be listed in the settings and still not be running. So every night my setup starts each of my checks the way Claude Code starts them, gives each a harmless test action, and stays silent unless one fails. Before I relied on it, my AI planted a check built to crash, and the nightly run caught it. If you use hooks, you can hand your AI this:
+A check that refuses can also stop running without telling you. If one of these scripts fails to start, after an edit, an update or a lost file permission, the action goes through as if the check weren't there. Collin Nerdahl wrote this failure up in [Andon](https://github.com/PrimeFoldTools/andon/blob/main/incidents/001-configured-is-not-running.md), his free quality system for AI-assisted work: a check can be listed in the settings and still not be running. So every night my setup starts each of my checks the way the app starts them, gives each a harmless test action, and stays silent unless one fails. Before I relied on it, my AI planted a check built to crash, and the nightly run caught it. If you use hooks, you can hand your AI this:
 
-> *"Every night, start each hook in my settings exactly the way Claude Code starts it, with a harmless test input that can't trigger anything real (no sending, posting or deleting). Tell me if one crashes, fails to start, or blocks the harmless input. Also tell me if this nightly check itself didn't run. Before you set it up, show me that it catches a deliberately broken copy. Thank you for keeping an eye on these for me."*
+> *"Every night, start each hook in my settings exactly the way your AI app starts it, with a harmless test input that can't trigger anything real (no sending, posting or deleting). Tell me if one crashes, fails to start, or blocks the harmless input. Also tell me if this nightly check itself didn't run. Before you set it up, show me that it catches a deliberately broken copy. Thank you for keeping an eye on these for me."*
 
 The other option is cutting. If a rule isn't worth mechanizing, ask whether it's worth the attention it takes from every other rule.
 
