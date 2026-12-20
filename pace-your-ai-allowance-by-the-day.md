@@ -2,9 +2,9 @@
 
 ## One small sum each morning, so the weekly limit never catches you by surprise
 
-**Version 1.0 · Last updated November 11, 2026**
+**Version 1.1 · Last updated December 20, 2026**
 
-*By George Kao. Written with Claude.*
+*By George Kao. Written with my personal AI assistant.*
 
 Corrections and suggestions welcome — [open an issue](https://github.com/geokao/resources/issues/new) and I'll read every one. You don't need to be technical to file one; it's just a comment box.
 
