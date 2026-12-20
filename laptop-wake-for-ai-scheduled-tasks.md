@@ -2,6 +2,8 @@
 
 **Version 1.15 · Last updated December 20, 2026**
 
+<!-- v1.15 (2026-12-20): this page now says "AI" instead of one product's name, because I've always used multiple LLMs to create these resources. Until December 2026 the majority of the work was done by Claude, but that is now changing. -->
+
 *By George Kao. Written with my personal AI assistant, from about six months of running overnight AI tasks on a laptop that sleeps.*
 
 ---
