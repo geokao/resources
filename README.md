@@ -4,7 +4,9 @@
 
 *Free, practical resources for getting real work done with AI — written for people who don't think of themselves as technical.*
 
-**Version 2.15 · Last updated 2026-12-20 09:58 CST**
+**Version 2.16 · Last updated 2026-12-20 23:32 CST**
+
+<!-- v2.16 (2026-12-20): Updated the two guide summaries and reading times for the workshop example and independent reviews. -->
 
 <!-- v2.15 (2026-12-20): plain wording in place of the names of AI models, their maker and its products, across the guides and this page's notes. -->
 <!-- v2.14 (2026-12-20): wording pass across every guide: "my AI" or "my main AI" where a product was named. Three guides retitled (How I Work with AI; Is Your AI's 5-Hour Limit Maxing Out Quickly?; Is Your Google Drive Filling Up with Copies of Your AI Projects?), and their cards follow. Blurbs reworded only where they named the product. Why: I've always used multiple LLMs to create these resources. Until December 2026 the majority of the work was done by Claude, but that is now changing. No reading time moved. -->
@@ -106,11 +108,11 @@ Out of the box, every AI agrees with you. It calls the shaky plan brilliant and 
 
 <a href="own-your-ai-context.md"><picture><source media="(min-width: 1012px)" srcset="https://github.com/geokao/resources/raw/main/images/readme-tile-own-context-desk.png"><img src="images/readme-tile-own-context.png" alt="Own Your AI Context: for when you switch tools." width="100%"></picture></a>
 
-Keep what your AI knows about you in files you own, so switching tools costs nothing.
+Keep a project note you can take to another AI and bring back again.
 
 <details><summary>More about this guide</summary>
 
-You've spent months teaching your AI how you think and what you're working on. Then a better model arrives, and switching means leaving all of it behind. The way out is to keep your context in plain files in a folder you own, so changing AI tools costs you nothing — and so does coming back. Non-technical throughout, and written to be handed to your AI, which does most of the setup while you answer a few questions. About 15 minutes to read, or one minute to hand over.
+Suppose you promised workshop participants a private conversation. A month later, your AI drafts an invitation offering a replay. Try a short exercise to see whether a new AI can catch the mistake from your notes alone. Includes a handoff prompt and a journal template. About 10 minutes to read, or one minute to hand over.
 
 🔗 Link to this guide: https://github.com/geokao/resources/blob/main/own-your-ai-context.md
 
@@ -158,11 +160,11 @@ You hand an AI a job you can't easily re-do yourself — sweep these files, find
 
 <a href="using-two-ais-together.md"><picture><source media="(min-width: 1012px)" srcset="https://github.com/geokao/resources/raw/main/images/readme-tile-two-ais-desk.png"><img src="images/readme-tile-two-ais.png" alt="Using Two AIs Together: a second opinion, built in." width="100%"></picture></a>
 
-One AI runs the project, and a second AI checks its work before it reports back.
+When should you show a second AI the first one's work?
 
 <details><summary>More about this guide</summary>
 
-I asked my main AI to have GPT check a list of videos before deleting them, and GPT found that my main AI's search had skipped two folders — it was one step from reporting "all clear" on a search it hadn't finished. That's the arrangement this describes: one AI stays in charge of the project and holds your files, the other gets a specific job and a brief it can finish without knowing your history, and the first one checks the answer before anything changes. Includes the four jobs that turned out to be worth handing over — among them asking the second AI about the first one's product, where it found ten errors — the six parts of a brief a stranger can actually finish, how to check a quotation without mistaking a curly apostrophe for a fabrication, and the case that keeps the whole idea honest: a confident recommendation from a frontier model that put unreadable text on its own button, which no second model caught and a ten-second contrast checker did. Needs two browser tabs and no setup; the copy-paste version is written out in full. About 11 minutes to read, or one minute to hand over.
+A second AI found two folders my usual AI had missed before a batch of videos was due for deletion. For a check like that, the reviewer needs the draft and a way to verify what the search covered. For an open decision, I want the second opinion before I show it the first. Includes copy-and-paste prompts for both jobs and ways to settle disagreements. About 12 minutes to read, or one minute to hand over.
 
 🔗 Link to this guide: https://github.com/geokao/resources/blob/main/using-two-ais-together.md
 
