@@ -4,7 +4,9 @@
 
 *Free, practical resources for getting real work done with AI — written for people who don't think of themselves as technical.*
 
-**Version 2.16 · Last updated 2026-12-20 23:32 CST**
+**Version 2.17 · Last updated 2026-12-23 12:57 CST**
+
+<!-- v2.17 (2026-12-23): Added A Pending Dashboard Your AI Keeps Current (🌿 An AI that gets better over time, after An Inbox in Every Folder; card id pending-dashboard). Reading time 8 min (2,059 body words ÷ 264). -->
 
 <!-- v2.16 (2026-12-20): Updated the two guide summaries and reading times for the workshop example and independent reviews. -->
 
@@ -219,6 +221,18 @@ My AI files each stray idea in the project it belongs to, and lists everything o
 I start more things than I finish, and the ideas I had mid-task used to vanish into chats I never reopened. Now my AI files each one in a small `inbox.md` note inside the project it belongs to, and builds one combined list of everything open whenever I ask. Every couple of days I ask it for the five most urgent and important items and the five most fun, answer each with "done," "yes, next," "skip" or "not now," and it learns what I care about from those answers. Includes how to set this up whether your AI works in folders, in an app's Projects, or in one long document, an optional third list a member's AI suggested (what deepens your inner life versus what only serves outreach), and a paste-ready setup prompt for any AI. About 7 minutes to read, or one minute to hand over.
 
 🔗 Link to this guide: https://github.com/geokao/resources/blob/main/an-inbox-in-every-folder.md
+
+</details>
+
+<a href="pending-dashboard.md"><picture><source media="(min-width: 1012px)" srcset="https://github.com/geokao/resources/raw/main/images/readme-tile-pending-dashboard-desk.png"><img src="images/readme-tile-pending-dashboard.png" alt="A Pending Dashboard Your AI Keeps Current: everything open, in one place." width="100%"></picture></a>
+
+One page of everything still open, laid out for your phone, with overdue priorities first and a refresh every morning.
+
+<details><summary>More about this guide</summary>
+
+Open items used to end up scattered across my chats with different AI assistants, and one morning my dashboard still said "tomorrow" beside a date that had become today. Now one page lists every open project, decision and follow-up, with overdue items first, then what's due today, then tomorrow. The date labels follow today's date on their own. My AI updates the page whenever a project starts or finishes, and a morning routine refreshes it every day and writes a plain-English copy into my shared notes folder, so my other AI assistants read the same snapshot. The page is laid out for a phone first: a small top, 3 items at first with a "Load more" button, and full-width cards whose long notes open with a tap. Includes a paste-ready setup prompt for any AI. About 8 minutes to read, or one minute to hand over.
+
+🔗 Link to this guide: https://github.com/geokao/resources/blob/main/pending-dashboard.md
 
 </details>
 
