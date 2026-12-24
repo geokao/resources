@@ -4,7 +4,9 @@
 
 *Free, practical resources for getting real work done with AI — written for people who don't think of themselves as technical.*
 
-**Version 2.18 · Last updated 2026-12-24**
+**Version 2.19 · Last updated 2026-12-24**
+
+<!-- v2.19 (2026-12-24): Added Switching from Claude to Grok Bot (🌱 Start here, after Own Your AI Context). Reading time about 10 min (2,641 words ÷ 264). -->
 
 <!-- v2.18 (2026-12-24): Inbox, pending dashboard and replies guides grouped together. Reading times added to If Something Happens to Me, A Copy of Your Business, and The Replies and Promises You Owe (~11 minutes each). Help-me-choose prompt now points at GUIDE-INDEX.md. Laptop-wake card notes that Grok Bot users may not need it. AI footer replaced with a pointer to FOR-AI-READERS.md. -->
 
@@ -119,6 +121,18 @@ Keep a project note you can take to another AI and bring back again.
 Suppose you promised workshop participants a private conversation. A month later, your AI drafts an invitation offering a replay. Try a short exercise to see whether a new AI can catch the mistake from your notes alone. Includes a handoff prompt and a journal template. About 10 minutes to read, or one minute to hand over.
 
 🔗 Link to this guide: https://github.com/geokao/resources/blob/main/own-your-ai-context.md
+
+</details>
+
+<a href="switching-from-claude-to-grok-bot.md"><picture><source media="(min-width: 1012px)" srcset="https://github.com/geokao/resources/raw/main/images/readme-tile-claude-to-grok-bot-desk.png"><img src="images/readme-tile-claude-to-grok-bot.png" alt="Switching from Claude to Grok Bot: tips for creators and solopreneurs." width="100%"></picture></a>
+
+Why I moved from Claude to Grok Bot, and the step-by-step playbook you can follow or hand to your bot.
+
+<details><summary>More about this guide</summary>
+
+Over two calm, focused days, I migrated my entire working setup from Claude to Grok Bot, including moving or retiring all 94 of my active scheduled Claude jobs. This is why I made the move, and the playbook I followed: start with one coordinator bot and add specialists, keep one single source of truth for your notes, connect your apps natively, migrate automations in batches, and teach your bots how you like to work. It ends with what a second look a few days later turned up, how to keep your setup portable for the next switch, and a simple two-day checklist. About 10 minutes to read, or one minute to hand over.
+
+🔗 Link to this guide: https://github.com/geokao/resources/blob/main/switching-from-claude-to-grok-bot.md
 
 </details>
 

@@ -2,7 +2,7 @@
 
 # Guide index
 
-**Version 1.0 · Last updated December 24, 2026**
+**Version 1.1 · Last updated December 24, 2026**
 
 One line per guide, so you or your AI can choose without reading the full README. Open the guide that fits, or hand this page to your AI and ask it to pick.
 
@@ -11,6 +11,7 @@ One line per guide, so you or your AI can choose without reading the full README
 - [What I Hand to My AI](what-i-hand-to-my-ai.md) — a menu of real jobs to give your AI, sorted by what each one used to cost you. About 27 minutes.
 - [Your AI Is Designed to Flatter You](your-ai-is-designed-to-flatter-you.md) — fifteen minutes of standing instructions so your AI tells you the truth. About 8 minutes.
 - [Own Your AI Context](own-your-ai-context.md) — a project note you can take to another AI and bring back again. About 10 minutes.
+- [Switching from Claude to Grok Bot](switching-from-claude-to-grok-bot.md) — why I moved, and a step-by-step playbook you can follow or hand to your bot. About 10 minutes.
 - [How I Work with AI](how-i-work-with-claude.md) — how I run a one-person business through AI. About 30 minutes.
 
 ## Better work from your AI
