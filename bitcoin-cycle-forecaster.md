@@ -1,3 +1,5 @@
+[← All guides](README.md)
+
 # A Bitcoin Cycle Forecaster Your AI Can Build and Check
 
 **Version: moved to github.com/geokao/bitcoin · December 16, 2026**
