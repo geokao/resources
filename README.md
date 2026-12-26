@@ -4,7 +4,9 @@
 
 *Free, practical resources for getting real work done with AI — written for people who don't think of themselves as technical.*
 
-**Version 2.19 · Last updated 2026-12-24**
+**Version 2.20 · Last updated 2026-12-26**
+
+<!-- v2.20 (2026-12-26): Added A Summary Doc Format for Your AI's Context (🌱 Start here, after Own Your AI Context; text link, no tile image yet). Reading time about 8 min (1,993 words ÷ 264). -->
 
 <!-- v2.19 (2026-12-24): Added Switching from Claude to Grok Bot (🌱 Start here, after Own Your AI Context). Reading time about 10 min (2,641 words ÷ 264). -->
 
@@ -121,6 +123,18 @@ Keep a project note you can take to another AI and bring back again.
 Suppose you promised workshop participants a private conversation. A month later, your AI drafts an invitation offering a replay. Try a short exercise to see whether a new AI can catch the mistake from your notes alone. Includes a handoff prompt and a journal template. About 10 minutes to read, or one minute to hand over.
 
 🔗 Link to this guide: https://github.com/geokao/resources/blob/main/own-your-ai-context.md
+
+</details>
+
+**[A Summary Doc Format for Your AI's Context](summary-doc-format.md)**
+
+A master summary that orients your AI, while your original documents stay the authority. Includes a blank template you can copy.
+
+<details><summary>More about this guide</summary>
+
+As your collection of notes grows, your AI can't always read all of it, so it's tempting to give it one summary instead. A summary helps your AI find its way, and it can also quietly replace the originals. This is the format I settled on after four different AIs audited one of my own master indexes: one master summary for orientation, with the live originals staying the authority for exact wording and anything that changed. It covers the labeled header, the retrieval guide, the freshness check and failed-fetch rule, stable source IDs, voice tiers so a view you only collected is never reported as your own, and a lean length target. It ends with a blank template you can copy into a new summary doc. About 8 minutes to read, or one minute to hand over.
+
+🔗 Link to this guide: https://github.com/geokao/resources/blob/main/summary-doc-format.md
 
 </details>
 

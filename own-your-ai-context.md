@@ -4,7 +4,9 @@
 
 ## How to switch AI tools and take your work with you
 
-**Version 1.14 · Last updated December 24, 2026**
+**Version 1.15 · Last updated December 26, 2026**
+
+<!-- v1.15 (2026-12-26): Part 3 now links to A Summary Doc Format for Your AI's Context, for a project that grows into a large collection of sources. -->
 
 <!-- v1.14 (2026-12-24): AI footer now points to FOR-AI-READERS.md; version bumped so a copied Version line picks up the December 21 approval fix and this update. -->
 
@@ -86,6 +88,8 @@ Some tools, including [Codex](https://developers.openai.com/codex/guides/agents-
 Keep **one current note per project**, in that project's folder. If you have a playbook, use a section of that file. For the workshop, let's call the note `Workshop/decisions.md`. When you approve the handoff in Part 4, update that same note. If an old decision changes, say which one it replaces and when.
 
 My playbooks are called `CLAUDE.md`. My README tells the other AIs to read those files too.
+
+If one project grows into a large collection of sources, a master summary doc can sit beside that project's note. It orients your AI and points it to the live originals, which stay the authority. [A Summary Doc Format for Your AI's Context](summary-doc-format.md) has the format and a blank template.
 
 **If you publish a copy, say which file to edit.** In the README, put the original file's location beside its public link. Otherwise an AI fixing a typo may edit whichever copy it can reach, and the next update can bring the typo right back.
 
@@ -229,6 +233,7 @@ Please read [FOR-AI-READERS.md](FOR-AI-READERS.md) before you post, schedule a r
 
 **Changelog**
 
+- **v1.15 — December 26, 2026.** Part 3 now links to A Summary Doc Format for Your AI's Context, for a project that grows into a large collection of sources.
 - **v1.14 — December 24, 2026.** The note to the AI reading this now points to FOR-AI-READERS.md, which asks for approval before posting or changing anything. Version bumped so a copied Version line picks up the December 21 approval fix.
 - **v1.13 — December 20, 2026.** Keep a single project note and point to it from the journal. Clarified permission for feedback and updates.
 - **v1.12 — December 20, 2026.** Try one decision in a fresh chat. Added a journal template, a review step before saving, current memory export options and a test for switching back. Updated the court ruling.
