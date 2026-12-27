@@ -71,6 +71,8 @@ The readings from October 8 to November 8, 2026 (32 days):
 
 So the check rarely caught me overspending. Its value was knowing each morning whether there was room for something big. I also use a second AI, and the same readings showed it sitting mostly idle. That's a separate lesson, in [Using Two AIs Together](https://github.com/geokao/resources/blob/main/using-two-ais-together.md).
 
+For ways to bring the usage itself down, such as shorter bot profiles and quieter routines, see [How I Keep My Grok Bot Token Use Down](grok-bot-token-efficiency.md).
+
 ---
 
 ## Keep the reading fresh

@@ -2,7 +2,7 @@
 
 # Guide index
 
-**Version 1.2 · Last updated December 26, 2026**
+**Version 1.3 · Last updated December 27, 2026**
 
 One line per guide, so you or your AI can choose without reading the full README. Open the guide that fits, or hand this page to your AI and ask it to pick.
 
@@ -45,6 +45,7 @@ One line per guide, so you or your AI can choose without reading the full README
 
 - [Is Your AI's 5-Hour Limit Maxing Out Quickly?](claude-limit-maxing-out.md) — read the local record of every request so you can see what used up your limit. About 16 minutes. Works with one app; the guide names it.
 - [Pace Your AI's Weekly Allowance by the Day](pace-your-ai-allowance-by-the-day.md) — one morning sum: the percent left, divided by the days until reset. About 4 minutes.
+- [How I Keep My Grok Bot Token Use Down](grok-bot-token-efficiency.md) — shorter bot profiles, shared skills, and quieter routines. About 7 minutes.
 - [Is Your Google Drive Filling Up with Copies of Your AI Projects?](claude-copies-in-your-drive.md) — move an AI app's working copies out of Drive. About 5 minutes.
 
 ## Look after your business

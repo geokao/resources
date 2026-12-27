@@ -325,7 +325,7 @@ On a subscription, the app writes a one-hour cache for your main conversation. O
 
 I'd rather have the setup than a smaller number, so I'm not arguing for a spare instructions file. I'm arguing for knowing what yours costs, which I didn't, for about a month.
 
-To pace your weekly allowance by the day, [Pace Your AI's Weekly Allowance by the Day](pace-your-ai-allowance-by-the-day.md) has a one-minute morning check. If you pay for a second AI as well, [Using Two AIs Together](using-two-ais-together.md) paces both.
+To pace your weekly allowance by the day, [Pace Your AI's Weekly Allowance by the Day](pace-your-ai-allowance-by-the-day.md) has a one-minute morning check. If you pay for a second AI as well, [Using Two AIs Together](using-two-ais-together.md) paces both. For ways to use fewer tokens across a team of bots and their routines, see [How I Keep My Grok Bot Token Use Down](grok-bot-token-efficiency.md).
 
 ---
 

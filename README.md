@@ -4,7 +4,9 @@
 
 *Free, practical resources for getting real work done with AI — written for people who don't think of themselves as technical.*
 
-**Version 2.20 · Last updated 2026-12-26**
+**Version 2.21 · Last updated 2026-12-27**
+
+<!-- v2.21 (2026-12-27): Added How I Keep My Grok Bot Token Use Down (🧰 Keep it running smoothly, after Pace Your AI's Weekly Allowance; text link, no tile image yet). Reading time about 7 min (1,868 words ÷ 264). -->
 
 <!-- v2.20 (2026-12-26): Added A Summary Doc Format for Your AI's Context (🌱 Start here, after Own Your AI Context; text link, no tile image yet). Reading time about 8 min (1,993 words ÷ 264). -->
 
@@ -331,6 +333,18 @@ Each morning: the percent left, divided by the days until your allowance resets.
 Most AI plans give you a weekly allowance, and the meter only gets your attention once it's nearly empty. Since October my AI has done one sum each morning: the percentage left, divided by the days until it resets. That's today's share, and it tells me on a Tuesday whether there's room for a big job. Includes the 10% I keep back for the last day, the three states that decide whether optional work runs, what a month of readings showed, why each reading has to be fresh (a reused one made my number sit still and then drop four points at once), and a paste-ready prompt that sets it up in any AI. About 4 minutes to read, or one minute to hand over.
 
 🔗 Link to this guide: https://github.com/geokao/resources/blob/main/pace-your-ai-allowance-by-the-day.md
+
+</details>
+
+**[How I Keep My Grok Bot Token Use Down](grok-bot-token-efficiency.md)**
+
+Shorter bot profiles, shared skills, and quieter routines, from what I've learned and applied.
+
+<details><summary>More about this guide</summary>
+
+A bot's profile loads on every turn, so instructions repeated across many bots get paid for again and again. On December 26, 2026, my AI audited all 22 of my bot profiles, moved longer how-to steps into shared skills, and shortened the rules that stay. The live profiles went from 111,428 to 55,055 characters, roughly 14,093 estimated tokens each time all 22 bots take one turn. The guide walks through that cleanup step by step, including why a skill's short description has a cost too, and why it's wise to verify the live profiles afterward. It also shares other practices I've applied: handing heavy work to another AI subscription, letting scheduled scripts check for work without waking a bot, running routines only as often as needed, keeping quiet routines quiet, a weekly review of what to cut, and preferring app connections over browser work. About 7 minutes to read, or one minute to hand over.
+
+🔗 Link to this guide: https://github.com/geokao/resources/blob/main/grok-bot-token-efficiency.md
 
 </details>
 

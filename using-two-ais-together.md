@@ -194,7 +194,7 @@ Save the useful result in the project the person already uses. Repeat the review
 
 I used to divide each AI's remaining weekly allowance by the days until its reset. From October 8 to November 8, 2026, my main AI finished four full weeks at 79% to 87% used. My other subscription never went over 15% in a week. In December I switched to a smaller plan for that AI. I still call on it for specialist jobs.
 
-If you have a weekly limit, [Pace Your AI's Weekly Allowance by the Day](https://github.com/geokao/resources/blob/main/pace-your-ai-allowance-by-the-day.md) has the calculation and prompt. If you pay by usage, check what one complete round costs, including the hub's verification, before making a habit of a second review.
+If you have a weekly limit, [Pace Your AI's Weekly Allowance by the Day](https://github.com/geokao/resources/blob/main/pace-your-ai-allowance-by-the-day.md) has the calculation and prompt. For ways to use fewer tokens in the first place, see [How I Keep My Grok Bot Token Use Down](grok-bot-token-efficiency.md). If you pay by usage, check what one complete round costs, including the hub's verification, before making a habit of a second review.
 
 ---
 

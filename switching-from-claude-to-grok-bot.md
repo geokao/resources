@@ -99,6 +99,8 @@ Use the following tips to move your ***routines*** (Grok Bot’s name for schedu
 
 * **Spread recurring routines evenly across the week.** Don’t pile every weekly digest onto Monday morning at 8:00 AM. Put your content review on Tuesday, your website check on Wednesday, your planning digest on Friday. Your future self will thank you for a calmer inbox.
 
+* **More ways to save tokens.** [How I Keep My Grok Bot Token Use Down](grok-bot-token-efficiency.md) covers shorter bot profiles, shared skills, and scheduled scripts that check for work without waking a bot.
+
 Using this batch approach, I moved or retired 94 active scheduled Claude jobs in just two days — and felt energized at the end of it rather than burned out.
 
 ## 5. Teach Your Bots How You Like to Work — Once
