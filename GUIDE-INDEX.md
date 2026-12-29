@@ -2,7 +2,7 @@
 
 # Guide index
 
-**Version 1.3 · Last updated December 27, 2026**
+**Version 1.4 · Last updated December 28, 2026**
 
 One line per guide, so you or your AI can choose without reading the full README. Open the guide that fits, or hand this page to your AI and ask it to pick.
 
@@ -56,4 +56,5 @@ One line per guide, so you or your AI can choose without reading the full README
 ## Projects to try
 
 - [Ask Seven AIs How Your Business Could Earn More](seven-ais-money-ideas.md) — one money question to seven AIs, and where they agree. About 9 minutes.
+- [Immediate Livelihoods: 142 Ways to Earn Acceptable Income Now](immediate-livelihoods.md) — bridge work you can start soon while your soulful business grows, with a free interactive [Livelihood Finder](https://geokao.github.io/resources/livelihood-finder/). About 32 minutes.
 - Bitcoin tools — the cycle forecaster and the Bitcoin vs other assets calculator live at [github.com/geokao/bitcoin](https://github.com/geokao/bitcoin).

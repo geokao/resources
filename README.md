@@ -4,7 +4,9 @@
 
 *Free, practical resources for getting real work done with AI — written for people who don't think of themselves as technical.*
 
-**Version 2.21 · Last updated 2026-12-27**
+**Version 2.22 · Last updated 2026-12-28**
+
+<!-- v2.22 (2026-12-28): Added Immediate Livelihoods: 142 Ways to Earn Acceptable Income Now (🧪 Projects to try, after Ask Seven AIs; text link, no tile image yet), with the interactive Livelihood Finder at livelihood-finder/index.html. Reading time about 32 min (8,416 words ÷ 264). -->
 
 <!-- v2.21 (2026-12-27): Added How I Keep My Grok Bot Token Use Down (🧰 Keep it running smoothly, after Pace Your AI's Weekly Allowance; text link, no tile image yet). Reading time about 7 min (1,868 words ÷ 264). -->
 
@@ -441,6 +443,20 @@ Put one money question to seven AIs from different companies, and see where they
 I asked my AI what large amount of work it could do for me that would make money, then had it put the same question, word for word, to six other AIs from different companies. All seven listed the same idea, and four put it in their top five. Includes the brief every AI receives, how to read seven answers as one table (whose top five versus who merely listed it, and what each would bet against), the checks that caught an idea I'd already launched, and the weekly habit that now vets three ideas at a time from the list. About 9 minutes to read, or one minute to hand over.
 
 🔗 Link to this guide: https://github.com/geokao/resources/blob/main/seven-ais-money-ideas.md
+
+</details>
+
+**[Immediate Livelihoods: 142 Ways to Earn Acceptable Income Now](immediate-livelihoods.md)**
+
+Bridge work for thoughtful, caring people whose soulful business needs more time, with a free interactive [Livelihood Finder](https://geokao.github.io/resources/livelihood-finder/).
+
+<details><summary>More about this guide</summary>
+
+If your savings have run out, you may feel pushed to squeeze money out of a soulful business before it's ready. This guide offers 142 ways to bring in acceptable income sooner, in 11 categories that begin with the fastest and easiest to start. Each idea shows estimated US pay, time to the first dollar, energy drain, how well the work may hold up against AI and self-driving cars, and a practical note. It also covers how to pair quick cash with a steady job, why a slightly boring job can protect your creative energy, a seven-day plan, the 2027 Medicaid work requirements, and the scams to skip. If you'd like a shortlist, use the Livelihood Finder: click your answers to 8 questions and see the ideas that fit. Nothing you click is saved or sent anywhere. About 32 minutes to read in full, or a few minutes with the finder.
+
+🔗 Link to this guide: https://github.com/geokao/resources/blob/main/immediate-livelihoods.md
+
+🔗 Link to the Livelihood Finder: https://geokao.github.io/resources/livelihood-finder/
 
 </details>
 
