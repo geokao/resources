@@ -4,8 +4,9 @@
 
 ## Bridge work for thoughtful, caring, creative people whose soulful business needs more time
 
-**Version 1.1 · Last updated December 28, 2026**
+**Version 1.2 · Last updated December 28, 2026**
 
+<!-- v1.2 (2026-12-28): Added links to related posts on George's blog. -->
 <!-- v1.1 (2026-12-28): Each idea now has an expandable "How to get started & pitfalls" section. -->
 <!-- v1.0 (2026-12-28): First published, with the interactive Livelihood Finder. -->
 
@@ -572,7 +573,7 @@ Demand is strong, and first clients often come through people you already know. 
 
    </details>
 
-5. **In-home body doubling for overwhelmed adults (sitting with someone while they tackle paperwork or clutter)**<br>Pay: $20–45 per hour · First dollar: 1–3 weeks · Energy drain: low · Durability: very good<br>You keep someone company while they tackle paperwork or clutter. Demand is unproven, so test the offer with three people first.
+5. **In-home body doubling for overwhelmed adults (sitting with someone while they tackle paperwork or clutter)**<br>Pay: $20–45 per hour · First dollar: 1–3 weeks · Energy drain: low · Durability: very good<br>You keep someone company while they tackle paperwork or clutter. Demand is unproven, so [test the offer with three people first](https://www.georgekao.com/blog/test-narrow-niches).
 
    <details>
    <summary>How to get started & pitfalls</summary>
@@ -1896,7 +1897,7 @@ A first client can come quickly by referral, while a steady roster takes weeks. 
 
    **How to get started**
 
-   1. Choose a subject and age range, such as reading for grades 1 to 3. Write three sentences about how you help.
+   1. Choose a subject and age range, such as reading for grades 1 to 3. [Write three sentences about how you help](https://www.georgekao.com/blog/elevatorformula).
    2. Message 20 parents, and ask two teachers or a school counselor whether the school keeps a tutor list.
    3. Get a background check you can show. Meet at a library, or at the family’s home with an adult nearby.
    4. In the first session, learn where the child gets stuck. Ask the parent for recent schoolwork.
@@ -1905,7 +1906,7 @@ A first client can come quickly by referral, while a steady roster takes weeks. 
    **Watch out for**
 
    - Tutoring platforms can keep a large share of your rate or limit outside contact. Compare the terms before you sign up.
-   - Promising higher grades sets everyone up for disappointment. Promise preparation, practice, and regular updates.
+   - Promising higher grades sets everyone up for disappointment. [Promise preparation, practice, and regular updates](https://www.georgekao.com/blog/promises).
    - Sports and school events bring cancellations. Set a fee for late notice before the first lesson.
 
    </details>
@@ -1917,7 +1918,7 @@ A first client can come quickly by referral, while a steady roster takes weeks. 
 
    **How to get started**
 
-   1. Write a one-page offer: two or three short sessions a week to plan, begin, and finish schoolwork.
+   1. [Write a one-page offer](https://www.georgekao.com/blog/describingyourwork): two or three short sessions a week to plan, begin, and finish schoolwork.
    2. Share the page with school counselors, pediatric therapists, and parent groups. Make clear that you offer practical support.
    3. Start with a family call that includes the student. Agree on one goal, such as turning in every math assignment this month.
    4. Use the tools the student already has: the school portal, a paper planner, and a timer.
@@ -1960,7 +1961,7 @@ A first client can come quickly by referral, while a steady roster takes weeks. 
    **How to get started**
 
    1. Decide on the instrument, level, and ages you’ll teach.
-   2. Offer a low-priced trial lesson to three families or adults you know.
+   2. Offer a [low-priced trial lesson](https://www.georgekao.com/blog/tapering) to three families or adults you know.
    3. Introduce yourself to a music store, a school band teacher, and a community music school. Some stores rent rooms to teachers.
    4. Pick a beginner method book, and plan the first four lessons.
    5. Put your payment date and your make-up lesson rule on one page for each family.
@@ -1981,7 +1982,7 @@ A first client can come quickly by referral, while a steady roster takes weeks. 
    **How to get started**
 
    1. Ask your library’s literacy program, community college, and immigrant-service groups where adult learners look for practice.
-   2. Offer a one-hour conversation session at a café or library for a flat price, with a small-group option.
+   2. Offer a one-hour conversation session at a café or library for a flat price, with a [small-group option](https://www.georgekao.com/blog/125638-what-makes-a-small-group-work).
    3. Choose a purpose for each learner, such as job interviews, doctor visits, or school meetings.
    4. Prepare three questions and one short article per session. Correct only a few errors at a time.
    5. Talk with two local employers about paid lunchtime practice for their staff.
@@ -2009,7 +2010,7 @@ A first client can come quickly by referral, while a steady roster takes weeks. 
 
    **Watch out for**
 
-   - Never guarantee a score. Show families how you’ll measure progress.
+   - [Never guarantee a score](https://www.georgekao.com/blog/promises). Show families how you’ll measure progress.
    - Test-prep bookings often end on test day. Cover two exams, or add a school subject, so your income continues.
    - Families may call two weeks before the exam and expect a large jump. Explain what is possible before you take payment.
 
@@ -2120,7 +2121,7 @@ A first client can come quickly by referral, while a steady roster takes weeks. 
 
     </details>
 
-12. **Community-education evening instructor**<br>Pay: $20–50 per hour · First dollar: 1–4 months · Energy drain: medium · Durability: good<br>Course catalogs are planned months ahead, so pitch now for next season. A class can also introduce people to your deeper work.
+12. **Community-education evening instructor**<br>Pay: $20–50 per hour · First dollar: 1–4 months · Energy drain: medium · Durability: good<br>Course catalogs are planned months ahead, so pitch now for next season. A class can also [introduce people to your deeper work](https://www.georgekao.com/blog/businessmodel).
 
     <details>
     <summary>How to get started & pitfalls</summary>
@@ -2447,7 +2448,7 @@ The income is uneven. You’ll do best by helping people and businesses near you
 
    **How to get started**
 
-   1. List three tasks you already do well with AI, such as drafting emails, summarizing documents, or planning a week.
+   1. List three [tasks you already do well with AI](https://www.georgekao.com/blog/aiforsoulpreneurs), such as drafting emails, summarizing documents, or planning a week.
    2. Offer one local professional a 90-minute session for a set price, focused on a task from their own work.
    3. Before the visit, ask which tools they pay for and which data is private.
    4. Let them do the typing, and leave a one-page guide with the exact steps.
@@ -2561,7 +2562,7 @@ The income is uneven. You’ll do best by helping people and businesses near you
    **Watch out for**
 
    - Paid drone photos require a remote pilot certificate from the FAA. Leave aerial shots out until you have one.
-   - Editing often takes longer than shooting. Include both when you set your price.
+   - Editing often takes longer than shooting. Include both [when you set your price](https://www.georgekao.com/blog/pricing).
    - AI tools can now polish or invent simple images. Sell what needs a person on site: accurate rooms, lively pets, and a relaxed client.
 
    </details>
@@ -2690,7 +2691,7 @@ These appeal to introverts, so they’re crowded. Expect many applications, slow
 
    **Watch out for**
 
-   - Focusmate and similar services offer free or low-cost sessions. Give members a reason to choose yours, such as a shared craft or a familiar small group.
+   - Focusmate and similar services offer free or low-cost sessions. Give members a reason to choose yours, such as a shared craft or a [familiar small group](https://www.georgekao.com/blog/125638-what-makes-a-small-group-work).
    - With only a few paying members, your hourly pay starts very low. Set a date to decide whether to continue.
 
    </details>
@@ -3215,6 +3216,7 @@ Please read [FOR-AI-READERS.md](FOR-AI-READERS.md) before you post, schedule a r
 
 **Changelog**
 
+- **v1.2 — December 28, 2026.** Added links to related posts on George's blog.
 - **v1.1 — December 28, 2026.** Each idea now has an expandable "How to get started & pitfalls" section.
 - **v1.0 — December 28, 2026.** First published.
 
