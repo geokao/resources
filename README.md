@@ -4,7 +4,9 @@
 
 *Free, practical resources for getting real work done with AI — written for people who don't think of themselves as technical.*
 
-**Version 2.22 · Last updated 2026-12-28**
+**Version 2.23 · Last updated 2026-12-28**
+
+<!-- v2.23 (2026-12-28): Immediate Livelihoods → v1.1; its blurb now says each idea opens to show first steps and pitfalls. -->
 
 <!-- v2.22 (2026-12-28): Added Immediate Livelihoods: 142 Ways to Earn Acceptable Income Now (🧪 Projects to try, after Ask Seven AIs; text link, no tile image yet), with the interactive Livelihood Finder at livelihood-finder/index.html. Reading time about 32 min (8,416 words ÷ 264). -->
 
@@ -452,7 +454,7 @@ Bridge work for thoughtful, caring people whose soulful business needs more time
 
 <details><summary>More about this guide</summary>
 
-If your savings have run out, you may feel pushed to squeeze money out of a soulful business before it's ready. This guide offers 142 ways to bring in acceptable income sooner, in 11 categories that begin with the fastest and easiest to start. Each idea shows estimated US pay, time to the first dollar, energy drain, how well the work may hold up against AI and self-driving cars, and a practical note. It also covers how to pair quick cash with a steady job, why a slightly boring job can protect your creative energy, a seven-day plan, the 2027 Medicaid work requirements, and the scams to skip. If you'd like a shortlist, use the Livelihood Finder: click your answers to 8 questions and see the ideas that fit. Nothing you click is saved or sent anywhere. About 32 minutes to read in full, or a few minutes with the finder.
+If your savings have run out, you may feel pushed to squeeze money out of a soulful business before it's ready. This guide offers 142 ways to bring in acceptable income sooner, in 11 categories that begin with the fastest and easiest to start. Each idea shows estimated US pay, time to the first dollar, energy drain, how well the work may hold up against AI and self-driving cars, and a practical note, and opens to show first steps and pitfalls to watch for. It also covers how to pair quick cash with a steady job, why a slightly boring job can protect your creative energy, a seven-day plan, the 2027 Medicaid work requirements, and the scams to skip. If you'd like a shortlist, use the Livelihood Finder: click your answers to 8 questions and see the ideas that fit. Nothing you click is saved or sent anywhere. About 32 minutes to read, plus any ideas you open, or a few minutes with the finder.
 
 🔗 Link to this guide: https://github.com/geokao/resources/blob/main/immediate-livelihoods.md
 
