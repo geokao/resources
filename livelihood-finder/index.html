@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
 <title>Livelihood Finder: income ideas that fit your life right now</title>
-<meta name="description" content="Answer 8 multiple-choice questions and see which of 142 livelihood ideas fit your timing, energy, and limits. Free, with nothing saved or sent.">
+<meta name="description" content="Answer 8 multiple-choice questions and see which of 142 livelihood ideas fit your timing, energy, and limits. Free, with no sign-up, and nothing you enter is sent anywhere.">
 <meta property="og:title" content="Livelihood Finder">
 <meta property="og:description" content="Answer 8 multiple-choice questions and see which of 142 livelihood ideas fit your timing, energy, and limits. Free, by George Kao.">
 <meta property="og:type" content="website">
@@ -85,9 +85,29 @@ dd{margin:0;font-weight:500}
 .filters label{display:grid;gap:.3rem;font-size:.95rem}
 .filters select,.filters input{width:100%;min-height:2.9rem;padding:.5rem .7rem;border:1px solid var(--control);border-radius:.5rem;background:var(--card)}
 .group{margin-top:2rem}
+.part ul,.part ol{margin:.6rem 0;padding-left:1.2rem}
+.part li{margin:.4rem 0}
+.part fieldset{border:0;margin:1.2rem 0;padding:0;min-width:0}
+.part legend,.field label{padding:0;font-weight:600}
+.field label{display:block;margin-bottom:.5rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.6rem}
+.chip{display:inline-flex;align-items:center;gap:.5rem;max-width:100%;min-height:2.75rem;padding:.4rem .9rem;border:1px solid var(--control);border-radius:1.4rem;font-size:.95rem;line-height:1.3;cursor:pointer}
+.chip:hover{border-color:var(--sage)}
+.chip:has(:checked){background:var(--sage-bg);border-color:var(--sage);box-shadow:inset 0 0 0 1px var(--sage)}
+.chip:has(:focus-visible){outline:3px solid var(--clay);outline-offset:2px}
+.chip input{accent-color:var(--sage);width:1.05rem;height:1.05rem;flex:none;margin:0;outline:none}
+textarea{display:block;width:100%;min-height:6.5rem;padding:.7rem .9rem;font:inherit;color:inherit;border:1px solid var(--control);border-radius:.5rem;background:var(--card);resize:vertical}
+.written{display:none}
+.template{margin-top:1.6rem;border-top:1px solid var(--line);padding-top:1.2rem}
+#message{background:var(--bg);border-left:3px solid var(--sage);border-radius:.3rem;padding:.8rem 1rem}
+.draws{margin:.6rem 0;color:var(--sage);font-weight:600;font-size:.97rem}
+#asset-ideas{font-size:1.4rem}
+#tips{padding-left:1.4rem;max-width:62ch}
+#tips li{margin:.8rem 0}
+.sources{max-width:62ch;color:var(--soft);font-size:.95rem}
 footer{border-top:1px solid var(--line);margin-top:3rem;padding-top:1.5rem;padding-bottom:3rem;color:var(--soft);font-size:.95rem}
 footer p{max-width:68ch}
-@media print{#quiz,#browse-area,.row,#top .cat{display:none!important}.card{break-inside:avoid}.card:has(.more[open]){break-inside:auto}.more li{break-inside:avoid}.more:not([open]){display:none}body{font-size:11pt}}
+@media print{#quiz,#browse-area,.row,#top .cat{display:none!important}.card{break-inside:avoid}.card:has(.more[open]){break-inside:auto}.more li{break-inside:avoid}.more:not([open]){display:none}body{font-size:11pt}.jump,#assets-area.unused,.part.unused,.field.unused,.chips.unused,.part legend,.part ul,.template,.chip:not(:has(:checked)),textarea{display:none!important}.panel{padding:0;border:0;margin:1rem 0}.written{display:block;white-space:pre-wrap}#tips li{break-inside:avoid}}
 </style>
 </head>
 <body>
@@ -95,7 +115,8 @@ footer p{max-width:68ch}
 <p class="brand">Livelihood Finder</p>
 <h1>Find income that can carry you for now</h1>
 <p>Your soulful work may need more time before it can pay the bills. Answer 8 multiple-choice questions, and you’ll see which of 142 livelihood ideas could be a good bridge until then.</p>
-<p>Nothing you click is saved or sent anywhere.</p>
+<p>Free, with no sign-up, and you can use it as often as you like. Nothing you click or type is sent anywhere.</p>
+<p class="jump">You can also go straight to <a href="#assets">your hidden assets</a>, <a href="#jobs">getting a job in 2027</a>, or <a href="#browse-area">the full list</a>.</p>
 </header>
 <main>
 <noscript><p>This finder needs JavaScript. You can read all 142 ideas in the <a href="https://github.com/geokao/resources/blob/main/immediate-livelihoods.md" target="_blank" rel="noopener">full guide</a>.</p></noscript>
@@ -123,12 +144,74 @@ footer p{max-width:68ch}
 <h2>Your top 8 ideas</h2>
 <p class="lead">Choose one, plus a backup. This work is a bridge that funds what you care about.</p>
 <ol id="top" class="grid"></ol>
+<p class="lead jump">Your experiences, the people you know, and the place where you live can point to more ideas. <a href="#assets">Add your hidden assets</a></p>
 </section>
 <section>
 <h2>What to watch out for</h2>
 <ul id="cautions"></ul>
 </section>
 </div>
+<section id="assets-area" hidden>
+<h2 id="assets" tabindex="-1">Your hidden assets</h2>
+<p class="lead">Income can also come from what you’ve done, who you know, and where you live. Fill in as much or as little as you like. You don’t need to answer the 8 questions first.</p>
+<div class="panel part" id="part-experience">
+<h3>1. Your experiences</h3>
+<ul>
+<li>What have you done before, for pay or as a volunteer, that you could do again? Include past jobs, hobbies, and any training or license.</li>
+<li>What do people ask you for help with?</li>
+<li>What has life taught you to do well? Raising children, caring for a parent, and running a home on a small budget all count.</li>
+</ul>
+<fieldset><legend>Check any you have experience with</legend><div class="chips" id="chips-experience"></div></fieldset>
+<div class="field" id="field-experience"><label for="text-experience">Your notes about your experiences (a few words are enough)</label><textarea id="text-experience" rows="4" autocomplete="off"></textarea><p class="written" id="written-experience"></p></div>
+</div>
+<div class="panel part" id="part-network">
+<h3>2. Your network</h3>
+<p>People who already know you are often the fastest route to income. You only need to tell a few of them this week.</p>
+<ul>
+<li>Who would be glad to help you? Consider former coworkers, neighbors, parents at school, your congregation, past clients, family friends, and local business owners.</li>
+<li>Who talks with many people each week? You might tell that person first.</li>
+<li>What will you ask? “Do you know anyone who needs…” and “Who would you ask if you needed…” are easy questions to answer.</li>
+</ul>
+<fieldset><legend>Check any you know</legend><div class="chips" id="chips-network"></div></fieldset>
+<div class="field" id="field-network"><label for="text-network">Who you’ll tell, and what you’ll ask</label><textarea id="text-network" rows="4" autocomplete="off"></textarea><p class="written" id="written-network"></p></div>
+<div class="template">
+<h4>A message you can copy</h4>
+<p id="message">Hi [name], I hope you’re doing well. I’m taking on some extra work right now, such as [house cleaning / tutoring / office help]. Do you know anyone who needs that kind of help? If no one comes to mind, that’s completely fine. I’d love to hear how you’re doing, too.</p>
+<p>Change the words in brackets, and write to one person at a time.</p>
+<div class="row"><button type="button" class="btn" id="copy">Copy message</button><span id="copied" role="status"></span></div>
+</div>
+</div>
+<div class="panel part" id="part-place">
+<h3>3. Your location</h3>
+<ul>
+<li>What do people near you need help with, or wait a long time to get? You may find a small niche that nobody serves locally.</li>
+<li>What is particular to your area? Consider tourism, seasons, climate, languages spoken, and the cost of living.</li>
+<li>Which local places hire people or bring them together? Consider businesses, schools, hospitals, campuses, retirement communities, and churches.</li>
+</ul>
+<fieldset><legend>Check any that describe your area</legend><div class="chips" id="chips-place"></div></fieldset>
+<div class="field" id="field-place"><label for="text-place">Your notes about where you live</label><textarea id="text-place" rows="4" autocomplete="off"></textarea><p class="written" id="written-place"></p></div>
+</div>
+<div class="row"><button type="button" class="btn" id="clear">Clear my answers</button><span id="cleared" role="status"></span></div>
+<p class="lead jump" id="kept">These answers are saved only in this browser, so you can come back to them. On a shared computer, clear them when you’re done.</p>
+<h3 id="asset-ideas">Ideas that draw on your hidden assets</h3>
+<p id="asset-status" role="status"></p>
+<div id="asset-list" class="grid"></div>
+</section>
+<section>
+<h2 id="jobs" tabindex="-1">Getting a job in 2027</h2>
+<p class="lead">If you’d like a steady paycheck, start with the first two tips this week.</p>
+<ol id="tips">
+<li><strong>Tell people who already know your work.</strong> Former managers and coworkers are often the fastest route to a job. In one LinkedIn survey of 443 people hired in the prior six months, reported in March 2025, 38% were hired through a referral or someone in their network, and 39% through an application alone. Most of the referrals came from past relationships, so begin there before you message strangers.</li>
+<li><strong>Pair each application with personal contact.</strong> Online applications often go unanswered. In a Greenhouse survey reported in October 2026, many job seekers said they’d been rejected without ever hearing from anyone. So visit or call a local employer, or write a short note to the hiring manager.</li>
+<li><strong>Look close to home.</strong> Schools, care providers, cleaning companies, front desks, and hotels often hire faster through a visit or a referral than through a long online form.</li>
+<li><strong>Describe what you can do.</strong> Many employers say they hire for skills. Give concrete examples from past work, volunteering, caregiving, or hobbies. If you can do the work, apply, even when the posting lists a degree you don’t have.</li>
+<li><strong>Keep your résumé easy to read.</strong> Applicant tracking systems mostly sort and store applications. Use standard headings, plain formatting, and the posting’s own words for the skills you have.</li>
+<li><strong>Use AI for a draft, then rewrite.</strong> Ask AI to tailor your résumé or note to one job. Then put the draft in your own words, and keep only what is true. Employers see many similar AI-polished applications, and many applicants worry that theirs will be mistaken for AI.</li>
+<li><strong>Follow up, briefly.</strong> At the end of an interview, ask when they expect to decide. Send a short thank-you within a day. If their date passes, or about a week goes by with no timeline, send one short check-in. Send one more after that, then keep looking.</li>
+<li><strong>Consider temporary work as a bridge.</strong> Temp, seasonal, contract, and contract-to-hire work can bring income sooner, and sometimes turns into a steady job. Ask a temp agency which assignments could become permanent.</li>
+</ol>
+<p class="sources">Sources: <a href="https://www.linkedin.com/news/story/what-is-getting-job-seekers-hired-7200954/" target="_blank" rel="noopener">LinkedIn News, March 2025</a> · <a href="https://www.hrdive.com/news/job-seekers-say-theyre-still-being-ghosted-even-as-theyre-trying-harder/833774/" target="_blank" rel="noopener">HR Dive on the Greenhouse survey, October 2026</a> · <a href="https://www.forbes.com/sites/andymolinsky/2026/10/27/6-tips-for-following-up-after-a-job-interview/" target="_blank" rel="noopener">Forbes on following up, October 2026</a></p>
+</section>
 <section id="browse-area">
 <h2>Explore the full list</h2>
 <p class="lead">Categories and ideas are ordered from fastest and easiest to start, to those that take longer.</p>
@@ -145,9 +228,10 @@ footer p{max-width:68ch}
 </main>
 <footer>
 <p>Read the <a href="https://github.com/geokao/resources/blob/main/immediate-livelihoods.md" target="_blank" rel="noopener">full guide with all 142 ideas</a>, including how to choose, a first-week plan, and the scams to skip.</p>
-<p><strong>Privacy:</strong> Nothing you click is saved or sent anywhere. Closing this page clears your answers.</p>
+<p><strong>Privacy:</strong> Nothing you click or type is sent anywhere. Closing this page clears your answers to the 8 questions. Your answers in “Your hidden assets” are saved only in this browser, and you can remove them anytime with the “Clear my answers” button.</p>
 <p>Pay and timing are rough US estimates from December 2026. Check local listings before you rely on any number. This is not financial, tax, benefits, or legal advice.</p>
 <p>Made by <a href="https://www.georgekao.com" target="_blank" rel="noopener">George Kao</a>.</p>
+<p>Version 1.3 · Last updated December 29, 2026</p>
 </footer>
 <script>
 const IDEAS = [
@@ -470,13 +554,166 @@ function browse(category, text) {
   return IDEAS.filter(i => (!category || i.categoryRank === category) &&
     words.every(w => (i.name + ' ' + i.category + ' ' + i.note).toLowerCase().includes(w)));
 }
-globalThis.LivelihoodFinder = { IDEAS, QUESTIONS, recommend, explain, tradeOff, dealBreakers, score, browse, inSeason, reasonsFor };
+/* ---------- Hidden assets (plain functions, no page access) ---------- */
+/* What to look for in an idea. A hit in the name counts 3. A hit in the category, note, or setting counts 1. */
+const TOPICS = {
+  kids: /\bkids\b|\bchild|babysit|homework|homeschool|after-school|summer camp|paraprofessional|substitute teaching|school bus|crossing guard|cafeteria|for students/i,
+  elders: /\bseniors?\b|older adult|\belders?\b|dementia|hospice|sleep-in companion/i,
+  care: /care aide|caregiver|\bhospital\b|\bpatient (?!phone)|medical|nursing assistant|phlebotom|disabilit|postpartum|hospice|sterile|behavior technician/i,
+  animals: /\bdogs?\b|\bcats?\b|\bpets?\b(?! & errands)|kennel|\banimals\b/i,
+  home: /\bclean(er|ing)\b|home organizing|declutter|laundry|laundromat|linen|packer|downsizing/i,
+  food: /bakery|\bcook\b|dishwasher|cafeteria|catering|breakfast|camp office, kitchen/i,
+  tools: /furniture assembly|flagger|forklift|setup and breakdown|holiday light|pool and spa/i,
+  outdoors: /yard cleanup and leaf|garden-center|\bfarm\b|campground|\boutdoors?\b|orchard/i,
+  driving: /\bdriv(er|ing)\b|\bdelivery\b|shop-and-deliver|courier|appointment escort/i,
+  teaching: /\btutor|teaching|music lessons|setup lessons|art class|instructor|paraprofessional|homework|homeschool|after-school program|english practice/i,
+  office: /front desk|receptionist|inbox|scheduler|scheduling|practice assistant|donor-records|coordinator|registration-desk|camp office/i,
+  numbers: /bookkeeping|tax-office|night auditor|inventory|or math|donor-records/i,
+  service: /retail|customer support|grocery crew|front desk|bookstore|garden-center|storage facility|market booth|\bhotel\b|banquet|conference|\bwedding\b|\busher\b|coat-check|event setup/i,
+  tech: /computer help|AI setup|AI response|user-testing|google business|zoom|online community|intake, scheduling/i,
+  arts: /\bmusic lessons|\bart class|museum gallery|photography|photo and document|life stories|podcast/i,
+  listening: /companion visits|body.doubling|life stories|hospice|shelter|funeral|respite|member-care/i,
+  expert: /prior profession|substitute teaching|paraprofessional|test-prep|evening instructor/i,
+  language: /english practice|adult day program|dental office front|patient scheduler/i,
+  water: /lifeguard|pool and spa/i,
+  safety: /security guard|shelter|crossing guard|\busher\b|opener and closer/i,
+  books: /library page|bookstore/i,
+  fitness: /wellness studio|lifeguard/i,
+  parents: /babysit|after-school pickup|tutoring kids|homework|postpartum|homeschool|music lessons|test-prep/i,
+  olderPeople: /companion visits|phone and computer help|senior downsizing|senior companion|appointment escort|life stories|sleep-in companion/i,
+  neighbors: /for neighbors|yard cleanup|house cleaning|trash-bin|snow shoveling|repair person|garage, closet|spare room|parking space/i,
+  petOwners: /dog walking|dog-waste|pet sitting|sitting with pets/i,
+  faith: /\bchurch\b|retreat-center|companion visits|computer help|senior companion/i,
+  coworkers: /one person you know|prior profession|operations coordinator|local professionals/i,
+  clients: /one person you know|solo practitioners|local professionals|co-working session|people’s zoom|evening instructor/i,
+  owners: /local shops|small shops|local professionals|bookkeeping|florist|market booth|bakery/i,
+  property: /landlords|apartment manager|packer|downsizing|home organizing|local photography|repair person/i,
+  schools: /tutoring kids|test-prep|homework|after-school|substitute teaching|paraprofessional|cafeteria|crossing guard|bus monitor/i,
+  healers: /solo practitioners|therapists or healers|body doubling|postpartum|wellness studio/i,
+  hospital: /\bhospital\b|dental office|nursing assistant|phlebotom|sterile|patient scheduler|medical specimen|medical transport|appointment escort/i,
+  campus: /college move|campus bookstore|paid university|residence-hall|library page|english practice/i,
+  visitors: /\bhotel\b|vacant-home|banquet|event setup|conference|\busher\b|coat-check|museum|campground|retreat-center|wedding/i,
+  weather: /snow shoveling|leaf removal/i,
+  land: /garden-center|\bfarm\b|farmers market|campground|orchard/i,
+  housing: /spare room|parking space|home-share|apartment manager|live-in elder|live-in staff|house sitting|retreat-center/i,
+  shops: /local shops|small shops|retail|grocery (stocker|crew)|florist|bakery|thrift-store|laundromat|auto-parts/i,
+  rides: /appointment escort|companion driver|medical transport|special transport/i,
+  industry: /forklift|flagger/i,
+  techHelp: /computer help|AI setup|google business/i,
+  repairs: /furniture assembly|repair person|yard cleanup|house cleaning|declutter/i
+};
+/* chip: the label people check. draws: how the match is described. said: words that count when typed in that part.
+   need: a local gap, which counts only when the same clause also has a word such as "no", "few", or "hard".
+   No chip means typed words only. */
+const LACK = /\b(no|not|nobody|no one|never|nowhere|without|few|fewer|poor|bad|hard|limited|unreliable|lack\w*|need\w*|want\w*|wait\w*|shortage|can[’']?t find|far|spread out)\b/i;
+const ASSETS = [
+  { id: 'kids', part: 'experience', topic: 'kids', chip: 'Children or teens', draws: 'your experience with children', said: /\b(kids|children|child ?care|daycare|(a|one|my) child with|teenagers|(with|for|teach|taught|coached|mentored) teens|toddlers?|bab(y|ies)(?! boomer)|babys\w+|nann(y|ied|ying)|parenting|raising a family|grandchild\w*|scouts|youth (groups?|work\w*|programs?|centers?|sports|leader|ministry)|preschool\w*)\b/i },
+  { id: 'elders', part: 'experience', topic: 'elders', chip: 'Older adults', draws: 'your experience with older adults', said: /\b(seniors|senior (care|centers?|citizens?|living|homes?)|elder(s|ly)|elder ?care|older (adults?|people|neighbors?|relatives?|parents?)|aging (adults?|parents?|mother|father|relatives?)|(my|our|a) grand(ma|pa|mother|father|parents?)|nursing homes?|dementia|alzheimer\w*|hospice)\b/i },
+  { id: 'care', part: 'experience', topic: 'care', chip: 'Caregiving or health care', draws: 'your caregiving or health care experience', said: /\b(caregiv\w*|car(ed|ing) for|(take|took|taking) care of (my |our |an? )?(\w+ )?(mother|father|mom|dad|parents?|husband|wife|aunt|uncle|sister|brother|grand(ma|pa|mother|father))|nurs(e|es|ed|ing)|cna|medical (assistant|office|field|work|records|billing|school)|hospital (work\w*|volunteer\w*|jobs?|staff)|(work\w*|volunteer\w*|job) (in|at|for) (a|an|the|our) (hospital|clinic)|patients|health ?care|emt|paramedic|(disabled|autistic) (adults?|people|children|kids|students|teens)|(adults?|people|children|kids|students|child) with (a )?(autism|disabilit\w*)|hospice|cpr|first aid)\b/i },
+  { id: 'animals', part: 'experience', topic: 'animals', chip: 'Animals', draws: 'your experience with animals', said: /\b(dogs?|cats?|pets?|animals?|pupp(y|ies)|kittens?|horses?|kennels?|veterinar\w*|vet (tech|clinic|office))\b/i },
+  { id: 'home', part: 'experience', topic: 'home', chip: 'Cleaning or organizing', draws: 'your cleaning or organizing experience', said: /\b(clean(ed|er|ers|ing)|clean (homes?|houses?|offices?)|housekeep\w*|housework|organiz(ed|er|ing)(?! (\w+ )?(events?|meetings?|fundraisers?|volunteers|people))|tidy\w*|declutter\w*|laundry|janitor\w*|custodian|running a home)\b/i },
+  { id: 'food', part: 'experience', topic: 'food', chip: 'Cooking or food service', draws: 'your cooking or food service experience', said: /\b(cook(ed|ing|s)?|bak(e|ed|er|ery|ing)|kitchens?|chef|restaurants?|cater(ed|er|ing)|wait(er|ress|ressed|ressing)|barista|food service|dishwash\w*|bartend\w*)\b/i },
+  { id: 'tools', part: 'experience', topic: 'tools', chip: 'Tools, repairs, or building', draws: 'your experience with tools or building', said: /\b(repair(s|ed|ing)?|fixing|fix(ed)? (up|cars?|bikes?|things|houses?|homes?|appliances?|furniture|(almost )?(any|every)thing)|handy(man|woman|person)?|carpent\w*|construction|woodwork\w*|house ?paint\w*|(own|with|power|hand) tools?|plumb\w*|electrician|mechanic|assembl(e|ed|ing|y)|warehouses?|forklift)\b|^\s*tools\s*$/i },
+  { id: 'outdoors', part: 'experience', topic: 'outdoors', chip: 'Gardening or outdoor work', draws: 'your gardening or outdoor experience', said: /\b(garden\w*|yard ?work|landscap(ed|er|ing)|farm(s|ed|er|ing)?|house ?plants|(growing|grow|grew|with) plants|outdoors?|camping|hiking|mow(ed|ing)?)\b|^\s*plants\s*$/i },
+  { id: 'driving', part: 'experience', topic: 'driving', chip: 'Driving', draws: 'your driving experience', said: /\b(driv(e|er|ing)|drove|truck(s|er|ing)?|deliver(y|ies|ed|ing)|courier|chauffeur|cdl|(for|with) (uber|lyft)|(uber|lyft) driver)\b/i },
+  { id: 'teaching', part: 'experience', topic: 'teaching', chip: 'Teaching or tutoring', draws: 'your teaching experience', said: /\b(teach(er|es|ing)?|taught|tutor(ed|ing|s)?|coach(ed|ing)?|instructor|professor|(gave|give|giving|music|piano|guitar|swim\w*) lessons|classrooms?|mentor(ed|ing)?|homeschool\w*|training (people|staff|others))\b/i },
+  { id: 'office', part: 'experience', topic: 'office', chip: 'Office or admin work', draws: 'your office experience', said: /\b(office (work|jobs?|manag\w*|admin\w*|assistant|help|skills|experience)|(in|at) (an|the) office|admin|administrat\w*|secretar(y|ial)|receptionist|front desk|scheduling|data entry|executive assistant|clerical|project manag\w*|operations (manag\w*|work|coordinator)|paperwork)\b/i },
+  { id: 'numbers', part: 'experience', topic: 'numbers', chip: 'Bookkeeping or numbers', draws: 'your experience with numbers', said: /\b(bookkeep\w*|accounting|accountant|(good|great|work\w*|comfortable) with numbers|math|finance|bank(er|ing)|tax (prep\w*|season|office|returns)|(did|doing|do|prepar\w*|filed|filing) (\w+ )?taxes|(help|helped|helping) (\w+ ){0,3}with (\w+ )?taxes|payroll|budgeting|(manag\w*|kept|keep\w*|made|mak\w*|balanc\w*|ran|run\w*) (\w+ ){0,6}budgets?|cashier|quickbooks|spreadsheets?|inventory)\b/i },
+  { id: 'service', part: 'experience', topic: 'service', chip: 'Retail, hotels, or events', draws: 'your customer service experience', said: /\b(retail|customers?|customer service|sales|(grocery|clothing|department|hardware|convenience|thrift|book) stores?|(in|at) (a|the) (\w+ )?(store|shop)|cashier|call center|hospitality|hotels?|event (plann\w*|staff|work\w*|coordinat\w*)|(plann\w*|organiz\w*|work\w*|ran|run\w*|host\w*) (\w+ )?events|weddings|conferences?)\b/i },
+  { id: 'tech', part: 'experience', topic: 'tech', chip: 'Computers, phones, or AI', draws: 'your experience with technology', said: /\b(computers?|tech|technology|software|coding|programm(er|ing)|websites?|ai|chatgpt|zoom|social media|smartphones?|it support)\b/i },
+  { id: 'arts', part: 'experience', topic: 'arts', chip: 'Music, art, writing, or photos', draws: 'your creative experience', said: /\b(music\w*|piano|guitar|violin|sing(er|ing)?|(fine|visual|graphic) arts?|art (class(es)?|lessons|teacher|school|studio)|(make|made|making|teach\w*|taught|love|create|created|creating) art|artist|paint(er|ing)(?! (\w+ )?(houses?|homes?|walls?|rooms?))|sketching|(love|like|enjoy|good at) drawing|crafts?|sew(ing)?|knit(ting)?|crochet\w*|pottery|theat(er|re)|writ(er|ing)|photo\w*|video (editing|production)|making videos|podcast(s|ing)?|editing)\b|^\s*(art|drawing)\s*$/i },
+  { id: 'listening', part: 'experience', topic: 'listening', chip: 'Listening or supporting people', draws: 'your experience supporting people', said: /\b((good|great) listener|listening to (people|others|friends|clients)|listening(?! to\b)|counsel(or|ing)|support(ed|ing)? (people|others|friends|families|groups?)|(as|was|am) an? (\w+ )?therapist|ministry|chaplain|social work(er)?|grief (support|groups?|work)|grieving (people|families|friends)|peer support|(ask\w*|come to) me for (\w+ )?advice|giv(e|ing) (\w+ )?advice)\b/i },
+  { id: 'expert', part: 'experience', topic: 'expert', chip: 'A degree or professional license', draws: 'your degree or professional training', said: /\b(degree|licensed|certified|lawyer|attorney|engineer(ing)?|scientist|ph\.?d|master[’']?s|bachelor[’']?s|professor|nursing license|teaching license)\b/i },
+  { id: 'language', part: 'experience', topic: 'language', chip: 'A second language', draws: 'your second language', said: /\b(bilingual|multilingual|(second|other|foreign|sign|two|three|several|many) languages?|esl|translat(e|ed|or|ing)|interpret(er|ing)|(speak\w*|spoke|fluent\w*|native|studied|learned|teach\w*|taught)( \w+){0,3} (spanish|french|portuguese|mandarin|cantonese|chinese|korean|japanese|vietnamese|tagalog|arabic|russian|hindi|german|italian)|(spanish|french|portuguese|mandarin|cantonese|chinese|korean|japanese|vietnamese|tagalog|arabic|russian|hindi|german|italian) (speaker|speaking|lessons|classes|teacher|tutor))\b|^\s*(spanish|french|portuguese|mandarin|cantonese|chinese|korean|japanese|vietnamese|tagalog|arabic|russian|hindi|german|italian)\s*$/i },
+  { id: 'water', part: 'experience', topic: 'water', draws: 'your experience in the water', said: /\b(swim(mer|ming)?|swam|lifeguard\w*|pool (care|cleaning|maintenance|service))\b/i },
+  { id: 'safety', part: 'experience', topic: 'safety', draws: 'your security or service background', said: /\b(security (guard|officer|work|jobs?|company)|(work|worked|working|job|did) (in )?security|military|veteran|army|navy|marines|air force|police|firefighter)\b/i },
+  { id: 'books', part: 'experience', topic: 'books', draws: 'your time with books', said: /\b(librar(y|ies|ian)|bookstores?|books?(hop| clubs?| fairs?)|(love|like|enjoy|sold|selling) (to read|reading|books))\b|^\s*(books|reading)\s*$/i },
+  { id: 'fitness', part: 'experience', topic: 'fitness', draws: 'your wellness or fitness experience', said: /\b(yoga|massage|pilates|fitness|gym|rock climbing|personal train(er|ing)|dance|dancing)\b/i },
+
+  { id: 'net-parents', part: 'network', topic: 'parents', chip: 'Parents with children', draws: 'the parents you know', said: /\b((other|school|fellow|soccer|class|neighborhood|young) (parents|moms|dads)|(parents|moms|dads) (at|from|of)|(young|local) families|(famil(y|ies)|friends|neighbors) with (kids|children|bab(y|ies))|pta|playgroup)\b/i },
+  { id: 'net-older', part: 'network', topic: 'olderPeople', chip: 'Older adults and their families', draws: 'the older adults you know', said: /\b(seniors|senior (centers?|citizens?|groups?|living)|elder(s|ly)|older (adults?|people|neighbors?|friends?|couples?|relatives?)|retirees?|retired (people|friends?|neighbors?|couples?)|grand(ma|pa|mother|father|parents?))\b/i },
+  { id: 'net-neighbors', part: 'network', topic: 'neighbors', chip: 'Neighbors', draws: 'the neighbors you know', said: /\b(neighbou?rs?|neighbou?rhood|next door|nextdoor)\b/i },
+  { id: 'net-pets', part: 'network', topic: 'petOwners', chip: 'Pet owners', draws: 'the pet owners you know', said: /\b((dog|cat|pet) (parks?|owners?|people|walkers?|sitters?)|(with|has|have) (a |two )?(dogs?|cats?|pets?)|my vet|vet (clinic|office)|veterinar\w*)\b/i },
+  { id: 'net-faith', part: 'network', topic: 'faith', chip: 'A congregation or spiritual group', draws: 'your congregation or spiritual group', said: /\b(church|congregation|parish|temple|synagogue|mosque|sangha|pastor|priest|rabbi|imam|minister|spiritual|meditation)\b/i },
+  { id: 'net-coworkers', part: 'network', topic: 'coworkers', chip: 'Former coworkers or managers', draws: 'the people you’ve worked with', said: /\b(co-?workers?|colleagues?|boss(es)?|managers?|supervisors?|worked with|(old|former|last) job)\b/i },
+  { id: 'net-clients', part: 'network', topic: 'clients', chip: 'Past clients', draws: 'your past clients', said: /\b(clients?|customers?)\b/i },
+  { id: 'net-owners', part: 'network', topic: 'owners', chip: 'Local business owners', draws: 'the business owners you know', said: /\b(business owners?|(small|local|own|owns|owned|run|runs|their) (a |an |his |her |their )?(\w+ )?(business(es)?|shops?|stores?|restaurants?|baker(y|ies)|salons?|caf[eé]s?)|owners? of|shop ?keepers?|entrepreneurs?)(?![a-z])/i },
+  { id: 'net-property', part: 'network', topic: 'property', chip: 'Landlords or real estate agents', draws: 'the landlords or real estate agents you know', said: /\b(landlords?|landlady|realtors?|real estate|property manag\w*|airbnb)\b/i },
+  { id: 'net-schools', part: 'network', topic: 'schools', chip: 'Teachers or school staff', draws: 'the school staff you know', said: /\b(teachers?|principals?|school (staff|secretary|counselors?|nurse)|professors?)\b/i },
+  { id: 'net-healers', part: 'network', topic: 'healers', chip: 'Therapists, coaches, or healers', draws: 'the practitioners you know', said: /\b(therapists?|(life|health|wellness|business) coach(es)?|healers?|massage|acupunctur\w*|chiropract\w*|doulas?|midwi(fe|ves)|yoga (teachers?|instructors?|studios?))\b/i },
+  { id: 'net-health', part: 'network', topic: 'hospital', chip: 'Nurses or hospital staff', draws: 'the health care workers you know', said: /\b(nurses?|doctors?|dentists?|hospital (staff|workers?)|works? (at|in|for) (a|the|our) (hospital|clinic))\b/i },
+
+  { id: 'place-older', part: 'place', topic: 'elders', chip: 'Many older adults', draws: 'the many older adults near you', said: /\b(seniors|elder(s|ly)|older (adults?|people|residents?|couples?|neighbors?|folks|population)|aging (population|residents?|neighbors?)|retire(d|es) (people|here|couples?)|retirees?|retirement (communit(y|ies)|towns?|homes?|areas?)|nursing homes?|assisted living|senior (living|centers?|housing|communit(y|ies)))\b/i },
+  { id: 'place-families', part: 'place', topic: 'kids', chip: 'Families and schools', draws: 'the families and schools near you', said: /\b((many|lots of|mostly|new|busy|young|working) (young |working )?(famil(y|ies)|parents|kids|children)|famil(y|ies) with|schools?)\b/i },
+  { id: 'place-campus', part: 'place', topic: 'campus', chip: 'A college or university', draws: 'the college or university near you', said: /\b(colleges?|universit(y|ies)|campus(es)?|college students)\b/i },
+  { id: 'place-hospital', part: 'place', topic: 'hospital', chip: 'A hospital or medical center', draws: 'the hospital or medical center near you', said: /\b(hospitals?|medical (centers?|offices?|schools?)|clinics?)\b/i },
+  { id: 'place-visitors', part: 'place', topic: 'visitors', chip: 'Tourists or event venues', draws: 'the visitors and events near you', said: /\b(touris(t|ts|m|ty)|visitors?|resorts?|vacation\w*|hotels?|airbnbs?|beach(es)?|ski(ing)?|snowbirds?|festivals?|stadiums?|theat(er|re)s?|arenas?|convention|venues?|museums?|concerts?|weddings?)\b/i },
+  { id: 'place-weather', part: 'place', topic: 'weather', chip: 'Snow, falling leaves, or storms', draws: 'your local weather', said: /\b(snow(s|y|ing|storms?)?|(long|harsh|hard|cold|icy) winters?|(falling|fall|autumn|raking|rake|fallen) leaves|storms?|hurricanes?)\b/i },
+  { id: 'place-warm', part: 'place', topic: 'water', chip: 'Warm weather and pools', draws: 'your warm weather and local pools', said: /\b((warm|hot|sunny) (weather|climate|all year|year.round|most of the year)|(always|mostly|usually) (warm|hot|sunny)|pools?|desert|beach(es)?|lakes?)\b/i },
+  { id: 'place-land', part: 'place', topic: 'land', chip: 'Farms, gardens, or parks', draws: 'the farms, gardens, or parks near you', said: /\b(farm(s|ing|ers)?|orchards?|gardens?|parks?|rural|countryside|forests?|ranch(es)?)\b/i },
+  { id: 'place-language', part: 'place', topic: 'language', chip: 'Several languages spoken', draws: 'the languages spoken near you', said: /\b((many|several|different|other|two|three) languages|languages spoken|bilingual|multilingual|spanish[ -]speak\w*|speaks? spanish|immigrants?|refugees?)\b/i },
+  { id: 'place-housing', part: 'place', topic: 'housing', chip: 'High rents', draws: 'the cost of housing near you', said: /\b((high|higher|rising|costly|steep) (\w+ )?(rents?|housing|cost of living)|(rents?|housing|cost of living) (is |are |keeps? )?(very |so |really |too |quite )?(high|rising|going up|costly|steep)|expensive|unaffordable)\b/i },
+  { id: 'place-shops', part: 'place', topic: 'shops', chip: 'Many shops or a busy downtown', draws: 'the shops near you', said: /\b(downtown|shops?|stores?|main street|malls?|small business(es)?|local business(es)?)\b/i },
+  { id: 'place-faith', part: 'place', topic: 'faith', chip: 'Churches or community centers', draws: 'the congregations and community centers near you', said: /\b(church(es)?|temples?|synagogues?|mosques?|community centers?|congregations?)\b/i },
+  { id: 'place-rides', part: 'place', topic: 'rides', chip: 'Few buses or rides', draws: 'the need for rides near you', need: LACK, said: /\b(bus(es)?|public transit|transportation|rides?|spread out|far apart)\b/i },
+  { id: 'place-industry', part: 'place', topic: 'industry', draws: 'the warehouses or job sites near you', said: /\b(warehouses?|construction|factor(y|ies)|road work)\b/i },
+  { id: 'place-pets', part: 'place', topic: 'petOwners', draws: 'the need for pet care near you', need: /\b(nobody|no one|need\w*|hard|wait\w*|many|lots|every(one|body))\b/i, said: /\b(dogs?|cats?|pets?)\b/i },
+  { id: 'place-tech', part: 'place', topic: 'techHelp', draws: 'the need for tech help near you', need: LACK, said: /\b((computers?|phones?|tech|technology|websites?) (help|support|repairs?|lessons)|(help|trouble) with (\w+ )?(computers?|phones?|tech|technology|websites?))\b/i },
+  { id: 'place-repairs', part: 'place', topic: 'repairs', draws: 'the need for help at home near you', need: LACK, said: /\b(repairs?|handy(man|men|woman|person)|clean(er|ers|ing)|yard ?work|clutter|organizers?)\b/i }
+];
+/* "I don't drive" should not count as driving. "I don't mind driving" should. Neither should "No car, kids, or degree". */
+const NOT = /\b(no(?! one\b)|not(?! only\b)|never|without|avoid|hate|dislike|unable|allergic|afraid|scared|rarely|hardly|seldom|cannot|(ca|do|did|does|wo|is|are|was)n[’']?t)\b(?! mind\b)/i;
+function says(text, asset) {
+  return text.split(/[.;:!?\n]+|\bbut\b|\band i\b/i).some(sentence => {
+    const clauses = sentence.split(',');
+    const listEnd = clauses.map(c => /^\s*n?or\b/i.test(c)).lastIndexOf(true);
+    let negated = false;
+    return clauses.some((clause, k) => {
+      const m = asset.said.exec(clause), before = negated && k <= listEnd;
+      negated = before || NOT.test(clause);
+      return m && (asset.need ? asset.need.test(clause) : !before && !NOT.test(clause.slice(0, m.index)));
+    });
+  });
+}
+/* input: { chips: ['kids', ...], text: { experience: '', network: '', place: '' } } */
+function activeAssets(input) {
+  const chips = input.chips || [], text = input.text || {};
+  return ASSETS.filter(x => chips.includes(x.id) || says(text[x.part] || '', x));
+}
+/* The assets an idea draws on, strongest first, with the total strength. */
+function assetHits(idea, active) {
+  const hits = active.map(asset => {
+    const topic = TOPICS[asset.topic];
+    return { asset, points: topic.test(idea.name) ? 3 : topic.test(idea.category + ' ' + idea.note + ' ' + idea.setting) ? 1 : 0 };
+  }).filter(x => x.points).sort((x, y) => y.points - x.points);
+  return { hits, total: hits.reduce((sum, x) => sum + x.points, 0) };
+}
+const drawsOn = hits => hits.length ? 'Draws on ' + hits.slice(0, 2).map(x => x.asset.draws).join(' and ') + '.' : '';
+const assetLine = (idea, input) => drawsOn(assetHits(idea, activeAssets(input)).hits.filter(x => x.points === 3));
+/* Up to 6 ideas. Pass the quiz answers only when all 8 are in, and ideas past a firm limit are left out.
+   Ties go to the idea that pays soonest, with a nudge so that one asset doesn't fill the whole list. */
+function assetMatches(input, answers = null, month = null, limit = 6) {
+  const active = activeAssets(input), used = {}, out = [];
+  let rest = IDEAS.filter(i => !answers || !dealBreakers(i, answers).length)
+    .map(idea => ({ idea, ...assetHits(idea, active) })).filter(x => x.total)
+    .map(x => ({ ...x, total: x.total - (month && !inSeason(x.idea, month) ? 2 : 0) }))
+    .sort((x, y) => x.idea.maxDays - y.idea.maxDays || x.idea.id - y.idea.id);
+  const value = x => x.total - 2 * (used[x.hits[0].asset.id] || 0);
+  while (out.length < limit && rest.length) {
+    const pick = rest.reduce((best, x) => value(x) > value(best) ? x : best);
+    rest = rest.filter(x => x !== pick);
+    pick.hits.slice(0, 2).forEach(x => { used[x.asset.id] = (used[x.asset.id] || 0) + 1; });
+    out.push({ idea: pick.idea, assets: pick.hits.map(x => x.asset.id), line: drawsOn(pick.hits) });
+  }
+  return out;
+}
+globalThis.LivelihoodFinder = { IDEAS, QUESTIONS, ASSETS, recommend, explain, tradeOff, dealBreakers, score, browse, inSeason, reasonsFor, activeAssets, assetLine, assetMatches };
 
 /* ---------- Page ---------- */
 if (typeof document !== 'undefined') (function () {
   const $ = id => document.getElementById(id);
   const answers = {};
-  let step = 0, finished = false;
+  let step = 0, finished = false, topCards = [];
   const month = new Date().getMonth() + 1;
   const el = (tag, props = {}, ...kids) => {
     const n = document.createElement(tag);
@@ -511,8 +748,9 @@ if (typeof document !== 'undefined') (function () {
       el(opts.heading || 'h3', {}, idea.name), facts, el('p', { className: 'note' }, ...linked(idea.note)));
     if (opts.why) {
       c.append(el('p', { className: 'why' }, el('strong', {}, 'Why this fits your answers: '), opts.why));
-      if (opts.trade) c.append(el('p', { className: 'trade' }, el('strong', {}, 'Keep in mind: '), opts.trade));
     }
+    if (opts.draws) c.append(el('p', { className: 'draws' }, opts.draws));
+    if (opts.trade) c.append(el('p', { className: 'trade' }, el('strong', {}, 'Keep in mind: '), opts.trade));
     c.append(more(idea));
     return c;
   }
@@ -561,9 +799,11 @@ if (typeof document !== 'undefined') (function () {
     $('pair').replaceChildren(
       card(r.quick, { tag: 'Quick cash', ...detail(r.quick) }),
       card(r.steady, { tag: 'Steady ground', ...detail(r.steady) }));
-    $('top').replaceChildren(...r.top.map(i => el('li', {}, card(i, {
-      tag: i === r.quick ? 'Your quick-cash pick' : i === r.steady ? 'Your steady pick' : '', ...detail(i) }))));
+    topCards = r.top.map(i => [i, card(i, {
+      tag: i === r.quick ? 'Your quick-cash pick' : i === r.steady ? 'Your steady pick' : '', ...detail(i) })]);
+    $('top').replaceChildren(...topCards.map(([, c]) => el('li', {}, c)));
     $('cautions').replaceChildren(...r.cautions.map(([t, d]) => el('li', {}, el('strong', {}, t + '. '), d)));
+    drawAssets();
     $('results-title').focus();
   }
 
@@ -576,7 +816,7 @@ if (typeof document !== 'undefined') (function () {
     drawQuestion(true);
   };
   $('back').onclick = () => { step--; drawQuestion(true); };
-  $('restart').onclick = () => { for (const k in answers) delete answers[k]; step = 0; finished = false; drawQuestion(true); };
+  $('restart').onclick = () => { for (const k in answers) delete answers[k]; step = 0; finished = false; topCards = []; drawQuestion(true); drawAssets(); };
   $('print').onclick = () => window.print();
 
   const cats = [...new Map(IDEAS.map(i => [i.categoryRank, i.category]))];
@@ -596,9 +836,110 @@ if (typeof document !== 'undefined') (function () {
     $('toggle').textContent = open ? 'Hide the full list' : 'Browse all ' + IDEAS.length + ' ideas';
     if (open) drawBrowse();
   };
+  /* Hidden assets. Typed text is only ever set with .value or .textContent, and only ever kept in this browser. */
+  const PARTS = ['experience', 'network', 'place'], KEEP = 'livelihood-finder-hidden-assets';
+  const boxes = () => [...document.querySelectorAll('.chips input')];
+  const readAssets = () => ({
+    chips: boxes().filter(b => b.checked).map(b => b.value),
+    text: Object.fromEntries(PARTS.map(p => [p, $('text-' + p).value]))
+  });
+  const isEmpty = input => !input.chips.length && PARTS.every(p => !input.text[p].trim());
+  const say = (id, text, again) => { if (again || $(id).textContent !== text) $(id).textContent = text; };
+  let shown = '', typing = 0;
+
+  function saveAssets() {
+    const input = readAssets();
+    try {
+      if (isEmpty(input)) localStorage.removeItem(KEEP); else localStorage.setItem(KEEP, JSON.stringify(input));
+    } catch (e) { say('kept', 'This browser isn’t able to save these answers, so they’ll disappear when you close the page.'); }
+  }
+  function loadAssets() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(KEEP));
+      if (!saved) return;
+      boxes().forEach(b => { b.checked = Array.isArray(saved.chips) && saved.chips.includes(b.value); });
+      PARTS.forEach(p => { const t = saved.text && saved.text[p]; $('text-' + p).value = typeof t === 'string' ? t : ''; });
+    } catch (e) { /* Nothing readable was saved, so the section starts empty. */ }
+  }
+
+  function drawAssets() {
+    const input = readAssets(), empty = isEmpty(input), quiz = finished ? answers : null;
+    const matches = assetMatches(input, quiz, month);
+    /* Printing shows only the parts that were filled in. */
+    $('assets-area').classList.toggle('unused', empty);
+    PARTS.forEach(p => {
+      const words = input.text[p].trim(), checked = !!$('chips-' + p).querySelector(':checked');
+      $('written-' + p).textContent = words;
+      $('field-' + p).classList.toggle('unused', !words);
+      $('chips-' + p).classList.toggle('unused', !checked);
+      $('part-' + p).classList.toggle('unused', !words && !checked);
+    });
+    /* A small note on top-8 cards that match. The order never changes. */
+    topCards.forEach(([idea, c]) => {
+      c.querySelectorAll('.draws').forEach(n => n.remove());
+      const line = assetLine(idea, input);
+      if (line) c.insertBefore(el('p', { className: 'draws' }, line), c.querySelector('.trade') || c.querySelector('.more'));
+    });
+    const inTop = new Set(topCards.map(([idea]) => idea));
+    const cards = matches.map(m => [m.idea, {
+      tag: inTop.has(m.idea) ? 'Also in your top 8' : '', heading: 'h4', draws: m.line,
+      trade: quiz ? tradeOff(m.idea, quiz, month) : inSeason(m.idea, month) ? '' : 'This is out of season in ' + MONTHS[month - 1] + '.' }]);
+    /* Redraw only when something changed, so cards the reader has opened stay open. */
+    const now = JSON.stringify(cards.map(([idea, opts]) => [idea.id, opts]));
+    const changed = now !== shown;
+    if (changed) { shown = now; $('asset-list').replaceChildren(...cards.map(([idea, opts]) => card(idea, opts))); }
+    say('asset-status',
+      empty ? 'Check a box or write a few words above, and matching ideas will appear here.'
+        : matches.length ? 'Showing ' + matches.length + (matches.length === 1 ? ' idea' : ' ideas') + (quiz ? ' within the limits you chose in the 8 questions' : ' from the full list of ' + IDEAS.length) + (matches.length > 1 ? ', starting with “' + matches[0].idea.name + '.”' : '.')
+          : quiz && assetMatches(input, null, month).length ? 'The matching ideas are outside the limits you chose in the 8 questions. You can change an answer there, or check another box here.'
+            : 'No matches yet. Check the closest box, or use a common word such as cooking, children, or driving.', changed);
+  }
+
+  function clearAssets() {
+    clearTimeout(typing);
+    boxes().forEach(b => { b.checked = false; });
+    PARTS.forEach(p => { $('text-' + p).value = ''; });
+    saveAssets();
+    drawAssets();
+    say('cleared', 'Your answers are cleared.');
+  }
+
+  async function copyMessage() {
+    let done = false;
+    try { await navigator.clipboard.writeText($('message').textContent); done = true; } catch (e) {
+      /* No clipboard access: select the message, and try the older copy command. */
+      const range = document.createRange(), picked = getSelection();
+      range.selectNodeContents($('message'));
+      picked.removeAllRanges(); picked.addRange(range);
+      try { done = document.execCommand('copy'); } catch (err) { done = false; }
+    }
+    $('copied').textContent = '';
+    setTimeout(() => say('copied', done ? 'Copied.' : 'The message is selected. Copy with Ctrl+C, or Command+C on a Mac.'), 50);
+  }
+
+  function startAssets() {
+    PARTS.forEach(p => {
+      $('chips-' + p).append(...ASSETS.filter(x => x.part === p && x.chip).map(x => {
+        const box = el('input', { type: 'checkbox', value: x.id, autocomplete: 'off' });
+        box.onchange = () => { say('cleared', ''); saveAssets(); drawAssets(); };
+        return el('label', { className: 'chip' }, box, el('span', {}, x.chip));
+      }));
+      $('text-' + p).oninput = () => { say('cleared', ''); saveAssets(); clearTimeout(typing); typing = setTimeout(drawAssets, 400); };
+    });
+    /* Changing a finished quiz answer changes which ideas are within the limits. */
+    $('quiz').addEventListener('change', () => { if (finished) drawAssets(); });
+    $('clear').onclick = clearAssets;
+    $('copy').onclick = copyMessage;
+    window.addEventListener('beforeprint', drawAssets);
+    loadAssets();
+    $('assets-area').hidden = false;
+    drawAssets();
+  }
+
   $('category').onchange = drawBrowse;
   $('search').oninput = drawBrowse;
   drawQuestion(false);
+  startAssets();
 })();
 
 </script>

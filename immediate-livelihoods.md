@@ -4,8 +4,9 @@
 
 ## Bridge work for thoughtful, caring, creative people whose soulful business needs more time
 
-**Version 1.3 · Last updated December 29, 2026**
+**Version 1.4 · Last updated December 29, 2026**
 
+<!-- v1.4 (2026-12-29): Added "Your hidden assets" (experiences, network, location) and "Getting a job in 2027". -->
 <!-- v1.3 (2026-12-29): Added a link to 111 Practical Ways to Find Clients Now. -->
 
 <!-- v1.2 (2026-12-28): Added links to related posts on George's blog. -->
@@ -16,7 +17,9 @@
 
 Corrections and suggestions welcome — [open an issue](https://github.com/geokao/resources/issues/new) and I'll read every one. You don't need to be technical to file one; it's just a comment box.
 
-> **Would you like a shortlist?** You're welcome to use the free [Livelihood Finder](https://geokao.github.io/resources/livelihood-finder/). Answer 8 multiple-choice questions by clicking, and you'll see a pairing and 8 ideas from this page that fit your timing, energy, and limits. Nothing you click is saved or sent anywhere.
+> **Would you like a shortlist?** You're welcome to use the [Livelihood Finder](https://geokao.github.io/resources/livelihood-finder/). It's free, needs no sign-up or email, and you can use it as often as you like. Answer 8 multiple-choice questions by clicking, and you'll see a pairing and 8 ideas from this page that fit your timing, energy, and limits.
+>
+> Its "Your hidden assets" section can also suggest ideas that draw on your experiences, your network, and where you live. Nothing you click or type is sent anywhere. Your hidden-assets answers are saved only in your own browser, and you can clear them anytime.
 
 ---
 
@@ -32,7 +35,7 @@ This page has 142 ideas in 11 categories, sorted by how quickly most people can 
 
 **If rent, food, medicine, or utilities are at risk in the next two weeks,** call [211](https://www.211.org/) today to ask about local help, and apply for benefits the same day. Ask your creditors about hardship terms before you turn to high-interest debt.
 
-**On this page:** [How to choose well](#how-to-choose-well) · [Your first seven days](#your-first-seven-days) · [Check your benefits](#check-how-new-income-affects-your-benefits) · [All 142 ideas](#all-142-ideas) · [Scams and dead ends to skip](#scams-and-dead-ends-to-skip)
+**On this page:** [How to choose well](#how-to-choose-well) · [Your first seven days](#your-first-seven-days) · [Your hidden assets](#your-hidden-assets) · [Getting a job in 2027](#getting-a-job-in-2027) · [Check your benefits](#check-how-new-income-affects-your-benefits) · [All 142 ideas](#all-142-ideas) · [Scams and dead ends to skip](#scams-and-dead-ends-to-skip)
 
 ---
 
@@ -116,6 +119,53 @@ Then find the row that sounds most like you:
 You're welcome to copy this message:
 
 > *I'm taking on a few hours of [house cleaning / companion care / tutoring] each week. I'm reliable, kind, and local. Do you know one person who could use this?*
+
+---
+
+## Your hidden assets
+
+Income can also come from what you've done, who you know, and where you live. Take a few minutes with these questions, on paper or in the free [Livelihood Finder](https://geokao.github.io/resources/livelihood-finder/), which will match your answers to ideas on this page.
+
+### Your experiences
+
+1. What have you done before, for pay or as a volunteer, that you could do again? Include past jobs, hobbies, and any training or license.
+2. What do people ask you for help with?
+3. What has life taught you to do well? Raising children, caring for a parent, and running a home on a small budget all count.
+
+### Your network
+
+People who already know you are often the fastest route to income. You only need to tell a few of them this week.
+
+1. Who would be glad to help you? Consider former coworkers, neighbors, parents at school, your congregation, past clients, family friends, and local business owners.
+2. Who talks with many people each week? You might tell that person first.
+3. What will you ask? "Do you know anyone who needs…" and "Who would you ask if you needed…" are easy questions to answer.
+
+You're welcome to copy this message. Change the words in brackets, and write to one person at a time:
+
+> *Hi [name], I hope you're doing well. I'm taking on some extra work right now, such as [house cleaning / tutoring / office help]. Do you know anyone who needs that kind of help? If no one comes to mind, that's completely fine. I'd love to hear how you're doing, too.*
+
+If it has been a long time since you were in touch, you might first read [how *not* to reconnect with your network](https://www.georgekao.com/blog/badnetworkingemail). And if meeting people in person drains you, consider these [alternatives to face-to-face networking](https://www.georgekao.com/blog/networking).
+
+### Your location
+
+1. What do people near you need help with, or wait a long time to get? You may find a small niche that nobody serves locally.
+2. What is particular to your area? Consider tourism, seasons, climate, languages spoken, and the cost of living.
+3. Which local places hire people or bring them together? Consider businesses, schools, hospitals, campuses, retirement communities, and churches.
+
+---
+
+## Getting a job in 2027
+
+If you'd like a steady paycheck, start with the first two tips this week.
+
+1. **Tell people who already know your work.** Former managers and coworkers are often the fastest route to a job. In one LinkedIn survey of 443 people hired in the prior six months, reported in March 2025, 38% were hired through a referral or someone in their network, and 39% through an application alone. Most of the referrals came from past relationships, so begin there before you message strangers.
+2. **Pair each application with personal contact.** Online applications often go unanswered. In a Greenhouse survey reported in October 2026, many job seekers said they'd been rejected without ever hearing from anyone. So visit or call a local employer, or write a short note to the hiring manager.
+3. **Look close to home.** Schools, care providers, cleaning companies, front desks, and hotels often hire faster through a visit or a referral than through a long online form.
+4. **Describe what you can do.** Many employers say they hire for skills. Give concrete examples from past work, volunteering, caregiving, or hobbies. If you can do the work, apply, even when the posting lists a degree you don't have.
+5. **Keep your résumé easy to read.** Applicant tracking systems mostly sort and store applications. Use standard headings, plain formatting, and the posting's own words for the skills you have.
+6. **Use AI for a draft, then rewrite.** Ask AI to tailor your résumé or note to one job. Then put the draft in your own words, and keep only what is true. Employers see many similar AI-polished applications, and many applicants worry that theirs will be mistaken for AI.
+7. **Follow up, briefly.** At the end of an interview, ask when they expect to decide. Send a short thank-you within a day. If their date passes, or about a week goes by with no timeline, send one short check-in. Send one more after that, then keep looking.
+8. **Consider temporary work as a bridge.** Temp, seasonal, contract, and contract-to-hire work can bring income sooner, and sometimes turns into a steady job. Ask a temp agency which assignments could become permanent.
 
 ---
 
@@ -3195,6 +3245,12 @@ Most pay ranges, and all of the timing, energy, and durability ratings, are judg
 - [Online English teaching pay](https://teflinstitute.com/teaching-english-online-salary/)
 - [KFF's Medicaid work requirements tracker](https://www.kff.org/medicaid/medicaid-work-requirements-tracker-overview/)
 
+"Getting a job in 2027" draws on these:
+
+- [What is getting job seekers hired](https://www.linkedin.com/news/story/what-is-getting-job-seekers-hired-7200954/), LinkedIn News, March 4, 2025
+- [The Greenhouse survey of job seekers](https://www.hrdive.com/news/job-seekers-say-theyre-still-being-ghosted-even-as-theyre-trying-harder/833774/), HR Dive, October 23, 2026
+- [Tips for following up after a job interview](https://www.forbes.com/sites/andymolinsky/2026/10/27/6-tips-for-following-up-after-a-job-interview/), Forbes, October 27, 2026
+
 ---
 
 Which idea will you begin with this week? If you know of a livelihood that's missing here, please [tell me](https://github.com/geokao/resources/issues/new). I'd love to hear how it goes for you. 🙏🏼🧡
@@ -3219,6 +3275,7 @@ Please read [FOR-AI-READERS.md](FOR-AI-READERS.md) before you post, schedule a r
 
 **Changelog**
 
+- **v1.4 — December 29, 2026.** Added two sections: "Your hidden assets", with questions about your experiences, network, and location, and "Getting a job in 2027".
 - **v1.3 — December 29, 2026.** Added a link to 111 Practical Ways to Find Clients Now.
 - **v1.2 — December 28, 2026.** Added links to related posts on George's blog.
 - **v1.1 — December 28, 2026.** Each idea now has an expandable "How to get started & pitfalls" section.
