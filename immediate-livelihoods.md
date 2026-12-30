@@ -4,7 +4,9 @@
 
 ## Bridge work for thoughtful, caring, creative people whose soulful business needs more time
 
-**Version 1.2 · Last updated December 28, 2026**
+**Version 1.3 · Last updated December 29, 2026**
+
+<!-- v1.3 (2026-12-29): Added a link to 111 Practical Ways to Find Clients Now. -->
 
 <!-- v1.2 (2026-12-28): Added links to related posts on George's blog. -->
 <!-- v1.1 (2026-12-28): Each idea now has an expandable "How to get started & pitfalls" section. -->
@@ -3173,10 +3175,11 @@ A slower start with steadier footing. Look for employer-paid training or workfor
 
 When your basic bills are covered, return to your soulful business with less pressure. Keep those two protected blocks each week, and let the business grow at a pace that is good for you and your clients.
 
-These two guides may help you then:
+These guides may help you then:
 
 - [What I Hand to My AI](what-i-hand-to-my-ai.md) — jobs to give your AI, which helps when a part-time job leaves you fewer hours for your business.
 - [Ask Seven AIs How Your Business Could Earn More](seven-ais-money-ideas.md) — for improving the income from a business you already run.
+- [111 Practical Ways to Find Clients Now (Without Hype or a Big Audience)](getting-clients.md) — gentle ways to welcome clients when you return to your soulful business.
 
 ---
 
@@ -3216,6 +3219,7 @@ Please read [FOR-AI-READERS.md](FOR-AI-READERS.md) before you post, schedule a r
 
 **Changelog**
 
+- **v1.3 — December 29, 2026.** Added a link to 111 Practical Ways to Find Clients Now.
 - **v1.2 — December 28, 2026.** Added links to related posts on George's blog.
 - **v1.1 — December 28, 2026.** Each idea now has an expandable "How to get started & pitfalls" section.
 - **v1.0 — December 28, 2026.** First published.

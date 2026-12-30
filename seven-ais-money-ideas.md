@@ -4,7 +4,9 @@
 
 ## One question to seven different AIs, a table of where they agree, and a weekly habit of checking a few ideas at a time
 
-**Version 1.5 · Last updated December 28, 2026**
+**Version 1.6 · Last updated December 29, 2026**
+
+<!-- v1.6 (2026-12-29): Added a link to 111 Practical Ways to Find Clients Now. -->
 
 <!-- v1.5 (2026-12-28): Added a link to Immediate Livelihoods for readers who need income sooner. -->
 
@@ -30,6 +32,8 @@ Corrections and suggestions welcome — [open an issue](https://github.com/geoka
 This works with any AI. It goes fastest with one that can call other AIs itself, such as a desktop AI app with an OpenRouter key. If yours can't, it writes the question once and you paste it into the other chat apps yourself. If your AI can't open links, scroll down to **The setup prompt**, copy that box, and paste it in.
 
 **Do you need income within days or weeks?** Start with [Immediate Livelihoods](immediate-livelihoods.md), a list of 142 kinds of bridge work. This page is for improving a business you already run, which takes longer.
+
+**Want to find new clients without hype?** See [111 Practical Ways to Find Clients Now (Without Hype or a Big Audience)](getting-clients.md).
 
 ---
 

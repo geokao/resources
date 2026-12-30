@@ -4,7 +4,9 @@
 
 *Free, practical resources for getting real work done with AI — written for people who don't think of themselves as technical.*
 
-**Version 2.23 · Last updated 2026-12-28**
+**Version 2.24 · Last updated 2026-12-29**
+
+<!-- v2.24 (2026-12-29): Added 111 Practical Ways to Find Clients Now (Without Hype or a Big Audience) (🧪 Projects to try, after Immediate Livelihoods; text link, no tile image yet). Reading time about 26 min (6,828 words ÷ 264). -->
 
 <!-- v2.23 (2026-12-28): Immediate Livelihoods → v1.1; its blurb now says each idea opens to show first steps and pitfalls. -->
 
@@ -459,6 +461,18 @@ If your savings have run out, you may feel pushed to squeeze money out of a soul
 🔗 Link to this guide: https://github.com/geokao/resources/blob/main/immediate-livelihoods.md
 
 🔗 Link to the Livelihood Finder: https://geokao.github.io/resources/livelihood-finder/
+
+</details>
+
+**[111 Practical Ways to Find Clients Now (Without Hype or a Big Audience)](getting-clients.md)**
+
+Gentle, practical ways for coaches, healers, consultants, and other soulpreneurs to welcome new clients, even without a big audience.
+
+<details><summary>More about this guide</summary>
+
+Start with the Top 10 easiest ways to try this week, or browse 111 ideas in 14 categories, ordered from easiest to more involved. Each idea includes estimated effort and estimated time to the first inquiry. The guide also covers marketing approaches you may want to skip and a simple 90-day rhythm. Free to read, copy, and share, with no email sign-up needed. About 26 minutes to read.
+
+🔗 Link to this guide: https://github.com/geokao/resources/blob/main/getting-clients.md
 
 </details>
 
